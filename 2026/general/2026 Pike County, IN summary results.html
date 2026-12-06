@@ -1,0 +1,842 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Election Results</title>  
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="/cent/images/Favicon.png" type="image/x-icon" >
+    <script src="https://kit.fontawesome.com/94941fc3e5.js" crossorigin="anonymous"></script>
+    <script src="https://uselectionslive.com/wp-content/plugins/advanced-iframe/js/ai_external.js"></script>
+    
+    <!-- add Simplelightbox includes -->
+    <link href='./simplelightbox-master/dist/simple-lightbox.min.css' rel='stylesheet' type='text/css'>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <script type="text/javascript" src="./simplelightbox-master/dist/simple-lightbox.jquery.min.js"></script>
+    <!-- end Simplelightbox includes -->
+    
+    <style>
+        @import url('https://fonts.googleapis.com/css?family=Work+Sans');
+        
+        html{
+            line-height: 1.5;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
+            font-weight: normal;
+            color: rgba(0, 0, 0, 0.87);
+            box-sizing: border-box;
+            -ms-text-size-adjust: 100%;
+            -webkit-text-size-adjust: 100%;
+            min-height: 100%;
+        }
+        
+        *, *:before, *:after {
+            -webkit-box-sizing: inherit;
+            box-sizing: inherit;
+        }
+        .breadcrumbs {
+            font-family: "Open Sans", "Roboto Condensed", sans-serif;
+            outline: 0;
+            width: 100%;
+            border: 0;
+            padding: 0 0 10px 0;
+            box-sizing: border-box;
+            font-size: 12px;
+        }
+
+        .blueButton {
+            background-color: rgb(17, 40, 124);
+            font-family: "Work Sans";
+            text-transform: uppercase;
+            height: auto;
+            width: auto;
+            color: rgb(255, 255, 255);
+            text-decoration: none;
+            white-space: nowrap;
+            min-height: 0px;
+            min-width: 0px;
+            max-height: none;
+            max-width: none;
+            text-align: left;
+            line-height: 56px;
+            letter-spacing: 1px;
+            font-weight: 500;
+            font-size: 15px;
+            padding-left: 39px;
+            padding-right: 39px;
+            transform-origin: 50% 50% 0px;
+            opacity: 1;
+            transform: translate(0px);
+            visibility: visible;
+            border-radius: 0px;
+            border-color: rgb(255, 255, 255);
+            border-style: none;
+        }
+
+        .blueButton {
+            padding: 10px 14px 10px 14px;
+            margin: 4px;
+            font-size: 12px;
+            font-weight: normal;
+            letter-spacing: 1px;
+            cursor: pointer;
+            background: deepskyblue;
+            color: white;
+            border-style: outset;
+            border: 1px solid;
+            border-color: #007bff;
+            text-decoration: none;
+            border-radius: 7px 7px 7px 7px;
+            transition: border 0.3s;
+            text-decoration: none;
+            height: 44px;
+        }
+        
+        body {
+            background: white !important;
+            min-height: 100%;
+        }
+        input[type='text']{
+            display: block;
+            width: 250px;
+            font-family: 'open sans', 'Roboto', 'Lato', sans-serif;
+            font-size: 14px;
+            appearance: none;
+            box-shadow: none;
+            padding: 10px;
+            border: solid 2px #c9c9c9;
+            border-radius: 7px 7px 7px 7px;
+            transition: border 0.3s;
+            color: #666666;
+            
+            background-color: transparent;
+            border: none;
+            border: 1px solid #f2f2f2;
+            /* background-color: #ffffff; */
+            border-radius: 0;
+            outline: none;
+            height: 2rem;
+            /* width: 100%; */
+            font-size: 14px;
+            /* margin: 0 0 8px 0; */
+            margin: 8px;
+            padding: 8px;
+            -webkit-box-shadow: none;
+            box-shadow: none;
+            -webkit-box-sizing: content-box;
+            box-sizing: content-box;
+            -webkit-transition: border .3s, -webkit-box-shadow .3s;
+            transition: border .3s, -webkit-box-shadow .3s;
+            transition: box-shadow .3s, border .3s;
+            transition: box-shadow .3s, border .3s, -webkit-box-shadow .3s;
+            
+            background-color: ghostwhite;
+            
+            color: rgba(0, 0, 0, 0.42);
+            border-bottom: 1px dotted rgba(0, 0, 0, 0.42);
+            
+            display:inline;
+            margin:10px;          
+        }
+        input[type='date']{
+            display:inline;
+            margin:10px;
+        }
+        .slider-checkbox{
+            display:inline;
+            margin:10px;
+        }
+        fieldset{
+            padding: 2px;
+            border: 1px solid #a5d4e7;
+            width:fit-content;
+            border-radius:5px;
+            padding:10px;
+            margin:15px;
+            background-color: ghostwhite;
+        }
+        legend{
+            -webkit-box-sizing: border-box;
+            box-sizing: border-box;
+            color: inherit;
+            display: table;
+            max-width: 100%;
+            padding: 0;
+            white-space: normal;
+            background-color:#adadad;
+            color:#F0E8E0;
+            font-size:14px;
+            border-radius: 5px;
+            padding:5px;
+        }
+        input:required,
+        select:required,
+        textarea:required {
+            border-color: salmon !important;
+        }
+        input:required + label {
+            color: salmon;
+        }
+        
+        input:valid,
+        select:valid,
+        textarea:valid {
+            border-color: #c9c9c9 !important;
+        }
+        input:valid + label {
+            color: #000;
+        }
+        label {
+            display:inline-block;
+            
+            font-size: 0.8rem;
+            color: #9e9e9e;
+        }
+        .close-window {
+            right: 0px;
+            top: 0px;
+        }
+        .blueButton {
+            background-color: rgb(17, 40, 124);
+            font-family: "Work Sans";
+            text-transform: uppercase;
+            height: auto;
+            width: auto;
+            color: rgb(255, 255, 255);
+            text-decoration: none;
+            white-space: nowrap;
+            min-height: 0px;
+            min-width: 0px;
+            max-height: none;
+            max-width: none;
+            text-align: left;
+            line-height: 56px;
+            letter-spacing: 1px;
+            font-weight: 500;
+            font-size: 15px;
+            padding-left: 39px;
+            padding-right: 39px;
+            transform-origin: 50% 50% 0px;
+            opacity: 1;
+            transform: translate(0px);
+            visibility: visible;
+            border-radius: 0px;
+            border-color: rgb(255, 255, 255);
+            border-style: none;
+        }
+        .blueButton:hover {
+            background-color: rgb(13, 31, 97);
+        }
+        .canButton{
+            background-color: grey;         
+            color: white;
+            border-radius: 4px;
+            border-color: grey;
+            padding: 5px;
+        }
+        .canButton:hover {
+            cursor: pointer;
+            background-color: darkgrey;
+        }
+        .greyButton{
+            background-color: grey;         
+            color: white;
+            border-radius: 4px;
+            border-color: grey;
+            padding: 5px;
+        }
+        .greyButton:hover {
+            cursor: pointer;
+            background-color: darkgrey;
+        }
+        
+        #targetOuter {	
+            position:relative;
+            display: inline-block;
+            text-align: center;
+            background-color: #F0E8E0;
+            width: 728px;
+            height: 90px;
+            border-radius: 4px;
+            margin-left:20px;
+        }
+        
+        .inputFile {
+            padding: 5px 0px;
+            margin-top:8px;	
+            background-color: #FFFFFF;
+            width: 48px;	
+            overflow: hidden;
+            opacity: 0;	
+            cursor:pointer;
+        }
+        
+        .icon-choose-image {
+            position: absolute;
+            opacity: 0.3;
+            top: 50%;
+            left: 50%;
+            margin-top: -24px;
+            margin-left: -24px;
+            width: 48px;
+            height: 48px;
+        }
+        
+        h1 {
+            font-size: 24px;
+        }
+        
+        a:hover +span+ div, /* when link is hovered select i */
+        a + span:hover+ div, /* when space after link is hovered select i */
+        a + span + div:hover { /* when icon is hovered select i */
+            visibility: visible;
+        }
+
+        a +span+ div { /* in all other case hide it */
+            visibility: hidden;
+        }
+        
+        a {
+            background-color: transparent;
+            -webkit-text-decoration-skip: objects;
+    
+            color: #039be5;
+            text-decoration: none;
+            -webkit-tap-highlight-color: transparent;
+        }
+                
+        td,th{
+            padding: 12px 15px;
+           
+            display: table-cell;
+            text-align: left;
+            vertical-align: middle;
+            border-radius: 2px;
+        }
+        
+        table{
+            border-spacing: 0;
+            border-collapse: collapse;
+            background-color: #fefefe;
+            
+            border: none;
+            
+            width: 100%;
+            display: table;
+            border-collapse: collapse;
+            border-spacing: 0;
+            
+            border-collapse: collapse;
+            margin: 25px 0;
+            font-size: 0.9em;
+            font-family: sans-serif;
+            min-width: 400px;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.15);
+        }
+        
+        table tbody tr {
+            border-bottom: thin solid #dddddd;
+        }
+        
+        table tbody tr:hover {
+            background-color: #F0E68C;
+        }
+        
+        
+        .stars {
+            width:100%;
+            height:26px;
+            color:white;
+            margin-bottom:20px;
+            background: url('../images/star-solid.svg'), repeat-x;
+            filter:  brightness(0) invert(1);
+        }
+        .stars:hover {
+            filter:  brightness(0) invert(1);
+        }
+        #db_content {
+            padding-left: 0px !important;
+        }
+        
+        div {
+            font-size: 14px;
+        }
+        
+        input:not([type]), input[type=text]:not(.browser-default), input[type=password]:not(.browser-default), input[type=email]:not(.browser-default), input[type=url]:not(.browser-default), input[type=time]:not(.browser-default), input[type=date]:not(.browser-default), input[type=datetime]:not(.browser-default), input[type=datetime-local]:not(.browser-default), input[type=tel]:not(.browser-default), input[type=number]:not(.browser-default), input[type=search]:not(.browser-default), textarea.materialize-textarea {
+            background-color: ghostwhite;
+        }
+        .boxShadow {box-shadow: inset 0 -3em 3em rgba(0, 0, 0, 0.1), 0 0 0 2px rgb(255, 255, 255),
+                                0.3em 0.3em 1em rgba(0, 0, 0, 0.3);}
+        
+        .collapsible {
+            background-color: #777;
+            color: white;
+            cursor: pointer;
+            padding: 18px;
+            width: 100%;
+            border: none;
+            text-align: left;
+            outline: none;
+            font-size: 15px;
+        }
+
+        .active, .collapsible:hover {
+            background-color: #555;
+        }
+        
+        .completed {
+            background-color: #50C878;
+            color: white;
+            cursor: pointer;
+            padding: 18px;
+            width: 100%;
+            border: none;
+            text-align: left;
+            outline: none;
+            font-size: 15px;
+        }
+
+        .active, .completed:hover {
+            background-color: #5F8575;
+        }
+
+        .content {
+            padding: 0 18px;
+            overflow: hidden;
+            background-color: #f1f1f1;
+            min-height: inherit !important;
+        }
+        
+        input[type="text"] {
+            width: 90px;
+        }
+                
+        .verify {
+            background-color: #F8DE7E;
+        }
+        .verify legend {
+            background-color:#FFBF00;
+            color: #000000;
+        }
+        
+        .instance {
+            font-style: normal;
+            font-size: 9px;
+            letter-spacing: 1px;
+            background-color: #999;
+            padding: 4px;
+            border-radius: 7px;
+        }
+        .recorded {
+            font-style: normal;
+            font-size: 22px;
+            letter-spacing: 1px;
+            background-color: transparent;
+            padding: 4px;
+            border-radius: 0px;
+            text-align: center;
+            width: 100%;
+            background-color: #5F8575;
+            border-bottom-left-radius: 7px;
+            border-bottom-right-radius: 7px;
+            box-shadow: 0px 10px 5px #444;
+        }
+        .recorded span {
+            font-style: normal;
+            font-size: 22px;
+            letter-spacing: 1px;
+            background-color: transparent;
+            padding: 4px;
+            border-radius: 0px;
+            text-align: center;
+            width: 50%;
+            color: ghostwhite;
+            background-color: indianred;
+            border-radius: 7px;
+        }
+        
+        .posName {
+            font-style: bold;
+            font-size: 22px;
+            letter-spacing: 1px;
+        }
+        .posName a:hover{
+            color: #41b5fe;
+        }
+        
+        .bar-container {
+            width: 100%;
+            vertical-align: middle;
+            display: flex;
+        }
+        .bar-background {
+            flex-grow: 1;
+            background: #b5b5b5;
+            height: 22px;
+            display: inline-block;
+            border-radius: 7px;
+        }
+        .key-r {
+            font-weight: bold;
+            color: ghostwhite;
+            background: #ff0803;
+            height: 100%;
+            display: inline-block;
+            letter-spacing: 1px;
+        }
+        .key-r-letter {
+            color: #ff0803;
+            background: #ddd;
+            width: 20px;
+            text-align: center;
+            font-weight: bold;
+            display: inline-block;
+            margin: 10px;
+        }
+        .key-d {
+            font-weight: bold;
+            color: ghostwhite;
+            background: #0000ff;
+            height: 100%;
+            display: inline-block;
+            letter-spacing: 1px;
+        }
+        .key-d-letter {
+            color: #0000ff;
+            background: #ddd;
+            width: 20px;
+            text-align: center;
+            font-weight: bold;
+            display: inline-block;
+            margin: 10px;
+        }
+        .key-n {
+            font-weight: bold;
+            color: #333;
+            background: #60c659;
+            height: 100%;
+            display: inline-block;
+            letter-spacing: 1px;
+        }
+        .key-n-letter {
+            color: #60c659;
+            background: #ddd;
+            width: 20px;
+            text-align: center;
+            font-weight: bold;
+            display: inline-block;
+            margin: 10px;
+        }
+        .key-g {
+            background: #e5053a;
+            height: 100%;
+            display: inline-block;
+            letter-spacing: 1px;
+        }
+        .key-g-letter {
+            color: #e5053a;
+            background: #ddd;
+            width: 20px;
+            text-align: center;
+            font-weight: bold;
+            display: inline-block;
+            margin: 10px;
+        }
+        .key-a {
+            font-weight: bold;
+            color: #333;
+            background: #c1a875;
+            height: 100%;
+            display: inline-block;
+            letter-spacing: 1px;
+        }
+        .key-a-letter {
+            color: #c1a875;
+            background: #ddd;
+            width: 20px;
+            text-align: center;
+            font-weight: bold;
+            display: inline-block;
+            margin: 10px;
+        }
+        .key-o {
+            font-weight: bold;
+            color: ghostwhite;
+            background: #000;
+            height: 100%;
+            display: inline-block;
+            letter-spacing: 1px;
+        }
+        .key-o-letter {
+            color: #000;
+            background: #ddd;
+            width: 20px;
+            text-align: center;
+            font-weight: bold;
+            display: inline-block;
+            margin: 10px;
+        }
+        
+        .partyCan {
+            width: 100%;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+        
+        .flex {
+            display:flex;
+            -webkit-flex-wrap: wrap;
+            flex-wrap: wrap;
+            min-height: 800px;
+        }
+        
+        .flexbox{
+            display: flex;
+            background-color: ghostwhite;
+            border-radius: 7px;
+        }
+        
+        .pieButton {
+            font-size: 12px;
+            font-weight: normal;
+            letter-spacing: 1px;    
+            cursor:pointer;
+            background: coral;
+            color:white;
+            border-style: outset;
+            border: 1px solid;
+            border-color: chocolate;
+            text-decoration: none;
+            border-radius: 4px;
+            transition: border 0.3s;
+            text-decoration: none;
+        }
+        .pieButton:hover {
+            background: chocolate;  
+            border-color: white;
+            color: white;
+        }
+        
+        .styled-table thead tr {
+            background-color: ghostwhite;
+        }
+        
+        .candidate{
+            font-size: 15px;
+        }
+        .votesCast{
+            font-style: oblique;
+            font-size: 14px;
+            letter-spacing: 1px;
+            font-weight: bold;
+            padding-left: 4px;
+            color: #9e9e9e;
+            border-top: 1px solid #aaa;
+            padding-top: 10px;
+        }
+        
+        .canName{
+            cursor: pointer;
+        }
+        .canName:hover{
+            color: #41b5fe;
+        }
+        
+        /*Modals*/
+        .modalTop{
+            position: fixed;
+            width: 100%;
+            height: 100%;
+            left: 0;
+            top: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            align-content: center;
+            flex-direction: row;
+            z-index:10000;
+        }
+        .modalBlackout {
+            background-color: black;
+            width: 100%;
+            height: 100%;
+            position: absolute;
+            z-index: 2;
+            opacity: .5;
+        }
+        .modalInner {
+            z-index: 3;
+            box-shadow: 0px 0px 20px 3px rgb(0 0 0 / 0.4);
+            border-radius: 7px;
+            background-color: white;
+            padding: 10px;
+            max-height: 1000px;
+        }
+        
+        @media only screen and (max-width: 400px) {
+            .posName {
+                font-size: 16px;
+            }
+            .bar-container {
+            }
+        }
+    </style>
+</head>
+<script>
+    function getDuration(target) {
+        var currentTop = $(window).scrollTop(),
+                rate = 0.5, // 1000px/500ms
+                distance;
+        distance = Math.abs(currentTop - target);
+        return distance * rate;
+    }
+    function page_scroll(){
+        $("html, body").animate({ scrollTop: ($(document).height()*15) }, 220000, "linear");
+    }
+</script>
+<body>
+<div id='db_content' style='width:98vw;height:98vh;'><input type="hidden" name="election_id" id="election_id" value="kMHxTGTcbgqJCJ226HeO" readonly /><input type="hidden" name="position_id" id="position_id" value="" readonly /><div style='height:100%;'><div id ='container' style='overflow:auto;'>            <fieldset style="margin:0 auto;">
+                <legend style="width:100%;font-size:25px;padding-bottom:8px;">                      
+                    <div style="display:flex;align-items:center;justify-content:space-evenly;padding:10px;flex-wrap:wrap;">
+                        <span style='font-size:25px;'>Pike County General Election 2026</span>                        <span style="display:flex;align-items:center;background-color:#dcdcdc;padding:3px;border-radius:5px;color:black;"><i class="fa fa-check-square-o fa-lg" aria-hidden="true" style="color:orange"></i> <span style="margin-left:2px;">Projected Winner</span></span>
+                        <span style="display:flex;align-items:center;background-color:#dcdcdc;padding:3px;border-radius:5px;color:black;"><i class="fa fa-check-square-o fa-lg" aria-hidden="true" style="color:#50C878"></i> <span style="margin-left:2px;">Official Winner</span></span>
+                    </div>
+                    <label style="width:100%;font-style:oblique;font-size:18px;letter-spacing:1px;color:black;background:#dcdcdc;padding:4px;border-radius:7px;">Status: POLLS CLOSED - TALLYING RESULTS</label>                       
+                    <label style='width:100%;font-style:oblique;font-size:20px;letter-spacing:1px;color:black;background:#dcdcdc;padding:4px;border-radius:7px;margin-top:5px;'><div style='display:flex;flex-direction:row;'><div>Voting Locations: </div><div class='bar-container' style='width:initial;background-color:transparent;position:relative;flex-grow:1;margin-left:5px;'><div class='bar-background' style='width:initial;height:initial;background-color:darkgrey;flex-grow:1;'><div style="width:100%;background-color:mediumseagreen;border-radius: 7px;">&nbsp;</div></div><span style='position:absolute;right:10px;'>7/7 Reported</span></div></div></label>                </legend>
+                <div style="display:flex;flex-direction:column;gap:10px;">
+            <div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=kMHxTGTcbgqJCJ226HeO&if=0&unq=pikeingov&position_id=ha41mbAjotIw5gQlyJlu">Indiana Secretary Of State  </a></div><div class='votesCast'>Total Cast Votes: 3,736</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="nJsOkCRx1yGslXdntjpg" data-position="ha41mbAjotIw5gQlyJlu">Max Engling</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:orange;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:60.25%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">60.25% - <span style="font-size:12px;"><i>2,251</i></span></div></div></div></div></label><br/><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-d-letter">D</div><a class="candidate canName" data-candidate="6TF7igr6e3C3MUkmGNVF" data-position="ha41mbAjotIw5gQlyJlu">Beau Bayh</a> </div><div class="bar-container"><div class="bar-background"><div style="width:33.81%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-d"><div style="text-wrap:nowrap;margin-left:5px;">33.81% - <span style="font-size:12px;"><i>1,263</i></span></div></div></div></div></label><br/><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-o-letter">L</div><a class="candidate canName" data-candidate="02wrVKzQy31N24m2CP1P" data-position="ha41mbAjotIw5gQlyJlu">Lauri A. Shillings</a> </div><div class="bar-container"><div class="bar-background"><div style="width:2.68%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-o"><div style="text-wrap:nowrap;margin-left:5px;">2.68% - <span style="font-size:12px;"><i>100</i></span></div></div></div></div></label><br/><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-o-letter">O</div><a class="candidate canName" data-candidate="jsoMSUYEfsvIBTMzX3pc" data-position="ha41mbAjotIw5gQlyJlu">Greg Ballard</a> </div><div class="bar-container"><div class="bar-background"><div style="width:3.24%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-o"><div style="text-wrap:nowrap;margin-left:5px;">3.24% - <span style="font-size:12px;"><i>121</i></span></div></div></div></div></label><br/><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-o-letter">O</div><a class="candidate canName" data-candidate="jg1fejRQGDw43OLabMqK" data-position="ha41mbAjotIw5gQlyJlu">Andrew Delano</a> </div><div class="bar-container"><div class="bar-background"><div style="width:0.03%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-o"><div style="text-wrap:nowrap;margin-left:5px;">0.03% - <span style="font-size:12px;"><i>1</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=kMHxTGTcbgqJCJ226HeO&if=0&unq=pikeingov&position_id=L39M0MIHRi7hU2EqWIcG">Indiana State Comptroller (Auditor Of State)</a></div><div class='votesCast'>Total Cast Votes: 3,655</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="p19FwSzmDLnJl8nIn9uZ" data-position="L39M0MIHRi7hU2EqWIcG">Elise Nieshalla</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:orange;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:65.20%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">65.20% - <span style="font-size:12px;"><i>2,383</i></span></div></div></div></div></label><br/><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-d-letter">D</div><a class="candidate canName" data-candidate="PGYk4yjVAk70BvpEg5uO" data-position="L39M0MIHRi7hU2EqWIcG">Jessica Bailey</a> </div><div class="bar-container"><div class="bar-background"><div style="width:30.75%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-d"><div style="text-wrap:nowrap;margin-left:5px;">30.75% - <span style="font-size:12px;"><i>1,124</i></span></div></div></div></div></label><br/><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-o-letter">L</div><a class="candidate canName" data-candidate="oivfZjxIrrWZPvO0KuEv" data-position="L39M0MIHRi7hU2EqWIcG">John Schick</a> </div><div class="bar-container"><div class="bar-background"><div style="width:4.05%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-o"><div style="text-wrap:nowrap;margin-left:5px;">4.05% - <span style="font-size:12px;"><i>148</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=kMHxTGTcbgqJCJ226HeO&if=0&unq=pikeingov&position_id=jNxzwRjstCtsK2PgSz15">Indiana Treasurer Of State </a></div><div class='votesCast'>Total Cast Votes: 3,642</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="LmdfSBkmyiFWGhdi" data-position="jNxzwRjstCtsK2PgSz15">Daniel Elliott</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:orange;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:71.66%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">71.66% - <span style="font-size:12px;"><i>2,610</i></span></div></div></div></div></label><br/><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-d-letter">D</div><a class="candidate canName" data-candidate="5FmdPLv28eb0jPe4KJ0l" data-position="jNxzwRjstCtsK2PgSz15">Coumba Kebe</a> </div><div class="bar-container"><div class="bar-background"><div style="width:28.34%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-d"><div style="text-wrap:nowrap;margin-left:5px;">28.34% - <span style="font-size:12px;"><i>1,032</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=kMHxTGTcbgqJCJ226HeO&if=0&unq=pikeingov&position_id=A3G3vLwqFkQtKaILwkeN">United States Representative, Indiana District 8</a></div><div class='votesCast'>Total Cast Votes: 3,757</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="NkwhVomN8ugPtHgH" data-position="A3G3vLwqFkQtKaILwkeN">Mark Messmer</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:orange;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:67.21%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">67.21% - <span style="font-size:12px;"><i>2,525</i></span></div></div></div></div></label><br/><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-d-letter">D</div><a class="candidate canName" data-candidate="kgsUUVVe2m2KJehZfLln" data-position="A3G3vLwqFkQtKaILwkeN">Mary Allen</a> </div><div class="bar-container"><div class="bar-background"><div style="width:32.79%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-d"><div style="text-wrap:nowrap;margin-left:5px;">32.79% - <span style="font-size:12px;"><i>1,232</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=kMHxTGTcbgqJCJ226HeO&if=0&unq=pikeingov&position_id=hFCa9ehq1Cwa0XnCtWLn">Indiana State Senator, District 48</a></div><div class='votesCast'>Total Cast Votes: 3,757</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="xCrluqByVXZUNlqoijfU" data-position="hFCa9ehq1Cwa0XnCtWLn">Daryl Schmitt</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:orange;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:68.86%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">68.86% - <span style="font-size:12px;"><i>2,587</i></span></div></div></div></div></label><br/><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-d-letter">D</div><a class="candidate canName" data-candidate="IhCL6ALBZi3flCpFueuC" data-position="hFCa9ehq1Cwa0XnCtWLn">Bradley (Brad) Hochgesang</a> </div><div class="bar-container"><div class="bar-background"><div style="width:31.14%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-d"><div style="text-wrap:nowrap;margin-left:5px;">31.14% - <span style="font-size:12px;"><i>1,170</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=kMHxTGTcbgqJCJ226HeO&if=0&unq=pikeingov&position_id=xETsUjyeRB6pfdUwUq8z">Indiana State Representative, District 063</a></div><div class='votesCast'>Total Cast Votes: 894</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="I1ZzNITksOKWZsx4" data-position="xETsUjyeRB6pfdUwUq8z">Amy L Kippenbrock</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:orange;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:69.13%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">69.13% - <span style="font-size:12px;"><i>618</i></span></div></div></div></div></label><br/><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-d-letter">D</div><a class="candidate canName" data-candidate="nnnfPL9rBLrLK2DhSU4C" data-position="xETsUjyeRB6pfdUwUq8z">Tiffanie Arthur</a> </div><div class="bar-container"><div class="bar-background"><div style="width:30.87%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-d"><div style="text-wrap:nowrap;margin-left:5px;">30.87% - <span style="font-size:12px;"><i>276</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=kMHxTGTcbgqJCJ226HeO&if=0&unq=pikeingov&position_id=YjZwnjC98HaKmVufpiYS">Indiana State Representative, District 075</a></div><div class='votesCast'>Total Cast Votes: 2,802</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="BrFDcOHBFLUrnndC" data-position="YjZwnjC98HaKmVufpiYS">Cindy Ledbetter</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:orange;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:69.45%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">69.45% - <span style="font-size:12px;"><i>1,946</i></span></div></div></div></div></label><br/><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-d-letter">D</div><a class="candidate canName" data-candidate="peCDmDrd8hzCBCWYEZBu" data-position="YjZwnjC98HaKmVufpiYS">Mason Barclay</a> </div><div class="bar-container"><div class="bar-background"><div style="width:30.55%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-d"><div style="text-wrap:nowrap;margin-left:5px;">30.55% - <span style="font-size:12px;"><i>856</i></span></div></div></div></div></label><br/><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-o-letter">I</div><a class="candidate canName" data-candidate="jNBv7F2WlXvzM7jj2nHd" data-position="YjZwnjC98HaKmVufpiYS">Jim Shields</a> </div><div class="bar-container"><div class="bar-background"><div style="width:0.00%;padding-left:0px;;background:;display:inline-block;border-radius: 7px;" class="key-o"><div style="text-wrap:nowrap;margin-left:5px;">0.00% - <span style="font-size:12px;"><i>0</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=kMHxTGTcbgqJCJ226HeO&if=0&unq=pikeingov&position_id=kjaJipGlaDP89Ym7orUa">Prosecuting Attorney of Pike County, 83rd Judicial Circuit</a></div><div class='votesCast'>Total Cast Votes: 3,035</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="ekHhHO9GeqSQpSVVIksU" data-position="kjaJipGlaDP89Ym7orUa">Darrin E. McDonald</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:orange;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:100.00%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">100.00% - <span style="font-size:12px;"><i>3,035</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=kMHxTGTcbgqJCJ226HeO&if=0&unq=pikeingov&position_id=1pZKnr73mzqhLPMiOCDz">Pike County Auditor</a></div><div class='votesCast'>Total Cast Votes: 2,981</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="BzsZZtzZ9vV9ohC0k0VF" data-position="1pZKnr73mzqhLPMiOCDz">Audra Warner</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:orange;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:100.00%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">100.00% - <span style="font-size:12px;"><i>2,981</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=kMHxTGTcbgqJCJ226HeO&if=0&unq=pikeingov&position_id=EtVKlGRh284a4sfFHi8f">Pike County Recorder</a></div><div class='votesCast'>Total Cast Votes: 3,022</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="qwXPKVcsVW6qd2Kod0PW" data-position="EtVKlGRh284a4sfFHi8f">Misty Coleman</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:orange;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:100.00%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">100.00% - <span style="font-size:12px;"><i>3,022</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=kMHxTGTcbgqJCJ226HeO&if=0&unq=pikeingov&position_id=PZqxJwa2C8kFFucrMzmB">Pike County Sheriff</a></div><div class='votesCast'>Total Cast Votes: 3,093</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="1BNuGUCwAqH1T1wV5x9t" data-position="PZqxJwa2C8kFFucrMzmB">Buck A Seger</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:orange;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:100.00%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">100.00% - <span style="font-size:12px;"><i>3,093</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=kMHxTGTcbgqJCJ226HeO&if=0&unq=pikeingov&position_id=1bdSxAhBmQ6Lg2J0VoiB">Pike County Assessor</a></div><div class='votesCast'>Total Cast Votes: 2,961</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="1l1cnPaTlYbbcPBt" data-position="1bdSxAhBmQ6Lg2J0VoiB">Michael L Goodpaster</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:orange;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:100.00%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">100.00% - <span style="font-size:12px;"><i>2,961</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=kMHxTGTcbgqJCJ226HeO&if=0&unq=pikeingov&position_id=eVwqD4X2Upwg3f0IBAN8">Pike County Commissioner District 2</a></div><div class='votesCast'>Total Cast Votes: 3,588</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="NrEMOY4P8mh685QCJ4pw" data-position="eVwqD4X2Upwg3f0IBAN8">Mark Flint</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:orange;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:59.39%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">59.39% - <span style="font-size:12px;"><i>2,131</i></span></div></div></div></div></label><br/><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-o-letter">I</div><a class="candidate canName" data-candidate="MhWrXlkT03szEYgsuF1X" data-position="eVwqD4X2Upwg3f0IBAN8">Shirley VanMeter</a> </div><div class="bar-container"><div class="bar-background"><div style="width:40.61%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-o"><div style="text-wrap:nowrap;margin-left:5px;">40.61% - <span style="font-size:12px;"><i>1,457</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=kMHxTGTcbgqJCJ226HeO&if=0&unq=pikeingov&position_id=5i298GJvPWdLadYLxpoE">Pike County Council District 1</a></div><div class='votesCast'>Total Cast Votes: 742</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="HSsQQM39sDUGA3Z1DMT0" data-position="5i298GJvPWdLadYLxpoE">Randy Harris</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:orange;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:100.00%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">100.00% - <span style="font-size:12px;"><i>742</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=kMHxTGTcbgqJCJ226HeO&if=0&unq=pikeingov&position_id=eszdZxgiLdeQQfPthR0j">Pike County Council District 2 </a></div><div class='votesCast'>Total Cast Votes: 784</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="UXzJ53OLRKhaZM0lnCDc" data-position="eszdZxgiLdeQQfPthR0j">Jon W Craig</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:orange;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:100.00%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">100.00% - <span style="font-size:12px;"><i>784</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=kMHxTGTcbgqJCJ226HeO&if=0&unq=pikeingov&position_id=jEhn5YHX5s03QN08j42O">Pike County Council District 3</a></div><div class='votesCast'>Total Cast Votes: 661</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="G7daQaD5z5PNKo5Xdl0D" data-position="jEhn5YHX5s03QN08j42O">Max D Elliott</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:orange;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:100.00%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">100.00% - <span style="font-size:12px;"><i>661</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=kMHxTGTcbgqJCJ226HeO&if=0&unq=pikeingov&position_id=Nxn9fGtcaswZGqJsimoz">Pike County Council District 4 </a></div><div class='votesCast'>Total Cast Votes: 703</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="nFB40JxecsrYunnKDoTA" data-position="Nxn9fGtcaswZGqJsimoz">Travis C Troutman</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:orange;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:100.00%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">100.00% - <span style="font-size:12px;"><i>703</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=kMHxTGTcbgqJCJ226HeO&if=0&unq=pikeingov&position_id=AoLITktZsjOgAt7iPgr2">Clay Township Trustee, Pike County</a></div><div class='votesCast'>Total Cast Votes: 74</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="U5RkPYYYxV25rTvyCGOo" data-position="AoLITktZsjOgAt7iPgr2">John B (Joe) Davidson</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:orange;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:100.00%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">100.00% - <span style="font-size:12px;"><i>74</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=kMHxTGTcbgqJCJ226HeO&if=0&unq=pikeingov&position_id=7HXnCCYyzwfqQIKNCmDR">Jefferson Township Trustee, Pike County</a></div><div class='votesCast'>Total Cast Votes: 484</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="PSKDvfxk0907TgEBkXhI" data-position="7HXnCCYyzwfqQIKNCmDR">Danielle Houtsch</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:orange;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:100.00%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">100.00% - <span style="font-size:12px;"><i>484</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=kMHxTGTcbgqJCJ226HeO&if=0&unq=pikeingov&position_id=zyF06PY0xiwbbQnYh7M8">Lockhart Township Trustee, Pike County</a></div><div class='votesCast'>Total Cast Votes: 233</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="8YnLGuMHAfzyEc6I1EjI" data-position="zyF06PY0xiwbbQnYh7M8">Sherry Meyer</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:orange;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:100.00%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">100.00% - <span style="font-size:12px;"><i>233</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=kMHxTGTcbgqJCJ226HeO&if=0&unq=pikeingov&position_id=6IzN1DxSPs3ynvyno0PG">Logan Township Trustee, Pike County</a></div><div class='votesCast'>Total Cast Votes: 55</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-d-letter">D</div><a class="candidate canName" data-candidate="ontDw8yH2TREe2nPR75V" data-position="6IzN1DxSPs3ynvyno0PG">Janet Church</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:orange;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:100.00%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-d"><div style="text-wrap:nowrap;margin-left:5px;">100.00% - <span style="font-size:12px;"><i>55</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=kMHxTGTcbgqJCJ226HeO&if=0&unq=pikeingov&position_id=IWPyLDkgpeqGUlTuiJ6j">Madison Township Trustee, Pike County</a></div><div class='votesCast'>Total Cast Votes: 101</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="BKYN7QdblqNQY0FyMN1l" data-position="IWPyLDkgpeqGUlTuiJ6j">Carol Sue Sutton</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:orange;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:100.00%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">100.00% - <span style="font-size:12px;"><i>101</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=kMHxTGTcbgqJCJ226HeO&if=0&unq=pikeingov&position_id=33XDa5sUqcmQm9W5lhzR">Monroe Township Trustee, Pike County</a></div><div class='votesCast'>Total Cast Votes: 189</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="JNotb5thdzdoDeBJoc1H" data-position="33XDa5sUqcmQm9W5lhzR">Henry W Bill Gowen</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:orange;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:56.08%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">56.08% - <span style="font-size:12px;"><i>106</i></span></div></div></div></div></label><br/><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-o-letter">I</div><a class="candidate canName" data-candidate="UWMKlE0EEl33tl8tBJvm" data-position="33XDa5sUqcmQm9W5lhzR">Dorothy A Julian</a> </div><div class="bar-container"><div class="bar-background"><div style="width:43.92%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-o"><div style="text-wrap:nowrap;margin-left:5px;">43.92% - <span style="font-size:12px;"><i>83</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=kMHxTGTcbgqJCJ226HeO&if=0&unq=pikeingov&position_id=qOFdkEClLU8xstPxcN4o">Patoka Township Trustee, Pike County</a></div><div class='votesCast'>Total Cast Votes: 670</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="uv5PLmaeCmCpDpwxAwyL" data-position="qOFdkEClLU8xstPxcN4o">Missy K Hathaway</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:orange;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:100.00%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">100.00% - <span style="font-size:12px;"><i>670</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=kMHxTGTcbgqJCJ226HeO&if=0&unq=pikeingov&position_id=JAWlwAjzSiXZfjhemOpG">Washington Township Trustee, Pike County</a></div><div class='votesCast'>Total Cast Votes: 1,034</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="tVICw6TJLiEJ7RES1VAz" data-position="JAWlwAjzSiXZfjhemOpG">Marie N Boyd</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:orange;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:100.00%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">100.00% - <span style="font-size:12px;"><i>1,034</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=kMHxTGTcbgqJCJ226HeO&if=0&unq=pikeingov&position_id=9vny4hw5nPIGOhPE5kd6">Clay Township Board Member, Pike County</a></div><div class='votesCast'>Total Cast Votes: 92</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="U5RkPYYYxV25rTvyCGOo" data-position="9vny4hw5nPIGOhPE5kd6">John B (Joe) Davidson</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:orange;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:61.96%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">61.96% - <span style="font-size:12px;"><i>57</i></span></div></div></div></div></label><br/><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="qQPvBDl3jMSBqPzgewhw" data-position="9vny4hw5nPIGOhPE5kd6">Stephanie McKinney</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:orange;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:38.04%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">38.04% - <span style="font-size:12px;"><i>35</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=kMHxTGTcbgqJCJ226HeO&if=0&unq=pikeingov&position_id=pG8CJAAPzUb5vP6T1vlE">Jefferson Township Board Member, Pike County</a></div><div class='votesCast'>Total Cast Votes: 754</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-d-letter">D</div><a class="candidate canName" data-candidate="YzaRxKFQbKkmqDPdaKl0" data-position="pG8CJAAPzUb5vP6T1vlE">Chris Burkhart</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:orange;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:36.60%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-d"><div style="text-wrap:nowrap;margin-left:5px;">36.60% - <span style="font-size:12px;"><i>276</i></span></div></div></div></div></label><br/><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-d-letter">D</div><a class="candidate canName" data-candidate="R0v1Hbqy2vxOr3C9J9Om" data-position="pG8CJAAPzUb5vP6T1vlE">Linda G Teague</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:orange;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:32.89%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-d"><div style="text-wrap:nowrap;margin-left:5px;">32.89% - <span style="font-size:12px;"><i>248</i></span></div></div></div></div></label><br/><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-d-letter">D</div><a class="candidate canName" data-candidate="WZghoC4SsPq0JR0gJbD9" data-position="pG8CJAAPzUb5vP6T1vlE">Jerry Traylor</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:orange;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:30.50%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-d"><div style="text-wrap:nowrap;margin-left:5px;">30.50% - <span style="font-size:12px;"><i>230</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=kMHxTGTcbgqJCJ226HeO&if=0&unq=pikeingov&position_id=hxqz5nyl4qfYrFr3xwPg">Lockhart Township Board Member, Pike County</a></div><div class='votesCast'>Total Cast Votes: 612</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="oNE2PDSLvIvO2oH7iG7q" data-position="hxqz5nyl4qfYrFr3xwPg">Max Carlisle</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:orange;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:28.10%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">28.10% - <span style="font-size:12px;"><i>172</i></span></div></div></div></div></label><br/><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="0HCXJdrgN01SCGC7sUnp" data-position="hxqz5nyl4qfYrFr3xwPg">Rex O Carlisle</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:orange;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:25.98%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">25.98% - <span style="font-size:12px;"><i>159</i></span></div></div></div></div></label><br/><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="334eabAF6N2vW5s5vpS7" data-position="hxqz5nyl4qfYrFr3xwPg">Justin Meyerholtz</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:orange;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:27.94%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">27.94% - <span style="font-size:12px;"><i>171</i></span></div></div></div></div></label><br/><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-d-letter">D</div><a class="candidate canName" data-candidate="HTJL7iBNQCfEBtSGuHzt" data-position="hxqz5nyl4qfYrFr3xwPg">Amy Gonnerman</a> </div><div class="bar-container"><div class="bar-background"><div style="width:17.97%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-d"><div style="text-wrap:nowrap;margin-left:5px;">17.97% - <span style="font-size:12px;"><i>110</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=kMHxTGTcbgqJCJ226HeO&if=0&unq=pikeingov&position_id=QTD3op19GG30NcszMwwn">Madison Township Board Member, Pike County</a></div><div class='votesCast'>Total Cast Votes: 131</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="Fvvd6rMGwaQIO8LI5UCi" data-position="QTD3op19GG30NcszMwwn">Jeffrey R Davis II</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:orange;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:56.49%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">56.49% - <span style="font-size:12px;"><i>74</i></span></div></div></div></div></label><br/><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="QpclR45cOkpMV9FqbRlT" data-position="QTD3op19GG30NcszMwwn">David W Ice</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:orange;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:43.51%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">43.51% - <span style="font-size:12px;"><i>57</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=kMHxTGTcbgqJCJ226HeO&if=0&unq=pikeingov&position_id=ggbF2TGSdRg0a0EmJCUI">Monroe Township Board Member, Pike County</a></div><div class='votesCast'>Total Cast Votes: 348</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-d-letter">D</div><a class="candidate canName" data-candidate="ZHwEBL8qADM3TQrEqTwG" data-position="ggbF2TGSdRg0a0EmJCUI">Elaine Barrett</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:orange;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:38.51%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-d"><div style="text-wrap:nowrap;margin-left:5px;">38.51% - <span style="font-size:12px;"><i>134</i></span></div></div></div></div></label><br/><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-d-letter">D</div><a class="candidate canName" data-candidate="5tNnyt1TYifYRhUQyNlf" data-position="ggbF2TGSdRg0a0EmJCUI">Linda Lou Richey</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:orange;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:27.87%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-d"><div style="text-wrap:nowrap;margin-left:5px;">27.87% - <span style="font-size:12px;"><i>97</i></span></div></div></div></div></label><br/><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-d-letter">D</div><a class="candidate canName" data-candidate="Dnw6FMXYoK5kDs0NGPHw" data-position="ggbF2TGSdRg0a0EmJCUI">Rita Williams</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:orange;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:33.62%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-d"><div style="text-wrap:nowrap;margin-left:5px;">33.62% - <span style="font-size:12px;"><i>117</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=kMHxTGTcbgqJCJ226HeO&if=0&unq=pikeingov&position_id=M5MJDLlj8VvA4PnraOrg">Patoka Township Board Member, Pike County</a></div><div class='votesCast'>Total Cast Votes: 457</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-d-letter">D</div><a class="candidate canName" data-candidate="WfYlzn4j3y1z01kzpZHT" data-position="M5MJDLlj8VvA4PnraOrg">Bruce Barr</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:orange;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:100.00%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-d"><div style="text-wrap:nowrap;margin-left:5px;">100.00% - <span style="font-size:12px;"><i>457</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=kMHxTGTcbgqJCJ226HeO&if=0&unq=pikeingov&position_id=vMW72ETYfBW8QDgzlBue">Washington Township Board Member, Pike County</a></div><div class='votesCast'>Total Cast Votes: 2,142</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="09rn7xKZluUQu9Fe30Hy" data-position="vMW72ETYfBW8QDgzlBue">Jeffery Davis</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:orange;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:34.13%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">34.13% - <span style="font-size:12px;"><i>731</i></span></div></div></div></div></label><br/><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="iYnjW3vZ3n1FxrJC0J5d" data-position="vMW72ETYfBW8QDgzlBue">Susan Flint</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:orange;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:33.38%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">33.38% - <span style="font-size:12px;"><i>715</i></span></div></div></div></div></label><br/><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="lK1ukvUM6StG1YxBkMzy" data-position="vMW72ETYfBW8QDgzlBue">Angie Harting</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:orange;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:32.49%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">32.49% - <span style="font-size:12px;"><i>696</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=kMHxTGTcbgqJCJ226HeO&if=0&unq=pikeingov&position_id=eVYqIJGwjkJerqF5mW2r">Spurgeon Town Clerk-Treasurer</a></div><div class='votesCast'>Total Cast Votes: 27</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-o-letter">I</div><a class="candidate canName" data-candidate="oQXsrFeKbZ6l2h9YKdXH" data-position="eVYqIJGwjkJerqF5mW2r">Lisa G Rostron</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:orange;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:100.00%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-o"><div style="text-wrap:nowrap;margin-left:5px;">100.00% - <span style="font-size:12px;"><i>27</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=kMHxTGTcbgqJCJ226HeO&if=0&unq=pikeingov&position_id=DH5DEIdRi8bBBFpjEkwg">Winslow Town Clerk-Treasurer</a></div><div class='votesCast'>Total Cast Votes: 169</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-o-letter">I</div><a class="candidate canName" data-candidate="xqWCQ6WQJRxngJ7iwaBF" data-position="DH5DEIdRi8bBBFpjEkwg">Tara B Baham</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:orange;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:50.30%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-o"><div style="text-wrap:nowrap;margin-left:5px;">50.30% - <span style="font-size:12px;"><i>85</i></span></div></div></div></div></label><br/><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-o-letter">I</div><a class="candidate canName" data-candidate="9KKtgRsYUYZnqzLOGPGf" data-position="DH5DEIdRi8bBBFpjEkwg">Cynthia Brock Wells</a> </div><div class="bar-container"><div class="bar-background"><div style="width:49.70%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-o"><div style="text-wrap:nowrap;margin-left:5px;">49.70% - <span style="font-size:12px;"><i>84</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=kMHxTGTcbgqJCJ226HeO&if=0&unq=pikeingov&position_id=JjwfF6tNZI8t0B8UFFNq">Spurgeon Town Council Member, At Large</a></div><div class='votesCast'>Total Cast Votes: 71</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-o-letter">I</div><a class="candidate canName" data-candidate="bnlWwdu7ZXdNlapvzzIx" data-position="JjwfF6tNZI8t0B8UFFNq">Sandra K Barrett</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:orange;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:35.21%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-o"><div style="text-wrap:nowrap;margin-left:5px;">35.21% - <span style="font-size:12px;"><i>25</i></span></div></div></div></div></label><br/><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-o-letter">I</div><a class="candidate canName" data-candidate="ndNcOzqOz1R5Pmewyxnt" data-position="JjwfF6tNZI8t0B8UFFNq">Jack Fox</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:orange;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:29.58%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-o"><div style="text-wrap:nowrap;margin-left:5px;">29.58% - <span style="font-size:12px;"><i>21</i></span></div></div></div></div></label><br/><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-o-letter">I</div><a class="candidate canName" data-candidate="jMVLECZGTQMhlFpJGqJQ" data-position="JjwfF6tNZI8t0B8UFFNq">Doug Julian</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:orange;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:35.21%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-o"><div style="text-wrap:nowrap;margin-left:5px;">35.21% - <span style="font-size:12px;"><i>25</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=kMHxTGTcbgqJCJ226HeO&if=0&unq=pikeingov&position_id=KvUwxfXWqSiZkRTzrgSx">Winslow Town Council Member, At Large</a></div><div class='votesCast'>Total Cast Votes: 779</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-o-letter">I</div><a class="candidate canName" data-candidate="tYZCOvuYKJA0zBxWcduP" data-position="KvUwxfXWqSiZkRTzrgSx">Amy R Barber</a> </div><div class="bar-container"><div class="bar-background"><div style="width:7.70%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-o"><div style="text-wrap:nowrap;margin-left:5px;">7.70% - <span style="font-size:12px;"><i>60</i></span></div></div></div></div></label><br/><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-o-letter">I</div><a class="candidate canName" data-candidate="P5LKdwaMZLzxdFd1Sb62" data-position="KvUwxfXWqSiZkRTzrgSx">Jacob A Bolin</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:orange;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:13.86%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-o"><div style="text-wrap:nowrap;margin-left:5px;">13.86% - <span style="font-size:12px;"><i>108</i></span></div></div></div></div></label><br/><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-o-letter">I</div><a class="candidate canName" data-candidate="rVmt1VZtz8tgJ5NYlkch" data-position="KvUwxfXWqSiZkRTzrgSx">George L Bruce</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:orange;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:12.45%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-o"><div style="text-wrap:nowrap;margin-left:5px;">12.45% - <span style="font-size:12px;"><i>97</i></span></div></div></div></div></label><br/><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-o-letter">I</div><a class="candidate canName" data-candidate="lnwYfrRaBpfPRc2BjmNz" data-position="KvUwxfXWqSiZkRTzrgSx">Debra Lamb</a> </div><div class="bar-container"><div class="bar-background"><div style="width:11.17%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-o"><div style="text-wrap:nowrap;margin-left:5px;">11.17% - <span style="font-size:12px;"><i>87</i></span></div></div></div></div></label><br/><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-o-letter">I</div><a class="candidate canName" data-candidate="7kIAi3t9PSfXj8iRxDZO" data-position="KvUwxfXWqSiZkRTzrgSx">Gary W Lawrence</a> </div><div class="bar-container"><div class="bar-background"><div style="width:9.37%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-o"><div style="text-wrap:nowrap;margin-left:5px;">9.37% - <span style="font-size:12px;"><i>73</i></span></div></div></div></div></label><br/><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-o-letter">I</div><a class="candidate canName" data-candidate="mfoxKAw2tpbcb8ScjMXQ" data-position="KvUwxfXWqSiZkRTzrgSx">Joshua Popp</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:orange;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:12.58%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-o"><div style="text-wrap:nowrap;margin-left:5px;">12.58% - <span style="font-size:12px;"><i>98</i></span></div></div></div></div></label><br/><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-o-letter">I</div><a class="candidate canName" data-candidate="tz2R0NuiOGk1MKjFR4bN" data-position="KvUwxfXWqSiZkRTzrgSx">Chris Richardson</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:orange;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:12.20%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-o"><div style="text-wrap:nowrap;margin-left:5px;">12.20% - <span style="font-size:12px;"><i>95</i></span></div></div></div></div></label><br/><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-o-letter">I</div><a class="candidate canName" data-candidate="tdtVwFYj1WApWhgnNYW3" data-position="KvUwxfXWqSiZkRTzrgSx">Joni D Stafford</a> </div><div class="bar-container"><div class="bar-background"><div style="width:6.03%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-o"><div style="text-wrap:nowrap;margin-left:5px;">6.03% - <span style="font-size:12px;"><i>47</i></span></div></div></div></div></label><br/><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-o-letter">I</div><a class="candidate canName" data-candidate="0laqqTPhdveZS77dvRy3" data-position="KvUwxfXWqSiZkRTzrgSx">Alisha S Wardlow</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:orange;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:14.63%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-o"><div style="text-wrap:nowrap;margin-left:5px;">14.63% - <span style="font-size:12px;"><i>114</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=kMHxTGTcbgqJCJ226HeO&if=0&unq=pikeingov&position_id=VnAgYyImRJ3emBp5foWz">Pike County School Board, District 1</a></div><div class='votesCast'>Total Cast Votes: 2,602</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-o-letter"></div><a class="candidate canName" data-candidate="UuqCQCjCLkm3X4i8Gvqc" data-position="VnAgYyImRJ3emBp5foWz">Carla D Willis</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:orange;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:100.00%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-o"><div style="text-wrap:nowrap;margin-left:5px;">100.00% - <span style="font-size:12px;"><i>2,602</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=kMHxTGTcbgqJCJ226HeO&if=0&unq=pikeingov&position_id=inzS57ScxPkONjVQsjY7">Pike County School Board, District 2</a></div><div class='votesCast'>Total Cast Votes: 2,459</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-o-letter"></div><a class="candidate canName" data-candidate="qv1OVWJo2y7FE7tWmhA1" data-position="inzS57ScxPkONjVQsjY7">Terry R. Wornica</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:orange;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:100.00%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-o"><div style="text-wrap:nowrap;margin-left:5px;">100.00% - <span style="font-size:12px;"><i>2,459</i></span></div></div></div></div></label><br/></div></div></fieldset>        </div>                
+    </fieldset>
+</div> 
+    <!--Detail Modal-->
+    <div class="detailsModal modalTop" style="display:none;">
+        <div class='modalBlackout'></div>
+        <div class='modalInner' style="width:95%;height:95%;">
+            <div style="display:flex;flex-direction:column;height:100%;overflow:hidden;">
+                <div>
+                    <button id="detailsClose" class="greyButton"><i class="fa fa-times-circle fa-lg" aria-hidden="true"></i> Close</button>
+                </div>    
+                <h1 style="margin:0px;"> &#9874; Pike County General Election 2026 &raquo; <span id="detailsName"></span></h1>
+                <div id='detailsContainer' style='display:flex;flex-direction:column;overflow:auto;'>
+                    <table id="myTable2" class="styled-table" style="margin:0px;">
+                        
+                    </table>
+                </div>               
+            </div>
+        </div>
+    </div>
+    <!--Candidate Modal-->
+    <div class="candidateModal modalTop" style="display:none;">
+        <div class='modalBlackout'></div>
+        <div class='modalInner' style="width:70%;height:70%;">
+            <div style="display:flex;flex-direction:column;height:100%;padding:20px;overflow:hidden;">
+                
+                <div style="display:flex;flex-direction:column;height:100%;">
+                    <div style="display:flex;align-items:center;gap:20px;height:50%;">                       
+                        <div id="candidateImg" style="display:flex;align-items:center;justify-content:center;max-height:300px;max-width:300px;border:3px solid black;border-radius:200px;overflow:hidden;"></div>
+                        <div>
+                            <div id="candidateTitle" style="font-size:3rem;font-weight:bold;"></div>
+                            <div id="candidateParty" style="font-size:2.5rem;"></div>
+                        </div>
+                            
+                        <div style="flex:1;text-align:end;align-self:flex-start;">
+                            <button id="candidateClose" class="greyButton"><i class="fa fa-times-circle fa-lg" aria-hidden="true"></i> Close</button>
+                        </div>
+                    </div>
+                    <div style="display:flex;flex-direction:column;height:50%;">
+                        <div id="candidateBio" class="scrollbar" style="flex:1;overflow:auto;"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<div style="position:fixed;bottom:0;">
+    </div>
+<script>   
+    $(document).ready(function(){
+        // Intialize gallery
+        var gallery = $('.gallery a').simpleLightbox();
+    });
+    
+    $(document).on({
+        click: function (e) {
+            var electionID = "kMHxTGTcbgqJCJ226HeO";
+            var positionID = "";
+            var candidateID = $(this).data("candidate"); 
+            var unq = "pikeingov";
+            var mode = "getCandidateElectionResults";                                    
+            $.ajax({
+                method: "POST",
+                url: "./resultsController.php",
+                dataType: "html",
+                data: {electionID:electionID,positionID:positionID,candidateID:candidateID,unq:unq,mode:mode}
+            })                   
+            .done(function(data){  
+                var arr = JSON.parse(data);
+                if(arr[0] == "0"){
+                    alert(arr[1]);
+                }else{
+                    $("#myTable2").html(arr[1]);
+                    $("#detailsName").html(arr[2]);
+                    $(".detailsModal").show();
+                }
+            });     
+        }          
+    },".canButton"); 
+    
+    //Close details
+    $("#detailsClose").on({
+        click: function(e){
+            $(".detailsModal").hide();
+            $("#myTable2").html("");
+            $("#detailsName").html("");
+        }  
+    });
+    
+    //Fetch candidate
+    $(document).on({
+        click: function (e) {
+            var elecID = "kMHxTGTcbgqJCJ226HeO";
+            var posID = $(this).data("position"); 
+            var candID = $(this).data("candidate"); 
+            var unq = "pikeingov";
+            var mode = "displayCandidate";                                    
+            $.ajax({
+                method: "POST",
+                url: "./resultsController.php",
+                dataType: "html",
+                data: {elecID:elecID,posID:posID,candID:candID,unq:unq,mode:mode}
+            })                   
+            .done(function(data){  
+                var arr = JSON.parse(data);
+                if(arr[0] == "0"){
+                    alert(arr[1]);
+                }else{
+                    var cand = arr[1];
+                    $("#candidateTitle").text(cand['name']);
+                    
+                    var newImg = $('<img style="height:100%;width:100%;object-fit:contain" src="'+cand['imgSrc']+'"/>');
+                    $("#candidateImg").html(newImg);
+                    
+                    $("#candidateParty").text(cand['party']);
+                    $("#candidateBio").html(cand['bio']);
+                    $(".candidateModal").show();
+                }
+            });     
+        }          
+    },".canName"); 
+      
+    //Close candidate
+    $(".candidateModal .modalBlackout").on({
+        click: function(e){
+            $(".candidateModal").hide();            
+        }  
+    });
+    
+    //Close candidate
+    $("#candidateClose").on({
+        click: function(e){
+            $(".candidateModal").hide();            
+        }  
+    });
+</script>
+</body>
+</html>

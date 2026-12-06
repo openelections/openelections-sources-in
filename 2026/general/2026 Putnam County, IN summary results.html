@@ -1,0 +1,842 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Election Results</title>  
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="/cent/images/Favicon.png" type="image/x-icon" >
+    <script src="https://kit.fontawesome.com/94941fc3e5.js" crossorigin="anonymous"></script>
+    <script src="https://uselectionslive.com/wp-content/plugins/advanced-iframe/js/ai_external.js"></script>
+    
+    <!-- add Simplelightbox includes -->
+    <link href='./simplelightbox-master/dist/simple-lightbox.min.css' rel='stylesheet' type='text/css'>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <script type="text/javascript" src="./simplelightbox-master/dist/simple-lightbox.jquery.min.js"></script>
+    <!-- end Simplelightbox includes -->
+    
+    <style>
+        @import url('https://fonts.googleapis.com/css?family=Work+Sans');
+        
+        html{
+            line-height: 1.5;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
+            font-weight: normal;
+            color: rgba(0, 0, 0, 0.87);
+            box-sizing: border-box;
+            -ms-text-size-adjust: 100%;
+            -webkit-text-size-adjust: 100%;
+            min-height: 100%;
+        }
+        
+        *, *:before, *:after {
+            -webkit-box-sizing: inherit;
+            box-sizing: inherit;
+        }
+        .breadcrumbs {
+            font-family: "Open Sans", "Roboto Condensed", sans-serif;
+            outline: 0;
+            width: 100%;
+            border: 0;
+            padding: 0 0 10px 0;
+            box-sizing: border-box;
+            font-size: 12px;
+        }
+
+        .blueButton {
+            background-color: rgb(17, 40, 124);
+            font-family: "Work Sans";
+            text-transform: uppercase;
+            height: auto;
+            width: auto;
+            color: rgb(255, 255, 255);
+            text-decoration: none;
+            white-space: nowrap;
+            min-height: 0px;
+            min-width: 0px;
+            max-height: none;
+            max-width: none;
+            text-align: left;
+            line-height: 56px;
+            letter-spacing: 1px;
+            font-weight: 500;
+            font-size: 15px;
+            padding-left: 39px;
+            padding-right: 39px;
+            transform-origin: 50% 50% 0px;
+            opacity: 1;
+            transform: translate(0px);
+            visibility: visible;
+            border-radius: 0px;
+            border-color: rgb(255, 255, 255);
+            border-style: none;
+        }
+
+        .blueButton {
+            padding: 10px 14px 10px 14px;
+            margin: 4px;
+            font-size: 12px;
+            font-weight: normal;
+            letter-spacing: 1px;
+            cursor: pointer;
+            background: deepskyblue;
+            color: white;
+            border-style: outset;
+            border: 1px solid;
+            border-color: #007bff;
+            text-decoration: none;
+            border-radius: 7px 7px 7px 7px;
+            transition: border 0.3s;
+            text-decoration: none;
+            height: 44px;
+        }
+        
+        body {
+            background: white !important;
+            min-height: 100%;
+        }
+        input[type='text']{
+            display: block;
+            width: 250px;
+            font-family: 'open sans', 'Roboto', 'Lato', sans-serif;
+            font-size: 14px;
+            appearance: none;
+            box-shadow: none;
+            padding: 10px;
+            border: solid 2px #c9c9c9;
+            border-radius: 7px 7px 7px 7px;
+            transition: border 0.3s;
+            color: #666666;
+            
+            background-color: transparent;
+            border: none;
+            border: 1px solid #f2f2f2;
+            /* background-color: #ffffff; */
+            border-radius: 0;
+            outline: none;
+            height: 2rem;
+            /* width: 100%; */
+            font-size: 14px;
+            /* margin: 0 0 8px 0; */
+            margin: 8px;
+            padding: 8px;
+            -webkit-box-shadow: none;
+            box-shadow: none;
+            -webkit-box-sizing: content-box;
+            box-sizing: content-box;
+            -webkit-transition: border .3s, -webkit-box-shadow .3s;
+            transition: border .3s, -webkit-box-shadow .3s;
+            transition: box-shadow .3s, border .3s;
+            transition: box-shadow .3s, border .3s, -webkit-box-shadow .3s;
+            
+            background-color: ghostwhite;
+            
+            color: rgba(0, 0, 0, 0.42);
+            border-bottom: 1px dotted rgba(0, 0, 0, 0.42);
+            
+            display:inline;
+            margin:10px;          
+        }
+        input[type='date']{
+            display:inline;
+            margin:10px;
+        }
+        .slider-checkbox{
+            display:inline;
+            margin:10px;
+        }
+        fieldset{
+            padding: 2px;
+            border: 1px solid #a5d4e7;
+            width:fit-content;
+            border-radius:5px;
+            padding:10px;
+            margin:15px;
+            background-color: ghostwhite;
+        }
+        legend{
+            -webkit-box-sizing: border-box;
+            box-sizing: border-box;
+            color: inherit;
+            display: table;
+            max-width: 100%;
+            padding: 0;
+            white-space: normal;
+            background-color:#adadad;
+            color:#F0E8E0;
+            font-size:14px;
+            border-radius: 5px;
+            padding:5px;
+        }
+        input:required,
+        select:required,
+        textarea:required {
+            border-color: salmon !important;
+        }
+        input:required + label {
+            color: salmon;
+        }
+        
+        input:valid,
+        select:valid,
+        textarea:valid {
+            border-color: #c9c9c9 !important;
+        }
+        input:valid + label {
+            color: #000;
+        }
+        label {
+            display:inline-block;
+            
+            font-size: 0.8rem;
+            color: #9e9e9e;
+        }
+        .close-window {
+            right: 0px;
+            top: 0px;
+        }
+        .blueButton {
+            background-color: rgb(17, 40, 124);
+            font-family: "Work Sans";
+            text-transform: uppercase;
+            height: auto;
+            width: auto;
+            color: rgb(255, 255, 255);
+            text-decoration: none;
+            white-space: nowrap;
+            min-height: 0px;
+            min-width: 0px;
+            max-height: none;
+            max-width: none;
+            text-align: left;
+            line-height: 56px;
+            letter-spacing: 1px;
+            font-weight: 500;
+            font-size: 15px;
+            padding-left: 39px;
+            padding-right: 39px;
+            transform-origin: 50% 50% 0px;
+            opacity: 1;
+            transform: translate(0px);
+            visibility: visible;
+            border-radius: 0px;
+            border-color: rgb(255, 255, 255);
+            border-style: none;
+        }
+        .blueButton:hover {
+            background-color: rgb(13, 31, 97);
+        }
+        .canButton{
+            background-color: grey;         
+            color: white;
+            border-radius: 4px;
+            border-color: grey;
+            padding: 5px;
+        }
+        .canButton:hover {
+            cursor: pointer;
+            background-color: darkgrey;
+        }
+        .greyButton{
+            background-color: grey;         
+            color: white;
+            border-radius: 4px;
+            border-color: grey;
+            padding: 5px;
+        }
+        .greyButton:hover {
+            cursor: pointer;
+            background-color: darkgrey;
+        }
+        
+        #targetOuter {	
+            position:relative;
+            display: inline-block;
+            text-align: center;
+            background-color: #F0E8E0;
+            width: 728px;
+            height: 90px;
+            border-radius: 4px;
+            margin-left:20px;
+        }
+        
+        .inputFile {
+            padding: 5px 0px;
+            margin-top:8px;	
+            background-color: #FFFFFF;
+            width: 48px;	
+            overflow: hidden;
+            opacity: 0;	
+            cursor:pointer;
+        }
+        
+        .icon-choose-image {
+            position: absolute;
+            opacity: 0.3;
+            top: 50%;
+            left: 50%;
+            margin-top: -24px;
+            margin-left: -24px;
+            width: 48px;
+            height: 48px;
+        }
+        
+        h1 {
+            font-size: 24px;
+        }
+        
+        a:hover +span+ div, /* when link is hovered select i */
+        a + span:hover+ div, /* when space after link is hovered select i */
+        a + span + div:hover { /* when icon is hovered select i */
+            visibility: visible;
+        }
+
+        a +span+ div { /* in all other case hide it */
+            visibility: hidden;
+        }
+        
+        a {
+            background-color: transparent;
+            -webkit-text-decoration-skip: objects;
+    
+            color: #039be5;
+            text-decoration: none;
+            -webkit-tap-highlight-color: transparent;
+        }
+                
+        td,th{
+            padding: 12px 15px;
+           
+            display: table-cell;
+            text-align: left;
+            vertical-align: middle;
+            border-radius: 2px;
+        }
+        
+        table{
+            border-spacing: 0;
+            border-collapse: collapse;
+            background-color: #fefefe;
+            
+            border: none;
+            
+            width: 100%;
+            display: table;
+            border-collapse: collapse;
+            border-spacing: 0;
+            
+            border-collapse: collapse;
+            margin: 25px 0;
+            font-size: 0.9em;
+            font-family: sans-serif;
+            min-width: 400px;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.15);
+        }
+        
+        table tbody tr {
+            border-bottom: thin solid #dddddd;
+        }
+        
+        table tbody tr:hover {
+            background-color: #F0E68C;
+        }
+        
+        
+        .stars {
+            width:100%;
+            height:26px;
+            color:white;
+            margin-bottom:20px;
+            background: url('../images/star-solid.svg'), repeat-x;
+            filter:  brightness(0) invert(1);
+        }
+        .stars:hover {
+            filter:  brightness(0) invert(1);
+        }
+        #db_content {
+            padding-left: 0px !important;
+        }
+        
+        div {
+            font-size: 14px;
+        }
+        
+        input:not([type]), input[type=text]:not(.browser-default), input[type=password]:not(.browser-default), input[type=email]:not(.browser-default), input[type=url]:not(.browser-default), input[type=time]:not(.browser-default), input[type=date]:not(.browser-default), input[type=datetime]:not(.browser-default), input[type=datetime-local]:not(.browser-default), input[type=tel]:not(.browser-default), input[type=number]:not(.browser-default), input[type=search]:not(.browser-default), textarea.materialize-textarea {
+            background-color: ghostwhite;
+        }
+        .boxShadow {box-shadow: inset 0 -3em 3em rgba(0, 0, 0, 0.1), 0 0 0 2px rgb(255, 255, 255),
+                                0.3em 0.3em 1em rgba(0, 0, 0, 0.3);}
+        
+        .collapsible {
+            background-color: #777;
+            color: white;
+            cursor: pointer;
+            padding: 18px;
+            width: 100%;
+            border: none;
+            text-align: left;
+            outline: none;
+            font-size: 15px;
+        }
+
+        .active, .collapsible:hover {
+            background-color: #555;
+        }
+        
+        .completed {
+            background-color: #50C878;
+            color: white;
+            cursor: pointer;
+            padding: 18px;
+            width: 100%;
+            border: none;
+            text-align: left;
+            outline: none;
+            font-size: 15px;
+        }
+
+        .active, .completed:hover {
+            background-color: #5F8575;
+        }
+
+        .content {
+            padding: 0 18px;
+            overflow: hidden;
+            background-color: #f1f1f1;
+            min-height: inherit !important;
+        }
+        
+        input[type="text"] {
+            width: 90px;
+        }
+                
+        .verify {
+            background-color: #F8DE7E;
+        }
+        .verify legend {
+            background-color:#FFBF00;
+            color: #000000;
+        }
+        
+        .instance {
+            font-style: normal;
+            font-size: 9px;
+            letter-spacing: 1px;
+            background-color: #999;
+            padding: 4px;
+            border-radius: 7px;
+        }
+        .recorded {
+            font-style: normal;
+            font-size: 22px;
+            letter-spacing: 1px;
+            background-color: transparent;
+            padding: 4px;
+            border-radius: 0px;
+            text-align: center;
+            width: 100%;
+            background-color: #5F8575;
+            border-bottom-left-radius: 7px;
+            border-bottom-right-radius: 7px;
+            box-shadow: 0px 10px 5px #444;
+        }
+        .recorded span {
+            font-style: normal;
+            font-size: 22px;
+            letter-spacing: 1px;
+            background-color: transparent;
+            padding: 4px;
+            border-radius: 0px;
+            text-align: center;
+            width: 50%;
+            color: ghostwhite;
+            background-color: indianred;
+            border-radius: 7px;
+        }
+        
+        .posName {
+            font-style: bold;
+            font-size: 22px;
+            letter-spacing: 1px;
+        }
+        .posName a:hover{
+            color: #41b5fe;
+        }
+        
+        .bar-container {
+            width: 100%;
+            vertical-align: middle;
+            display: flex;
+        }
+        .bar-background {
+            flex-grow: 1;
+            background: #b5b5b5;
+            height: 22px;
+            display: inline-block;
+            border-radius: 7px;
+        }
+        .key-r {
+            font-weight: bold;
+            color: ghostwhite;
+            background: #ff0803;
+            height: 100%;
+            display: inline-block;
+            letter-spacing: 1px;
+        }
+        .key-r-letter {
+            color: #ff0803;
+            background: #ddd;
+            width: 20px;
+            text-align: center;
+            font-weight: bold;
+            display: inline-block;
+            margin: 10px;
+        }
+        .key-d {
+            font-weight: bold;
+            color: ghostwhite;
+            background: #0000ff;
+            height: 100%;
+            display: inline-block;
+            letter-spacing: 1px;
+        }
+        .key-d-letter {
+            color: #0000ff;
+            background: #ddd;
+            width: 20px;
+            text-align: center;
+            font-weight: bold;
+            display: inline-block;
+            margin: 10px;
+        }
+        .key-n {
+            font-weight: bold;
+            color: #333;
+            background: #60c659;
+            height: 100%;
+            display: inline-block;
+            letter-spacing: 1px;
+        }
+        .key-n-letter {
+            color: #60c659;
+            background: #ddd;
+            width: 20px;
+            text-align: center;
+            font-weight: bold;
+            display: inline-block;
+            margin: 10px;
+        }
+        .key-g {
+            background: #e5053a;
+            height: 100%;
+            display: inline-block;
+            letter-spacing: 1px;
+        }
+        .key-g-letter {
+            color: #e5053a;
+            background: #ddd;
+            width: 20px;
+            text-align: center;
+            font-weight: bold;
+            display: inline-block;
+            margin: 10px;
+        }
+        .key-a {
+            font-weight: bold;
+            color: #333;
+            background: #c1a875;
+            height: 100%;
+            display: inline-block;
+            letter-spacing: 1px;
+        }
+        .key-a-letter {
+            color: #c1a875;
+            background: #ddd;
+            width: 20px;
+            text-align: center;
+            font-weight: bold;
+            display: inline-block;
+            margin: 10px;
+        }
+        .key-o {
+            font-weight: bold;
+            color: ghostwhite;
+            background: #000;
+            height: 100%;
+            display: inline-block;
+            letter-spacing: 1px;
+        }
+        .key-o-letter {
+            color: #000;
+            background: #ddd;
+            width: 20px;
+            text-align: center;
+            font-weight: bold;
+            display: inline-block;
+            margin: 10px;
+        }
+        
+        .partyCan {
+            width: 100%;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+        
+        .flex {
+            display:flex;
+            -webkit-flex-wrap: wrap;
+            flex-wrap: wrap;
+            min-height: 800px;
+        }
+        
+        .flexbox{
+            display: flex;
+            background-color: ghostwhite;
+            border-radius: 7px;
+        }
+        
+        .pieButton {
+            font-size: 12px;
+            font-weight: normal;
+            letter-spacing: 1px;    
+            cursor:pointer;
+            background: coral;
+            color:white;
+            border-style: outset;
+            border: 1px solid;
+            border-color: chocolate;
+            text-decoration: none;
+            border-radius: 4px;
+            transition: border 0.3s;
+            text-decoration: none;
+        }
+        .pieButton:hover {
+            background: chocolate;  
+            border-color: white;
+            color: white;
+        }
+        
+        .styled-table thead tr {
+            background-color: ghostwhite;
+        }
+        
+        .candidate{
+            font-size: 15px;
+        }
+        .votesCast{
+            font-style: oblique;
+            font-size: 14px;
+            letter-spacing: 1px;
+            font-weight: bold;
+            padding-left: 4px;
+            color: #9e9e9e;
+            border-top: 1px solid #aaa;
+            padding-top: 10px;
+        }
+        
+        .canName{
+            cursor: pointer;
+        }
+        .canName:hover{
+            color: #41b5fe;
+        }
+        
+        /*Modals*/
+        .modalTop{
+            position: fixed;
+            width: 100%;
+            height: 100%;
+            left: 0;
+            top: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            align-content: center;
+            flex-direction: row;
+            z-index:10000;
+        }
+        .modalBlackout {
+            background-color: black;
+            width: 100%;
+            height: 100%;
+            position: absolute;
+            z-index: 2;
+            opacity: .5;
+        }
+        .modalInner {
+            z-index: 3;
+            box-shadow: 0px 0px 20px 3px rgb(0 0 0 / 0.4);
+            border-radius: 7px;
+            background-color: white;
+            padding: 10px;
+            max-height: 1000px;
+        }
+        
+        @media only screen and (max-width: 400px) {
+            .posName {
+                font-size: 16px;
+            }
+            .bar-container {
+            }
+        }
+    </style>
+</head>
+<script>
+    function getDuration(target) {
+        var currentTop = $(window).scrollTop(),
+                rate = 0.5, // 1000px/500ms
+                distance;
+        distance = Math.abs(currentTop - target);
+        return distance * rate;
+    }
+    function page_scroll(){
+        $("html, body").animate({ scrollTop: ($(document).height()*15) }, 220000, "linear");
+    }
+</script>
+<body>
+<div id='db_content' style='width:98vw;height:98vh;'><input type="hidden" name="election_id" id="election_id" value="ZzSKfGQzW925IJafcPtM" readonly /><input type="hidden" name="position_id" id="position_id" value="" readonly /><div style='height:100%;'><div id ='container' style='overflow:auto;'>            <fieldset style="margin:0 auto;">
+                <legend style="width:100%;font-size:25px;padding-bottom:8px;">                      
+                    <div style="display:flex;align-items:center;justify-content:space-evenly;padding:10px;flex-wrap:wrap;">
+                        <span style='font-size:25px;'>Putnam County General Election 2026</span>                        <span style="display:flex;align-items:center;background-color:#dcdcdc;padding:3px;border-radius:5px;color:black;"><i class="fa fa-check-square-o fa-lg" aria-hidden="true" style="color:orange"></i> <span style="margin-left:2px;">Projected Winner</span></span>
+                        <span style="display:flex;align-items:center;background-color:#dcdcdc;padding:3px;border-radius:5px;color:black;"><i class="fa fa-check-square-o fa-lg" aria-hidden="true" style="color:#50C878"></i> <span style="margin-left:2px;">Official Winner</span></span>
+                    </div>
+                    <label style="width:100%;font-style:oblique;font-size:18px;letter-spacing:1px;color:black;background:#dcdcdc;padding:4px;border-radius:7px;">Status: POLLS CLOSED - TALLYING RESULTS</label>                       
+                    <label style='width:100%;font-style:oblique;font-size:20px;letter-spacing:1px;color:black;background:#dcdcdc;padding:4px;border-radius:7px;margin-top:5px;'><div style='display:flex;flex-direction:row;'><div>Voting Locations: </div><div class='bar-container' style='width:initial;background-color:transparent;position:relative;flex-grow:1;margin-left:5px;'><div class='bar-background' style='width:initial;height:initial;background-color:darkgrey;flex-grow:1;'><div style="width:100%;background-color:mediumseagreen;border-radius: 7px;">&nbsp;</div></div><span style='position:absolute;right:10px;'>8/8 Reported</span></div></div></label>                </legend>
+                <div style="display:flex;flex-direction:column;gap:10px;">
+            <div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=ZzSKfGQzW925IJafcPtM&if=0&unq=puingov&position_id=utL9YjW30HzbVHnWH8ox">Indiana Secretary of State</a></div><div class='votesCast'>Total Cast Votes: 9,772</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="nJsOkCRx1yGslXdntjpg" data-position="utL9YjW30HzbVHnWH8ox">Max Engling</a> </div><div class="bar-container"><div class="bar-background"><div style="width:56.44%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">56.44% - <span style="font-size:12px;"><i>5,515</i></span></div></div></div></div></label><br/><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-d-letter">D</div><a class="candidate canName" data-candidate="6TF7igr6e3C3MUkmGNVF" data-position="utL9YjW30HzbVHnWH8ox">Beau Bayh</a> </div><div class="bar-container"><div class="bar-background"><div style="width:36.96%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-d"><div style="text-wrap:nowrap;margin-left:5px;">36.96% - <span style="font-size:12px;"><i>3,612</i></span></div></div></div></div></label><br/><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-o-letter">L</div><a class="candidate canName" data-candidate="02wrVKzQy31N24m2CP1P" data-position="utL9YjW30HzbVHnWH8ox">Lauri A. Shillings</a> </div><div class="bar-container"><div class="bar-background"><div style="width:2.06%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-o"><div style="text-wrap:nowrap;margin-left:5px;">2.06% - <span style="font-size:12px;"><i>201</i></span></div></div></div></div></label><br/><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-o-letter">O</div><a class="candidate canName" data-candidate="jsoMSUYEfsvIBTMzX3pc" data-position="utL9YjW30HzbVHnWH8ox">Greg Ballard</a> </div><div class="bar-container"><div class="bar-background"><div style="width:4.54%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-o"><div style="text-wrap:nowrap;margin-left:5px;">4.54% - <span style="font-size:12px;"><i>444</i></span></div></div></div></div></label><br/><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-o-letter">O</div><a class="candidate canName" data-candidate="jg1fejRQGDw43OLabMqK" data-position="utL9YjW30HzbVHnWH8ox">Andrew Delano</a> </div><div class="bar-container"><div class="bar-background"><div style="width:0.00%;padding-left:0px;;background:;display:inline-block;border-radius: 7px;" class="key-o"><div style="text-wrap:nowrap;margin-left:5px;">0.00% - <span style="font-size:12px;"><i>0</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=ZzSKfGQzW925IJafcPtM&if=0&unq=puingov&position_id=Cy08kL8TJhGYWxJzanhq">Indiana State Comptroller (Auditor of State)</a></div><div class='votesCast'>Total Cast Votes: 9,677</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="p19FwSzmDLnJl8nIn9uZ" data-position="Cy08kL8TJhGYWxJzanhq">Elise Nieshalla</a> </div><div class="bar-container"><div class="bar-background"><div style="width:63.58%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">63.58% - <span style="font-size:12px;"><i>6,153</i></span></div></div></div></div></label><br/><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-d-letter">D</div><a class="candidate canName" data-candidate="PGYk4yjVAk70BvpEg5uO" data-position="Cy08kL8TJhGYWxJzanhq">Jessica Bailey</a> </div><div class="bar-container"><div class="bar-background"><div style="width:32.74%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-d"><div style="text-wrap:nowrap;margin-left:5px;">32.74% - <span style="font-size:12px;"><i>3,168</i></span></div></div></div></div></label><br/><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-o-letter">L</div><a class="candidate canName" data-candidate="oivfZjxIrrWZPvO0KuEv" data-position="Cy08kL8TJhGYWxJzanhq">John Schick</a> </div><div class="bar-container"><div class="bar-background"><div style="width:3.68%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-o"><div style="text-wrap:nowrap;margin-left:5px;">3.68% - <span style="font-size:12px;"><i>356</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=ZzSKfGQzW925IJafcPtM&if=0&unq=puingov&position_id=6jSwRwQuP56rI3Xa56xT">Indiana Treasurer of State</a></div><div class='votesCast'>Total Cast Votes: 9,643</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="LmdfSBkmyiFWGhdi" data-position="6jSwRwQuP56rI3Xa56xT">Daniel Elliott</a> </div><div class="bar-container"><div class="bar-background"><div style="width:67.91%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">67.91% - <span style="font-size:12px;"><i>6,549</i></span></div></div></div></div></label><br/><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-d-letter">D</div><a class="candidate canName" data-candidate="5FmdPLv28eb0jPe4KJ0l" data-position="6jSwRwQuP56rI3Xa56xT">Coumba Kebe</a> </div><div class="bar-container"><div class="bar-background"><div style="width:32.09%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-d"><div style="text-wrap:nowrap;margin-left:5px;">32.09% - <span style="font-size:12px;"><i>3,094</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=ZzSKfGQzW925IJafcPtM&if=0&unq=puingov&position_id=vrtkw53bziu3nbVDLMZM">United States Representative, Indiana District 4</a></div><div class='votesCast'>Total Cast Votes: 9,672</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="K6zcaolDr1jJftQy" data-position="vrtkw53bziu3nbVDLMZM">Jim Baird</a> </div><div class="bar-container"><div class="bar-background"><div style="width:65.14%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">65.14% - <span style="font-size:12px;"><i>6,300</i></span></div></div></div></div></label><br/><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-d-letter">D</div><a class="candidate canName" data-candidate="bN69e9yLBnrcB0DZkPJ2" data-position="vrtkw53bziu3nbVDLMZM">Drew Cox</a> </div><div class="bar-container"><div class="bar-background"><div style="width:34.86%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-d"><div style="text-wrap:nowrap;margin-left:5px;">34.86% - <span style="font-size:12px;"><i>3,372</i></span></div></div></div></div></label><br/><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-o-letter">I</div><a class="candidate canName" data-candidate="cVRb9beDQsNsQhZZDMlp" data-position="vrtkw53bziu3nbVDLMZM">David E. Bokash</a> </div><div class="bar-container"><div class="bar-background"><div style="width:0.00%;padding-left:0px;;background:;display:inline-block;border-radius: 7px;" class="key-o"><div style="text-wrap:nowrap;margin-left:5px;">0.00% - <span style="font-size:12px;"><i>0</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=ZzSKfGQzW925IJafcPtM&if=0&unq=puingov&position_id=NiFWZnQYfJxzAGXffQg1">Indiana State Representative, District 44</a></div><div class='votesCast'>Total Cast Votes: 9,629</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="gQGOQuqgORCvMI8Q" data-position="NiFWZnQYfJxzAGXffQg1">Beau Baird</a> </div><div class="bar-container"><div class="bar-background"><div style="width:65.21%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">65.21% - <span style="font-size:12px;"><i>6,279</i></span></div></div></div></div></label><br/><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-d-letter">D</div><a class="candidate canName" data-candidate="Rnlk336TUMriovPbW3AH" data-position="NiFWZnQYfJxzAGXffQg1">Kelsey Kauffman</a> </div><div class="bar-container"><div class="bar-background"><div style="width:34.79%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-d"><div style="text-wrap:nowrap;margin-left:5px;">34.79% - <span style="font-size:12px;"><i>3,350</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=ZzSKfGQzW925IJafcPtM&if=0&unq=puingov&position_id=EKaRa9bQYBSb1nlE0mUn">Judge of the Putnam Superior Court</a></div><div class='votesCast'>Total Cast Votes: 7,534</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="zlDAqSsvZwJr6jwA" data-position="EKaRa9bQYBSb1nlE0mUn">James W Ensley</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:orange;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:100.00%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">100.00% - <span style="font-size:12px;"><i>7,534</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=ZzSKfGQzW925IJafcPtM&if=0&unq=puingov&position_id=jqfChaP73jEm2lhEPeRR">Prosecuting Attorney of Putnam County, 64th Judicial Circuit</a></div><div class='votesCast'>Total Cast Votes: 7,526</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="bWnno9hp5BGcCt0q" data-position="jqfChaP73jEm2lhEPeRR">Austin Malayer</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:orange;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:100.00%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">100.00% - <span style="font-size:12px;"><i>7,526</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=ZzSKfGQzW925IJafcPtM&if=0&unq=puingov&position_id=ezPJ55yt4UCkwmmL0p8a">Putnam County Circuit Court Clerk</a></div><div class='votesCast'>Total Cast Votes: 7,379</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="ANPCt3Z94bEMtK3k" data-position="ezPJ55yt4UCkwmmL0p8a">Tracy L Bridges</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:orange;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:100.00%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">100.00% - <span style="font-size:12px;"><i>7,379</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=ZzSKfGQzW925IJafcPtM&if=0&unq=puingov&position_id=5qcBZnqkrNJDNI9qE489">Putnam County Recorder</a></div><div class='votesCast'>Total Cast Votes: 7,312</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="9vnVhjJCgTiDDodP" data-position="5qcBZnqkrNJDNI9qE489">Heather L Gilbert</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:orange;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:100.00%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">100.00% - <span style="font-size:12px;"><i>7,312</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=ZzSKfGQzW925IJafcPtM&if=0&unq=puingov&position_id=OVTSFA9xr6RSlu9vkhzD">Putnam County Sheriff</a></div><div class='votesCast'>Total Cast Votes: 7,480</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="RUVn5lyFBNqGif01" data-position="OVTSFA9xr6RSlu9vkhzD">Jerrod E Baugh</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:orange;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:100.00%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">100.00% - <span style="font-size:12px;"><i>7,480</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=ZzSKfGQzW925IJafcPtM&if=0&unq=puingov&position_id=XfhgEODfFhV2sjbWY3dY">Putnam County Surveyor</a></div><div class='votesCast'>Total Cast Votes: 7,444</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="DM1XVVSk5awxvuzY" data-position="XfhgEODfFhV2sjbWY3dY">Greg Williams</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:orange;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:100.00%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">100.00% - <span style="font-size:12px;"><i>7,444</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=ZzSKfGQzW925IJafcPtM&if=0&unq=puingov&position_id=3JuzllxrFeXclzW6OG9L">Putnam County Assessor</a></div><div class='votesCast'>Total Cast Votes: 7,202</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="ps65ZL8YQ9xlFMRj" data-position="3JuzllxrFeXclzW6OG9L">Don Badolato</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:orange;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:100.00%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">100.00% - <span style="font-size:12px;"><i>7,202</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=ZzSKfGQzW925IJafcPtM&if=0&unq=puingov&position_id=AcM7hD6CFXI69j5xKqZx">Putnam County Commissioner, District 2</a></div><div class='votesCast'>Total Cast Votes: 9,649</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="uvQXFPXCcOnXYVTu" data-position="AcM7hD6CFXI69j5xKqZx">Rick Woodall</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:orange;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:65.07%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">65.07% - <span style="font-size:12px;"><i>6,279</i></span></div></div></div></div></label><br/><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-d-letter">D</div><a class="candidate canName" data-candidate="kuZAz3IapYD6UKplTDTw" data-position="AcM7hD6CFXI69j5xKqZx">Denver Sizemore</a> </div><div class="bar-container"><div class="bar-background"><div style="width:34.93%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-d"><div style="text-wrap:nowrap;margin-left:5px;">34.93% - <span style="font-size:12px;"><i>3,370</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=ZzSKfGQzW925IJafcPtM&if=0&unq=puingov&position_id=4R8H81grgc2ZcCONznb6">Putnam County Council, District 1</a></div><div class='votesCast'>Total Cast Votes: 2,716</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="WiVb8RlYtwPIZ1PW" data-position="4R8H81grgc2ZcCONznb6">Wayne Huffman</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:orange;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:73.12%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">73.12% - <span style="font-size:12px;"><i>1,986</i></span></div></div></div></div></label><br/><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-d-letter">D</div><a class="candidate canName" data-candidate="tgPRW6yrUHKWa5t3pLxb" data-position="4R8H81grgc2ZcCONznb6">Chuck Spears</a> </div><div class="bar-container"><div class="bar-background"><div style="width:26.88%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-d"><div style="text-wrap:nowrap;margin-left:5px;">26.88% - <span style="font-size:12px;"><i>730</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=ZzSKfGQzW925IJafcPtM&if=0&unq=puingov&position_id=Gg1Jez4ozKKX7SKGoWKF">Putnam County Council, District 2</a></div><div class='votesCast'>Total Cast Votes: 2,444</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="DYwj37XHKiGTsZLm" data-position="Gg1Jez4ozKKX7SKGoWKF">Jay Alcorn</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:orange;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:66.00%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">66.00% - <span style="font-size:12px;"><i>1,613</i></span></div></div></div></div></label><br/><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-d-letter">D</div><a class="candidate canName" data-candidate="XosEqLEUigXAZVduhiY8" data-position="Gg1Jez4ozKKX7SKGoWKF">David Crout</a> </div><div class="bar-container"><div class="bar-background"><div style="width:34.00%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-d"><div style="text-wrap:nowrap;margin-left:5px;">34.00% - <span style="font-size:12px;"><i>831</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=ZzSKfGQzW925IJafcPtM&if=0&unq=puingov&position_id=ClRLMwQUFkvS6C9KJMqG">Putnam County Council, District 3</a></div><div class='votesCast'>Total Cast Votes: 2,316</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="pLCkFhl0ielITiO9" data-position="ClRLMwQUFkvS6C9KJMqG">Danny Wallace</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:orange;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:58.07%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">58.07% - <span style="font-size:12px;"><i>1,345</i></span></div></div></div></div></label><br/><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-d-letter">D</div><a class="candidate canName" data-candidate="jbXrEPCJ4CXnzIPcjuGZ" data-position="ClRLMwQUFkvS6C9KJMqG">Nicholas Christopher Heck</a> </div><div class="bar-container"><div class="bar-background"><div style="width:41.93%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-d"><div style="text-wrap:nowrap;margin-left:5px;">41.93% - <span style="font-size:12px;"><i>971</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=ZzSKfGQzW925IJafcPtM&if=0&unq=puingov&position_id=LAACHvsGp0rlayGpOTvU">Putnam County Council, District 4</a></div><div class='votesCast'>Total Cast Votes: 2,156</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="zMRVk0Mz8lxDdXLcWD9D" data-position="LAACHvsGp0rlayGpOTvU">Andy Fidler</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:orange;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:74.58%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">74.58% - <span style="font-size:12px;"><i>1,608</i></span></div></div></div></div></label><br/><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-d-letter">D</div><a class="candidate canName" data-candidate="e0rUoP5LyDcuoxN1ueKr" data-position="LAACHvsGp0rlayGpOTvU">Craig Allison</a> </div><div class="bar-container"><div class="bar-background"><div style="width:25.42%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-d"><div style="text-wrap:nowrap;margin-left:5px;">25.42% - <span style="font-size:12px;"><i>548</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=ZzSKfGQzW925IJafcPtM&if=0&unq=puingov&position_id=GPXJDp3nQfrIn8RopjFB">Clinton Township Trustee, Putnam County</a></div><div class='votesCast'>Total Cast Votes: 262</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="iqKa3fXLoN3YBTB4" data-position="GPXJDp3nQfrIn8RopjFB">Tina Sillery</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:orange;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:100.00%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">100.00% - <span style="font-size:12px;"><i>262</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=ZzSKfGQzW925IJafcPtM&if=0&unq=puingov&position_id=0oC6djgYZDSPpvOeL9c5">Cloverdale Township Trustee, Putnam County</a></div><div class='votesCast'>Total Cast Votes: 900</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="IWvOPb3mNgBFmo7gXY77" data-position="0oC6djgYZDSPpvOeL9c5">Dale W Monnett</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:orange;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:100.00%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">100.00% - <span style="font-size:12px;"><i>900</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=ZzSKfGQzW925IJafcPtM&if=0&unq=puingov&position_id=rrCc719RGtE0JTzSvD0P">Floyd Township Trustee, Putnam County</a></div><div class='votesCast'>Total Cast Votes: 1,479</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="9rgH7RvxyNNyP2bO" data-position="rrCc719RGtE0JTzSvD0P">Marsha S Carrington</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:orange;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:70.59%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">70.59% - <span style="font-size:12px;"><i>1,044</i></span></div></div></div></div></label><br/><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-d-letter">D</div><a class="candidate canName" data-candidate="KzUQYg1nKf9h4gB4JuON" data-position="rrCc719RGtE0JTzSvD0P">Steve Forsgren</a> </div><div class="bar-container"><div class="bar-background"><div style="width:29.41%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-d"><div style="text-wrap:nowrap;margin-left:5px;">29.41% - <span style="font-size:12px;"><i>435</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=ZzSKfGQzW925IJafcPtM&if=0&unq=puingov&position_id=Mjgez9C47kKnluBUz0uj">Franklin Township Trustee, Putnam County</a></div><div class='votesCast'>Total Cast Votes: 396</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="2NYwwNhQeDphQUeU" data-position="Mjgez9C47kKnluBUz0uj">Jess L Norton</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:orange;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:70.20%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">70.20% - <span style="font-size:12px;"><i>278</i></span></div></div></div></div></label><br/><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-d-letter">D</div><a class="candidate canName" data-candidate="9UQ5AAVStVnYzyqSXgOh" data-position="Mjgez9C47kKnluBUz0uj">Holly Cook</a> </div><div class="bar-container"><div class="bar-background"><div style="width:29.80%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-d"><div style="text-wrap:nowrap;margin-left:5px;">29.80% - <span style="font-size:12px;"><i>118</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=ZzSKfGQzW925IJafcPtM&if=0&unq=puingov&position_id=ENYsAyQMFQtvNd8dgv3v">Greencastle Township Trustee, Putnam County</a></div><div class='votesCast'>Total Cast Votes: 3,088</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="UjPmaEMWQcJhpGAl" data-position="ENYsAyQMFQtvNd8dgv3v">Steve Butts</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:orange;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:53.40%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">53.40% - <span style="font-size:12px;"><i>1,649</i></span></div></div></div></div></label><br/><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-d-letter">D</div><a class="candidate canName" data-candidate="06tNxW9AWlJNJI4MjHcf" data-position="ENYsAyQMFQtvNd8dgv3v">Jeanne Servais</a> </div><div class="bar-container"><div class="bar-background"><div style="width:46.60%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-d"><div style="text-wrap:nowrap;margin-left:5px;">46.60% - <span style="font-size:12px;"><i>1,439</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=ZzSKfGQzW925IJafcPtM&if=0&unq=puingov&position_id=sRVodGUhy3I1x5CTbG8T">Jackson Township Trustee, Putnam County</a></div><div class='votesCast'>Total Cast Votes: 200</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="4pyKE7LGEc0CZZ1nhFfc" data-position="sRVodGUhy3I1x5CTbG8T">John Harnishfeger</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:orange;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:100.00%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">100.00% - <span style="font-size:12px;"><i>200</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=ZzSKfGQzW925IJafcPtM&if=0&unq=puingov&position_id=0O6GdUAIPtmhfvCPerXn">Jefferson Township Trustee, Putnam County</a></div><div class='votesCast'>Total Cast Votes: 401</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="tBps8gI3LGAbtzbP" data-position="0O6GdUAIPtmhfvCPerXn">Tom Burnett</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:orange;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:100.00%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">100.00% - <span style="font-size:12px;"><i>401</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=ZzSKfGQzW925IJafcPtM&if=0&unq=puingov&position_id=TPLDYPfkYj4sTqOqStEP">Madison Township Trustee, Putnam County</a></div><div class='votesCast'>Total Cast Votes: 369</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="Lny7nQlJzf2opkbH" data-position="TPLDYPfkYj4sTqOqStEP">Jeffery W Alexander</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:orange;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:64.77%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">64.77% - <span style="font-size:12px;"><i>239</i></span></div></div></div></div></label><br/><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-d-letter">D</div><a class="candidate canName" data-candidate="llyjCQzh8FvTCcqYN8xl" data-position="TPLDYPfkYj4sTqOqStEP">Amanda Standers</a> </div><div class="bar-container"><div class="bar-background"><div style="width:35.23%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-d"><div style="text-wrap:nowrap;margin-left:5px;">35.23% - <span style="font-size:12px;"><i>130</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=ZzSKfGQzW925IJafcPtM&if=0&unq=puingov&position_id=GgRi93YiW2ed4U5EUYko">Marion Township Trustee, Putnam County</a></div><div class='votesCast'>Total Cast Votes: 532</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="e090oX3nyWYDTzST" data-position="GgRi93YiW2ed4U5EUYko">Gregory L Arnold</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:orange;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:76.88%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">76.88% - <span style="font-size:12px;"><i>409</i></span></div></div></div></div></label><br/><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-d-letter">D</div><a class="candidate canName" data-candidate="X2JT0XZhM5bXll6SSnNG" data-position="GgRi93YiW2ed4U5EUYko">Mary Jane Jones</a> </div><div class="bar-container"><div class="bar-background"><div style="width:23.12%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-d"><div style="text-wrap:nowrap;margin-left:5px;">23.12% - <span style="font-size:12px;"><i>123</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=ZzSKfGQzW925IJafcPtM&if=0&unq=puingov&position_id=Wg2GSzZTGulyqKL6F2EI">Monroe Township Trustee, Putnam County</a></div><div class='votesCast'>Total Cast Votes: 432</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="8PxRzROv02lCNpZB" data-position="Wg2GSzZTGulyqKL6F2EI">Jennifer McBride</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:orange;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:74.07%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">74.07% - <span style="font-size:12px;"><i>320</i></span></div></div></div></div></label><br/><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-d-letter">D</div><a class="candidate canName" data-candidate="2PV5Wf166tHidC9AQex0" data-position="Wg2GSzZTGulyqKL6F2EI">Learaina Lea Durbin</a> </div><div class="bar-container"><div class="bar-background"><div style="width:25.93%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-d"><div style="text-wrap:nowrap;margin-left:5px;">25.93% - <span style="font-size:12px;"><i>112</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=ZzSKfGQzW925IJafcPtM&if=0&unq=puingov&position_id=DsL9kzIO89zIJbqfE6EE">Russell Township Trustee, Putnam County</a></div><div class='votesCast'>Total Cast Votes: 150</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="KHY9gHjktREKjvZ2" data-position="DsL9kzIO89zIJbqfE6EE">Renee Wiatt</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:orange;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:100.00%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">100.00% - <span style="font-size:12px;"><i>150</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=ZzSKfGQzW925IJafcPtM&if=0&unq=puingov&position_id=kw8qoOLyM1Q3FFHUkYQn">Warren Township Trustee, Putnam County</a></div><div class='votesCast'>Total Cast Votes: 285</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="onfl7FYSr833WPJF" data-position="kw8qoOLyM1Q3FFHUkYQn">Karen Nelson Heavin</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:orange;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:100.00%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">100.00% - <span style="font-size:12px;"><i>285</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=ZzSKfGQzW925IJafcPtM&if=0&unq=puingov&position_id=k7scYD0TxSz727z8Yrus">Washington Township Trustee, Putnam County</a></div><div class='votesCast'>Total Cast Votes: 603</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="CqxkhCDC6q1wgLCv" data-position="k7scYD0TxSz727z8Yrus">John McPherson</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:orange;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:100.00%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">100.00% - <span style="font-size:12px;"><i>603</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=ZzSKfGQzW925IJafcPtM&if=0&unq=puingov&position_id=FYEtpxX4mE4LgaYArXA4">Clinton Township Board Member, Putnam County</a></div><div class='votesCast'>Total Cast Votes: 512</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="lCfJkwRZhQutYUnUeGBM" data-position="FYEtpxX4mE4LgaYArXA4">Leesa Bryan</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:orange;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:32.81%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">32.81% - <span style="font-size:12px;"><i>168</i></span></div></div></div></div></label><br/><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="iPOtf8f5cwu347Qin9bX" data-position="FYEtpxX4mE4LgaYArXA4">Tony Lee Bryan</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:orange;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:32.81%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">32.81% - <span style="font-size:12px;"><i>168</i></span></div></div></div></div></label><br/><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="bfhg1izhHNOiQeNNuaEn" data-position="FYEtpxX4mE4LgaYArXA4">Melanie Welker</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:orange;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:34.38%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">34.38% - <span style="font-size:12px;"><i>176</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=ZzSKfGQzW925IJafcPtM&if=0&unq=puingov&position_id=KGAtsgJjyTnxbkzpxEkD">Cloverdale Township Board Member, Putnam County</a></div><div class='votesCast'>Total Cast Votes: 1,597</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="DO3iRf5LWgyNixQIRC45" data-position="KGAtsgJjyTnxbkzpxEkD">Dennis K Minor</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:orange;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:32.19%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">32.19% - <span style="font-size:12px;"><i>514</i></span></div></div></div></div></label><br/><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="O9oXUQk1eYYp1rOo" data-position="KGAtsgJjyTnxbkzpxEkD">Elaine Pearson</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:orange;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:33.50%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">33.50% - <span style="font-size:12px;"><i>535</i></span></div></div></div></div></label><br/><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="X3BWFjmSuXgb1jPu" data-position="KGAtsgJjyTnxbkzpxEkD">Ronald Smith</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:orange;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:34.31%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">34.31% - <span style="font-size:12px;"><i>548</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=ZzSKfGQzW925IJafcPtM&if=0&unq=puingov&position_id=NSzqPw67KqecDcQD6nwF">Floyd Township Board Member, Putnam County</a></div><div class='votesCast'>Total Cast Votes: 3,010</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="hRyNqZwmpII0hlWN" data-position="NSzqPw67KqecDcQD6nwF">Steve Greeson</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:orange;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:26.54%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">26.54% - <span style="font-size:12px;"><i>799</i></span></div></div></div></div></label><br/><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="rPq7L2U2zJ3quKpD" data-position="NSzqPw67KqecDcQD6nwF">Patricia A Lehr</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:orange;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:23.75%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">23.75% - <span style="font-size:12px;"><i>715</i></span></div></div></div></div></label><br/><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="e9GJVhkPwviTOBHj" data-position="NSzqPw67KqecDcQD6nwF">Judy Rozelle</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:orange;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:28.27%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">28.27% - <span style="font-size:12px;"><i>851</i></span></div></div></div></div></label><br/><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-d-letter">D</div><a class="candidate canName" data-candidate="8QdvS7P9nt23mnI003p2" data-position="NSzqPw67KqecDcQD6nwF">Thomas J Novak</a> </div><div class="bar-container"><div class="bar-background"><div style="width:11.33%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-d"><div style="text-wrap:nowrap;margin-left:5px;">11.33% - <span style="font-size:12px;"><i>341</i></span></div></div></div></div></label><br/><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-d-letter">D</div><a class="candidate canName" data-candidate="pvym7XbGJFNQx6PHnEBL" data-position="NSzqPw67KqecDcQD6nwF">Della Winn Stillerman</a> </div><div class="bar-container"><div class="bar-background"><div style="width:10.10%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-d"><div style="text-wrap:nowrap;margin-left:5px;">10.10% - <span style="font-size:12px;"><i>304</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=ZzSKfGQzW925IJafcPtM&if=0&unq=puingov&position_id=F7c5mQc1uK1jQHxLhgBL">Franklin Township Board Member, Putnam County</a></div><div class='votesCast'>Total Cast Votes: 528</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="MvJFnUzVBFZau2uo7ygl" data-position="F7c5mQc1uK1jQHxLhgBL">Jeff A Coffman</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:orange;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:44.89%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">44.89% - <span style="font-size:12px;"><i>237</i></span></div></div></div></div></label><br/><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="xL0J2xHbEWvVyWsT" data-position="F7c5mQc1uK1jQHxLhgBL">Stephen H Norton</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:orange;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:30.87%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">30.87% - <span style="font-size:12px;"><i>163</i></span></div></div></div></div></label><br/><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-d-letter">D</div><a class="candidate canName" data-candidate="teVGXQXYFB1R9zzGtSNS" data-position="F7c5mQc1uK1jQHxLhgBL">Joseph Buser</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:orange;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:24.24%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-d"><div style="text-wrap:nowrap;margin-left:5px;">24.24% - <span style="font-size:12px;"><i>128</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=ZzSKfGQzW925IJafcPtM&if=0&unq=puingov&position_id=T18vQmWOKXuR9ze0Mfvw">Greencastle Township Board Member, Putnam County</a></div><div class='votesCast'>Total Cast Votes: 7,166</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="SRWaUG1ygQs53FgM4Lzf" data-position="T18vQmWOKXuR9ze0Mfvw">William Allee</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:orange;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:18.45%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">18.45% - <span style="font-size:12px;"><i>1,322</i></span></div></div></div></div></label><br/><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="XkzOZk8vkb2EIuu9" data-position="T18vQmWOKXuR9ze0Mfvw">Mary Jane Clapp-Monnett</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:orange;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:17.29%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">17.29% - <span style="font-size:12px;"><i>1,239</i></span></div></div></div></div></label><br/><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="NFoUbHDahzhwl0FY" data-position="T18vQmWOKXuR9ze0Mfvw">Marilyn R Clearwaters</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:orange;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:17.65%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">17.65% - <span style="font-size:12px;"><i>1,265</i></span></div></div></div></div></label><br/><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-d-letter">D</div><a class="candidate canName" data-candidate="inPZmcIPks3Sq1Of1wst" data-position="T18vQmWOKXuR9ze0Mfvw">Teresa Hessong</a> </div><div class="bar-container"><div class="bar-background"><div style="width:15.03%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-d"><div style="text-wrap:nowrap;margin-left:5px;">15.03% - <span style="font-size:12px;"><i>1,077</i></span></div></div></div></div></label><br/><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-d-letter">D</div><a class="candidate canName" data-candidate="JRo9sKoEO5rx3XQnv1HD" data-position="T18vQmWOKXuR9ze0Mfvw">Alicia Shamel</a> </div><div class="bar-container"><div class="bar-background"><div style="width:14.32%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-d"><div style="text-wrap:nowrap;margin-left:5px;">14.32% - <span style="font-size:12px;"><i>1,026</i></span></div></div></div></div></label><br/><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-d-letter">D</div><a class="candidate canName" data-candidate="U70LNzrDHqASNQCXynAy" data-position="T18vQmWOKXuR9ze0Mfvw">Lauren Woodsmall</a> </div><div class="bar-container"><div class="bar-background"><div style="width:17.26%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-d"><div style="text-wrap:nowrap;margin-left:5px;">17.26% - <span style="font-size:12px;"><i>1,237</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=ZzSKfGQzW925IJafcPtM&if=0&unq=puingov&position_id=oy3n6c0r4MdBC7hWDa3f">Jefferson Township Board Member, Putnam County</a></div><div class='votesCast'>Total Cast Votes: 667</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="oMgQLpLkFQc1itSQ" data-position="oy3n6c0r4MdBC7hWDa3f">Jonathan P Addler</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:orange;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:37.33%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">37.33% - <span style="font-size:12px;"><i>249</i></span></div></div></div></div></label><br/><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="I06TKI0cTbRdf77rjaZR" data-position="oy3n6c0r4MdBC7hWDa3f">Justin Vaughn</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:orange;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:38.38%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">38.38% - <span style="font-size:12px;"><i>256</i></span></div></div></div></div></label><br/><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-d-letter">D</div><a class="candidate canName" data-candidate="0IyVf1MQWoxlRDqQ" data-position="oy3n6c0r4MdBC7hWDa3f">Kirsten Vaughn</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:orange;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:24.29%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-d"><div style="text-wrap:nowrap;margin-left:5px;">24.29% - <span style="font-size:12px;"><i>162</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=ZzSKfGQzW925IJafcPtM&if=0&unq=puingov&position_id=yiOWgVUFa15BEgsOf3Jo">Madison Township Board Member, Putnam County</a></div><div class='votesCast'>Total Cast Votes: 679</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="yLLw8ojhiCO2PhNH" data-position="yiOWgVUFa15BEgsOf3Jo">Jerry Ray Alexander</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:orange;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:30.19%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">30.19% - <span style="font-size:12px;"><i>205</i></span></div></div></div></div></label><br/><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="3iVYPHlNQ8b9nFS3zv6w" data-position="yiOWgVUFa15BEgsOf3Jo">Jo Ellen Alexander</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:orange;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:25.18%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">25.18% - <span style="font-size:12px;"><i>171</i></span></div></div></div></div></label><br/><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="HDx1GaXBhJZyk6bcSM3x" data-position="yiOWgVUFa15BEgsOf3Jo">Clifford Ross</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:orange;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:26.80%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">26.80% - <span style="font-size:12px;"><i>182</i></span></div></div></div></div></label><br/><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-d-letter">D</div><a class="candidate canName" data-candidate="IDJizu3w0jbDWJeN4W1P" data-position="yiOWgVUFa15BEgsOf3Jo">Elizabeth Haymaker</a> </div><div class="bar-container"><div class="bar-background"><div style="width:17.82%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-d"><div style="text-wrap:nowrap;margin-left:5px;">17.82% - <span style="font-size:12px;"><i>121</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=ZzSKfGQzW925IJafcPtM&if=0&unq=puingov&position_id=pukdJ6mVbBBaf5zM3D9H">Marion Township Board Member, Putnam County</a></div><div class='votesCast'>Total Cast Votes: 548</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="1l1cnPaTlYbbcPBt" data-position="pukdJ6mVbBBaf5zM3D9H">Michael L Goodpaster</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:orange;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:68.61%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">68.61% - <span style="font-size:12px;"><i>376</i></span></div></div></div></div></label><br/><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="CxRjhMABC77U0WvH" data-position="pukdJ6mVbBBaf5zM3D9H">Sherman R Sparks</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:orange;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:31.39%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">31.39% - <span style="font-size:12px;"><i>172</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=ZzSKfGQzW925IJafcPtM&if=0&unq=puingov&position_id=MzILMgkSjie3o15EJ0AF">Monroe Township Board Member, Putnam County</a></div><div class='votesCast'>Total Cast Votes: 153</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-d-letter">D</div><a class="candidate canName" data-candidate="cJfmUnRqadLf95ji64tg" data-position="MzILMgkSjie3o15EJ0AF">Brent Birge</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:orange;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:100.00%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-d"><div style="text-wrap:nowrap;margin-left:5px;">100.00% - <span style="font-size:12px;"><i>153</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=ZzSKfGQzW925IJafcPtM&if=0&unq=puingov&position_id=np8MPRNGsz5ZyqnaxPyq">Russell Township Board Member, Putnam County</a></div><div class='votesCast'>Total Cast Votes: 89</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-d-letter">D</div><a class="candidate canName" data-candidate="PPfU7A0DOuW23DCHyOpT" data-position="np8MPRNGsz5ZyqnaxPyq">Cathy J Clodfelter</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:orange;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:100.00%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-d"><div style="text-wrap:nowrap;margin-left:5px;">100.00% - <span style="font-size:12px;"><i>89</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=ZzSKfGQzW925IJafcPtM&if=0&unq=puingov&position_id=OnYm9gCK1eD3n9UJ6It3">Warren Township Board Member, Putnam County</a></div><div class='votesCast'>Total Cast Votes: 362</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="M3PFBUmq1BRjCDmhUx2c" data-position="OnYm9gCK1eD3n9UJ6It3">Collin Berry</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:orange;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:56.35%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">56.35% - <span style="font-size:12px;"><i>204</i></span></div></div></div></div></label><br/><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="OmuGK0Mp0kM4h9wpVDGA" data-position="OnYm9gCK1eD3n9UJ6It3">Jannette Roberts</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:orange;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:43.65%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">43.65% - <span style="font-size:12px;"><i>158</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=ZzSKfGQzW925IJafcPtM&if=0&unq=puingov&position_id=yo8CC71zNl5VMuKx2xyS">Washington Township Board Member, Putnam County</a></div><div class='votesCast'>Total Cast Votes: 1,138</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="PpIkQ9s51FZ8ZILw" data-position="yo8CC71zNl5VMuKx2xyS">Stephen P Blaydes Sr.</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:orange;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:37.52%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">37.52% - <span style="font-size:12px;"><i>427</i></span></div></div></div></div></label><br/><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="sEoCdaoJiM3A4Go7" data-position="yo8CC71zNl5VMuKx2xyS">Laura Fisher</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:orange;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:31.55%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">31.55% - <span style="font-size:12px;"><i>359</i></span></div></div></div></div></label><br/><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="mAGAnlYixGWHYvZu" data-position="yo8CC71zNl5VMuKx2xyS">Jason Keeney</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:orange;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:30.93%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">30.93% - <span style="font-size:12px;"><i>352</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=ZzSKfGQzW925IJafcPtM&if=0&unq=puingov&position_id=STzjQ9oFyS0MB79xiK9s">Cloverdale Town Council Member, At-Large</a></div><div class='votesCast'>Total Cast Votes: 401</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="mrHj7XiccciAeBPT" data-position="STzjQ9oFyS0MB79xiK9s">Greg Jay</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:orange;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:100.00%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">100.00% - <span style="font-size:12px;"><i>401</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=ZzSKfGQzW925IJafcPtM&if=0&unq=puingov&position_id=rZALK2cmekoob5RP5BIF">Cloverdale Town Council Member, Ward 3</a></div><div class='votesCast'>Total Cast Votes: 464</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="sPXtMHWnMdRwbcAqGKdg" data-position="rZALK2cmekoob5RP5BIF">Daphne Rutenberg</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:orange;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:63.79%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">63.79% - <span style="font-size:12px;"><i>296</i></span></div></div></div></div></label><br/><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-o-letter">I</div><a class="candidate canName" data-candidate="M2lwxDgvfgnecvsYwbZk" data-position="rZALK2cmekoob5RP5BIF">Justin Witt</a> </div><div class="bar-container"><div class="bar-background"><div style="width:36.21%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-o"><div style="text-wrap:nowrap;margin-left:5px;">36.21% - <span style="font-size:12px;"><i>168</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=ZzSKfGQzW925IJafcPtM&if=0&unq=puingov&position_id=eCCDWvr29nNPXgid0CMU">Cloverdale School Board, Cloverdale Township (Putnam-Owen)</a></div><div class='votesCast'>Total Cast Votes: 997</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-o-letter"></div><a class="candidate canName" data-candidate="uHUDbZLxmQfigsL9" data-position="eCCDWvr29nNPXgid0CMU">Aragon Gould</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:orange;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:61.99%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-o"><div style="text-wrap:nowrap;margin-left:5px;">61.99% - <span style="font-size:12px;"><i>618</i></span></div></div></div></div></label><br/><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-o-letter"></div><a class="candidate canName" data-candidate="xKzRIyaPqqD7qmaQ" data-position="eCCDWvr29nNPXgid0CMU">Vivian M Whitaker</a> </div><div class="bar-container"><div class="bar-background"><div style="width:38.01%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-o"><div style="text-wrap:nowrap;margin-left:5px;">38.01% - <span style="font-size:12px;"><i>379</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=ZzSKfGQzW925IJafcPtM&if=0&unq=puingov&position_id=7i2qwiHtGWfChX2IqClo">North Putnam School Board, Clinton Township</a></div><div class='votesCast'>Total Cast Votes: 2,129</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-o-letter"></div><a class="candidate canName" data-candidate="oEkahCLnQ7EuwMZXQLJ4" data-position="7i2qwiHtGWfChX2IqClo">Maria Brewer</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:orange;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:100.00%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-o"><div style="text-wrap:nowrap;margin-left:5px;">100.00% - <span style="font-size:12px;"><i>2,129</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=ZzSKfGQzW925IJafcPtM&if=0&unq=puingov&position_id=GNVf6KbmG52Q77sLnUzD">North Putnam School Board, Floyd Township</a></div><div class='votesCast'>Total Cast Votes: 1,849</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-o-letter"></div><a class="candidate canName" data-candidate="STYqWKVIDSxI2sj2xEh9" data-position="GNVf6KbmG52Q77sLnUzD">Scott Miller</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:orange;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:100.00%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-o"><div style="text-wrap:nowrap;margin-left:5px;">100.00% - <span style="font-size:12px;"><i>1,849</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=ZzSKfGQzW925IJafcPtM&if=0&unq=puingov&position_id=iu4HRgzRm1RXMBZZYejm">North Putnam School Board, Jackson Township</a></div><div class='votesCast'>Total Cast Votes: 2,292</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-o-letter"></div><a class="candidate canName" data-candidate="la8X9vmTj5XUZsJC" data-position="iu4HRgzRm1RXMBZZYejm">Roger H Busch, II</a> </div><div class="bar-container"><div class="bar-background"><div style="width:42.10%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-o"><div style="text-wrap:nowrap;margin-left:5px;">42.10% - <span style="font-size:12px;"><i>965</i></span></div></div></div></div></label><br/><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-o-letter"></div><a class="candidate canName" data-candidate="S3EppTe7m8z6yYcT" data-position="iu4HRgzRm1RXMBZZYejm">Joanie Knapp</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:orange;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:57.90%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-o"><div style="text-wrap:nowrap;margin-left:5px;">57.90% - <span style="font-size:12px;"><i>1,327</i></span></div></div></div></div></label><br/></div></div></fieldset>        </div>                
+    </fieldset>
+</div> 
+    <!--Detail Modal-->
+    <div class="detailsModal modalTop" style="display:none;">
+        <div class='modalBlackout'></div>
+        <div class='modalInner' style="width:95%;height:95%;">
+            <div style="display:flex;flex-direction:column;height:100%;overflow:hidden;">
+                <div>
+                    <button id="detailsClose" class="greyButton"><i class="fa fa-times-circle fa-lg" aria-hidden="true"></i> Close</button>
+                </div>    
+                <h1 style="margin:0px;"> &#9874; Putnam County General Election 2026 &raquo; <span id="detailsName"></span></h1>
+                <div id='detailsContainer' style='display:flex;flex-direction:column;overflow:auto;'>
+                    <table id="myTable2" class="styled-table" style="margin:0px;">
+                        
+                    </table>
+                </div>               
+            </div>
+        </div>
+    </div>
+    <!--Candidate Modal-->
+    <div class="candidateModal modalTop" style="display:none;">
+        <div class='modalBlackout'></div>
+        <div class='modalInner' style="width:70%;height:70%;">
+            <div style="display:flex;flex-direction:column;height:100%;padding:20px;overflow:hidden;">
+                
+                <div style="display:flex;flex-direction:column;height:100%;">
+                    <div style="display:flex;align-items:center;gap:20px;height:50%;">                       
+                        <div id="candidateImg" style="display:flex;align-items:center;justify-content:center;max-height:300px;max-width:300px;border:3px solid black;border-radius:200px;overflow:hidden;"></div>
+                        <div>
+                            <div id="candidateTitle" style="font-size:3rem;font-weight:bold;"></div>
+                            <div id="candidateParty" style="font-size:2.5rem;"></div>
+                        </div>
+                            
+                        <div style="flex:1;text-align:end;align-self:flex-start;">
+                            <button id="candidateClose" class="greyButton"><i class="fa fa-times-circle fa-lg" aria-hidden="true"></i> Close</button>
+                        </div>
+                    </div>
+                    <div style="display:flex;flex-direction:column;height:50%;">
+                        <div id="candidateBio" class="scrollbar" style="flex:1;overflow:auto;"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<div style="position:fixed;bottom:0;">
+    </div>
+<script>   
+    $(document).ready(function(){
+        // Intialize gallery
+        var gallery = $('.gallery a').simpleLightbox();
+    });
+    
+    $(document).on({
+        click: function (e) {
+            var electionID = "ZzSKfGQzW925IJafcPtM";
+            var positionID = "";
+            var candidateID = $(this).data("candidate"); 
+            var unq = "puingov";
+            var mode = "getCandidateElectionResults";                                    
+            $.ajax({
+                method: "POST",
+                url: "./resultsController.php",
+                dataType: "html",
+                data: {electionID:electionID,positionID:positionID,candidateID:candidateID,unq:unq,mode:mode}
+            })                   
+            .done(function(data){  
+                var arr = JSON.parse(data);
+                if(arr[0] == "0"){
+                    alert(arr[1]);
+                }else{
+                    $("#myTable2").html(arr[1]);
+                    $("#detailsName").html(arr[2]);
+                    $(".detailsModal").show();
+                }
+            });     
+        }          
+    },".canButton"); 
+    
+    //Close details
+    $("#detailsClose").on({
+        click: function(e){
+            $(".detailsModal").hide();
+            $("#myTable2").html("");
+            $("#detailsName").html("");
+        }  
+    });
+    
+    //Fetch candidate
+    $(document).on({
+        click: function (e) {
+            var elecID = "ZzSKfGQzW925IJafcPtM";
+            var posID = $(this).data("position"); 
+            var candID = $(this).data("candidate"); 
+            var unq = "puingov";
+            var mode = "displayCandidate";                                    
+            $.ajax({
+                method: "POST",
+                url: "./resultsController.php",
+                dataType: "html",
+                data: {elecID:elecID,posID:posID,candID:candID,unq:unq,mode:mode}
+            })                   
+            .done(function(data){  
+                var arr = JSON.parse(data);
+                if(arr[0] == "0"){
+                    alert(arr[1]);
+                }else{
+                    var cand = arr[1];
+                    $("#candidateTitle").text(cand['name']);
+                    
+                    var newImg = $('<img style="height:100%;width:100%;object-fit:contain" src="'+cand['imgSrc']+'"/>');
+                    $("#candidateImg").html(newImg);
+                    
+                    $("#candidateParty").text(cand['party']);
+                    $("#candidateBio").html(cand['bio']);
+                    $(".candidateModal").show();
+                }
+            });     
+        }          
+    },".canName"); 
+      
+    //Close candidate
+    $(".candidateModal .modalBlackout").on({
+        click: function(e){
+            $(".candidateModal").hide();            
+        }  
+    });
+    
+    //Close candidate
+    $("#candidateClose").on({
+        click: function(e){
+            $(".candidateModal").hide();            
+        }  
+    });
+</script>
+</body>
+</html>
