@@ -1,0 +1,78 @@
+Election,JurisdictionName,ReportingCountyName,DataEntryJurisdictionName,DataEntryLevelName,Office,OfficeCategory,BallotOrder,NameonBallot,PoliticalParty,Winner,NumberofOfficeSeats,TotalVotes
+2026 Primary Election,3,Randolph,Randolph,Locality,"United States Representative, Third District",US Representative,100,Jon M. Kenworthy,Republican,No,1,1064
+2026 Primary Election,3,Randolph,Randolph,Locality,"United States Representative, Third District",US Representative,100,Kelly Thompson,Democratic,Yes,1,378
+2026 Primary Election,3,Randolph,Randolph,Locality,"United States Representative, Third District",US Representative,100,Marlin A. Stutzman,Republican,Yes,1,700
+2026 Primary Election,6,Randolph,Randolph,Locality,"United States Representative, Sixth District",US Representative,100,Cynthia (Cinde) Wirth,Democratic,Yes,1,72
+2026 Primary Election,6,Randolph,Randolph,Locality,"United States Representative, Sixth District",US Representative,100,David Lawrence Boyd,Democratic,No,1,20
+2026 Primary Election,6,Randolph,Randolph,Locality,"United States Representative, Sixth District",US Representative,100,Jefferson Shreve,Republican,Yes,1,503
+2026 Primary Election,6,Randolph,Randolph,Locality,"United States Representative, Sixth District",US Representative,100,Nicholas Frederick Baker,Democratic,No,1,19
+2026 Primary Election,6,Randolph,Randolph,Locality,"United States Representative, Sixth District",US Representative,100,Sarah Janisse Brown,Republican,No,1,452
+2026 Primary Election,6,Randolph,Randolph,Locality,"United States Representative, Sixth District",US Representative,100,William Kory Amyx,Democratic,No,1,23
+2026 Primary Election,26,Randolph,Randolph,Locality,"State Senator, District 26",State Senator,110,Andrew Dale,Democratic,Yes,1,486
+2026 Primary Election,26,Randolph,Randolph,Locality,"State Senator, District 26",State Senator,110,Katherine (Kat) Nunley-Kritsch,Republican,No,1,1117
+2026 Primary Election,26,Randolph,Randolph,Locality,"State Senator, District 26",State Senator,110,Scott A. Alexander,Republican,Yes,1,1746
+2026 Primary Election,33,Randolph,Randolph,Locality,"State Representative, District 033",State Representative,120,John (J.d.) Prescott,Republican,Yes,1,1959
+2026 Primary Election,33,Randolph,Randolph,Locality,"State Representative, District 033",State Representative,120,John E Bartlett,Democratic,Yes,1,485
+2026 Primary Election,Randolph,Randolph,Randolph,Locality,Judge Of The Randolph Superior Court,"Judge, Superior Court",140,Christen Commers Smith,Democratic,Yes,1,291
+2026 Primary Election,Randolph,Randolph,Randolph,Locality,Judge Of The Randolph Superior Court,"Judge, Superior Court",140,James J. Fry,Republican,No,1,910
+2026 Primary Election,Randolph,Randolph,Randolph,Locality,Judge Of The Randolph Superior Court,"Judge, Superior Court",140,Olivia S. Faddis,Republican,Yes,1,1962
+2026 Primary Election,Randolph,Randolph,Randolph,Locality,Judge Of The Randolph Superior Court,"Judge, Superior Court",140,Trevor Duane Oakerson,Democratic,No,1,243
+2026 Primary Election,Randolph,Randolph,Randolph,Locality,"Prosecuting Attorney Of Randolph County, 25th Judicial Circuit",Prosecuting Attorney,170,Jason E. Welch,Republican,Yes,1,2701
+2026 Primary Election,Randolph,Randolph,Randolph,Locality,Auditor,County Auditor,190,Nikola T Clevenger,Republican,Yes,1,2394
+2026 Primary Election,Randolph,Randolph,Randolph,Locality,Recorder,County Recorder,200,Laura Martin,Republican,No,1,1437
+2026 Primary Election,Randolph,Randolph,Randolph,Locality,Recorder,County Recorder,200,Tammy (Sears) Pegg,Republican,Yes,1,1443
+2026 Primary Election,Randolph,Randolph,Randolph,Locality,Treasurer,County Treasurer,210,Brenda L Tharp,Republican,Yes,1,2456
+2026 Primary Election,Randolph,Randolph,Randolph,Locality,Sheriff,County Sheriff,220,Chad M Puterbaugh,Republican,Yes,1,1788
+2026 Primary Election,Randolph,Randolph,Randolph,Locality,Sheriff,County Sheriff,220,Jordan T Alfrey,Republican,No,1,823
+2026 Primary Election,Randolph,Randolph,Randolph,Locality,Sheriff,County Sheriff,220,Monte Gaddis,Republican,No,1,390
+2026 Primary Election,Randolph,Randolph,Randolph,Locality,Surveyor,County Surveyor,240,Casey Keener,Republican,Yes,1,2413
+2026 Primary Election,Randolph,Randolph,Randolph,Locality,Commissioner Western Dist,County Commissioner,260,Jane A Grove,Republican,Yes,1,1604
+2026 Primary Election,Randolph,Randolph,Randolph,Locality,Commissioner Western Dist,County Commissioner,260,Michael Ortman,Republican,No,1,755
+2026 Primary Election,Randolph,Randolph,Randolph,Locality,Commissioner Western Dist,County Commissioner,260,Robert J Smith,Republican,No,1,481
+2026 Primary Election,1,Randolph,Randolph,Locality,Council Dist 1,County Council Member,270,Cheryl Prescott,Republican,Yes,1,506
+2026 Primary Election,2,Randolph,Randolph,Locality,Council Dist 2,County Council Member,270,Mike Stine,Republican,Yes,1,665
+2026 Primary Election,3,Randolph,Randolph,Locality,Council Dist 3,County Council Member,270,Todd Holaday,Republican,Yes,1,691
+2026 Primary Election,4,Randolph,Randolph,Locality,Council Dist 4,County Council Member,270,Larry Preston,Republican,Yes,1,682
+2026 Primary Election,Green,Randolph,Randolph,Locality,Green Trustee,Township Trustee,290,Gina L Garringer,Republican,Yes,1,102
+2026 Primary Election,Greensfork,Randolph,Randolph,Locality,Greensfork Trustee,Township Trustee,290,Jeffrey D Spencer,Republican,Yes,1,130
+2026 Primary Election,Jackson,Randolph,Randolph,Locality,Jackson Trustee,Township Trustee,290,Bruce Davison,Republican,Yes,1,81
+2026 Primary Election,Stoney Creek,Randolph,Randolph,Locality,Stoney Creek Trustee,Township Trustee,290,Drew Cleveland,Republican,Yes,1,105
+2026 Primary Election,Union,Randolph,Randolph,Locality,Union Trustee,Township Trustee,290,Greg Fisher,Republican,Yes,1,193
+2026 Primary Election,Ward,Randolph,Randolph,Locality,Ward Trustee,Township Trustee,290,Teresa Diane Pearson-Leeka,Republican,Yes,1,125
+2026 Primary Election,Washington,Randolph,Randolph,Locality,Washington Trustee,Township Trustee,290,Shannon M Retter,Republican,Yes,1,261
+2026 Primary Election,White River,Randolph,Randolph,Locality,White River Trustee,Township Trustee,290,Diane Bosworth,Republican,Yes,1,794
+2026 Primary Election,Greensfork,Randolph,Randolph,Locality,Greensfork Advisory Board,Township Board Member,300,Thomas J. Harshman,Republican,Yes,3,134
+2026 Primary Election,Jackson,Randolph,Randolph,Locality,Jackson Advisory Board,Township Board Member,300,Cheryl Farlow,Democratic,Yes,3,24
+2026 Primary Election,Jackson,Randolph,Randolph,Locality,Jackson Advisory Board,Township Board Member,300,Marla Moore,Republican,Yes,3,84
+2026 Primary Election,Union,Randolph,Randolph,Locality,Union Board,Township Board Member,300,Cindy Marie Hufnagle (Brown),Republican,No,3,92
+2026 Primary Election,Union,Randolph,Randolph,Locality,Union Board,Township Board Member,300,Herschel Smith,Republican,Yes,3,133
+2026 Primary Election,Union,Randolph,Randolph,Locality,Union Board,Township Board Member,300,Kathy E Beumer,Republican,Yes,3,151
+2026 Primary Election,Union,Randolph,Randolph,Locality,Union Board,Township Board Member,300,Kyle Pegg,Republican,Yes,3,138
+2026 Primary Election,Ward,Randolph,Randolph,Locality,Ward Board,Township Board Member,300,Kati Retz,Republican,Yes,3,82
+2026 Primary Election,Ward,Randolph,Randolph,Locality,Ward Board,Township Board Member,300,Mary L Harris,Republican,Yes,3,98
+2026 Primary Election,Ward,Randolph,Randolph,Locality,Ward Board,Township Board Member,300,Richard L Fisher,Republican,Yes,3,85
+2026 Primary Election,Washington,Randolph,Randolph,Locality,Washington Board,Township Board Member,300,Brendan J Retter,Republican,Yes,3,125
+2026 Primary Election,Washington,Randolph,Randolph,Locality,Washington Board,Township Board Member,300,William Brent Abshear,Republican,Yes,3,214
+2026 Primary Election,Wayne,Randolph,Randolph,Locality,Wayne Board,Township Board Member,300,Ron Pruitt,Republican,Yes,3,340
+2026 Primary Election,White River,Randolph,Randolph,Locality,White River Board,Township Board Member,300,Keith Newbauer,Republican,Yes,3,522
+2026 Primary Election,White River,Randolph,Randolph,Locality,White River Board,Township Board Member,300,Tony Bosworth,Republican,Yes,3,559
+2026 Primary Election,Albany,Randolph,Randolph,Locality,"Albany Town Council Member, At-Large",Town Council Member,390,Steve Hall,Republican,Yes,1,13
+2026 Primary Election,Albany,Randolph,Randolph,Locality,"Albany Town Council Member, District 2",Town Council Member,390,John Blankenbaker,Democratic,Yes,1,4
+2026 Primary Election,Randolph,Randolph,Randolph,Locality,"Randolph County Democratic Convention Delegate, At Large",Convention Delegate,550,Alexander F Sulek,Democratic,Yes,9,0
+2026 Primary Election,Randolph,Randolph,Randolph,Locality,"Randolph County Democratic Convention Delegate, At Large",Convention Delegate,550,D. Raye Hodgson,Democratic,Yes,9,0
+2026 Primary Election,Randolph,Randolph,Randolph,Locality,"Randolph County Democratic Convention Delegate, At Large",Convention Delegate,550,Haley Loper,Democratic,Yes,9,0
+2026 Primary Election,Randolph,Randolph,Randolph,Locality,"Randolph County Democratic Convention Delegate, At Large",Convention Delegate,550,Kristy Barnett,Democratic,Yes,9,0
+2026 Primary Election,Randolph,Randolph,Randolph,Locality,"Randolph County Democratic Convention Delegate, At Large",Convention Delegate,550,Teri Lynn Lawhorn,Democratic,Yes,9,0
+2026 Primary Election,Randolph,Randolph,Randolph,Locality,"Randolph County Republican Convention Delegate, At Large",Convention Delegate,550,Ben Wells,Republican,Yes,9,0
+2026 Primary Election,Randolph,Randolph,Randolph,Locality,"Randolph County Republican Convention Delegate, At Large",Convention Delegate,550,Greg Beumer,Republican,Yes,9,0
+2026 Primary Election,Randolph,Randolph,Randolph,Locality,"Randolph County Republican Convention Delegate, At Large",Convention Delegate,550,Gregory P Hinshaw,Republican,Yes,9,0
+2026 Primary Election,Randolph,Randolph,Randolph,Locality,"Randolph County Republican Convention Delegate, At Large",Convention Delegate,550,Jason M Allen,Republican,Yes,9,0
+2026 Primary Election,Randolph,Randolph,Randolph,Locality,"Randolph County Republican Convention Delegate, At Large",Convention Delegate,550,John (J.d.) Prescott,Republican,Yes,9,0
+2026 Primary Election,Randolph,Randolph,Randolph,Locality,"Randolph County Republican Convention Delegate, At Large",Convention Delegate,550,Kylee D. Stephenson,Republican,Yes,9,0
+2026 Primary Election,Randolph,Randolph,Randolph,Locality,"Randolph County Republican Convention Delegate, At Large",Convention Delegate,550,Melinda (Mindy) Peed,Republican,Yes,9,0
+2026 Primary Election,Randolph,Randolph,Randolph,Locality,"Randolph County Republican Convention Delegate, At Large",Convention Delegate,550,Tracy Wells,Republican,Yes,9,0
+2026 Primary Election,Farmland,Randolph,Randolph,Locality,Farmland Demo Precinct Committeeman,Precinct Committeeman,560,Candace K Weaver-Estes,Democratic,Yes,1,0
+2026 Primary Election,Parker,Randolph,Randolph,Locality,Parker Demo Precinct Cmmitteeman,Precinct Committeeman,560,Haley Loper,Democratic,Yes,1,17
+2026 Primary Election,Parker,Randolph,Randolph,Locality,Parker Demo Precinct Cmmitteeman,Precinct Committeeman,560,Teri Lynn Lawhorn,Democratic,No,1,16
+2026 Primary Election,Stoney Creek,Randolph,Randolph,Locality,Stoney Creek Demo Precinct Committeeman,Precinct Committeeman,560,D. Raye Hodgson,Democratic,Yes,1,0
+2026 Primary Election,White River 1,Randolph,Randolph,Locality,Wr 1 Demo Precinct Committeeman,Precinct Committeeman,560,Kristy Barnett,Democratic,Yes,1,0

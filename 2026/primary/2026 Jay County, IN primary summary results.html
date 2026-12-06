@@ -1,0 +1,842 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Election Results</title>  
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="/cent/images/Favicon.png" type="image/x-icon" >
+    <script src="https://kit.fontawesome.com/94941fc3e5.js" crossorigin="anonymous"></script>
+    <script src="https://uselectionslive.com/wp-content/plugins/advanced-iframe/js/ai_external.js"></script>
+    
+    <!-- add Simplelightbox includes -->
+    <link href='./simplelightbox-master/dist/simple-lightbox.min.css' rel='stylesheet' type='text/css'>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <script type="text/javascript" src="./simplelightbox-master/dist/simple-lightbox.jquery.min.js"></script>
+    <!-- end Simplelightbox includes -->
+    
+    <style>
+        @import url('https://fonts.googleapis.com/css?family=Work+Sans');
+        
+        html{
+            line-height: 1.5;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
+            font-weight: normal;
+            color: rgba(0, 0, 0, 0.87);
+            box-sizing: border-box;
+            -ms-text-size-adjust: 100%;
+            -webkit-text-size-adjust: 100%;
+            min-height: 100%;
+        }
+        
+        *, *:before, *:after {
+            -webkit-box-sizing: inherit;
+            box-sizing: inherit;
+        }
+        .breadcrumbs {
+            font-family: "Open Sans", "Roboto Condensed", sans-serif;
+            outline: 0;
+            width: 100%;
+            border: 0;
+            padding: 0 0 10px 0;
+            box-sizing: border-box;
+            font-size: 12px;
+        }
+
+        .blueButton {
+            background-color: rgb(17, 40, 124);
+            font-family: "Work Sans";
+            text-transform: uppercase;
+            height: auto;
+            width: auto;
+            color: rgb(255, 255, 255);
+            text-decoration: none;
+            white-space: nowrap;
+            min-height: 0px;
+            min-width: 0px;
+            max-height: none;
+            max-width: none;
+            text-align: left;
+            line-height: 56px;
+            letter-spacing: 1px;
+            font-weight: 500;
+            font-size: 15px;
+            padding-left: 39px;
+            padding-right: 39px;
+            transform-origin: 50% 50% 0px;
+            opacity: 1;
+            transform: translate(0px);
+            visibility: visible;
+            border-radius: 0px;
+            border-color: rgb(255, 255, 255);
+            border-style: none;
+        }
+
+        .blueButton {
+            padding: 10px 14px 10px 14px;
+            margin: 4px;
+            font-size: 12px;
+            font-weight: normal;
+            letter-spacing: 1px;
+            cursor: pointer;
+            background: deepskyblue;
+            color: white;
+            border-style: outset;
+            border: 1px solid;
+            border-color: #007bff;
+            text-decoration: none;
+            border-radius: 7px 7px 7px 7px;
+            transition: border 0.3s;
+            text-decoration: none;
+            height: 44px;
+        }
+        
+        body {
+            background: white !important;
+            min-height: 100%;
+        }
+        input[type='text']{
+            display: block;
+            width: 250px;
+            font-family: 'open sans', 'Roboto', 'Lato', sans-serif;
+            font-size: 14px;
+            appearance: none;
+            box-shadow: none;
+            padding: 10px;
+            border: solid 2px #c9c9c9;
+            border-radius: 7px 7px 7px 7px;
+            transition: border 0.3s;
+            color: #666666;
+            
+            background-color: transparent;
+            border: none;
+            border: 1px solid #f2f2f2;
+            /* background-color: #ffffff; */
+            border-radius: 0;
+            outline: none;
+            height: 2rem;
+            /* width: 100%; */
+            font-size: 14px;
+            /* margin: 0 0 8px 0; */
+            margin: 8px;
+            padding: 8px;
+            -webkit-box-shadow: none;
+            box-shadow: none;
+            -webkit-box-sizing: content-box;
+            box-sizing: content-box;
+            -webkit-transition: border .3s, -webkit-box-shadow .3s;
+            transition: border .3s, -webkit-box-shadow .3s;
+            transition: box-shadow .3s, border .3s;
+            transition: box-shadow .3s, border .3s, -webkit-box-shadow .3s;
+            
+            background-color: ghostwhite;
+            
+            color: rgba(0, 0, 0, 0.42);
+            border-bottom: 1px dotted rgba(0, 0, 0, 0.42);
+            
+            display:inline;
+            margin:10px;          
+        }
+        input[type='date']{
+            display:inline;
+            margin:10px;
+        }
+        .slider-checkbox{
+            display:inline;
+            margin:10px;
+        }
+        fieldset{
+            padding: 2px;
+            border: 1px solid #a5d4e7;
+            width:fit-content;
+            border-radius:5px;
+            padding:10px;
+            margin:15px;
+            background-color: ghostwhite;
+        }
+        legend{
+            -webkit-box-sizing: border-box;
+            box-sizing: border-box;
+            color: inherit;
+            display: table;
+            max-width: 100%;
+            padding: 0;
+            white-space: normal;
+            background-color:#adadad;
+            color:#F0E8E0;
+            font-size:14px;
+            border-radius: 5px;
+            padding:5px;
+        }
+        input:required,
+        select:required,
+        textarea:required {
+            border-color: salmon !important;
+        }
+        input:required + label {
+            color: salmon;
+        }
+        
+        input:valid,
+        select:valid,
+        textarea:valid {
+            border-color: #c9c9c9 !important;
+        }
+        input:valid + label {
+            color: #000;
+        }
+        label {
+            display:inline-block;
+            
+            font-size: 0.8rem;
+            color: #9e9e9e;
+        }
+        .close-window {
+            right: 0px;
+            top: 0px;
+        }
+        .blueButton {
+            background-color: rgb(17, 40, 124);
+            font-family: "Work Sans";
+            text-transform: uppercase;
+            height: auto;
+            width: auto;
+            color: rgb(255, 255, 255);
+            text-decoration: none;
+            white-space: nowrap;
+            min-height: 0px;
+            min-width: 0px;
+            max-height: none;
+            max-width: none;
+            text-align: left;
+            line-height: 56px;
+            letter-spacing: 1px;
+            font-weight: 500;
+            font-size: 15px;
+            padding-left: 39px;
+            padding-right: 39px;
+            transform-origin: 50% 50% 0px;
+            opacity: 1;
+            transform: translate(0px);
+            visibility: visible;
+            border-radius: 0px;
+            border-color: rgb(255, 255, 255);
+            border-style: none;
+        }
+        .blueButton:hover {
+            background-color: rgb(13, 31, 97);
+        }
+        .canButton{
+            background-color: grey;         
+            color: white;
+            border-radius: 4px;
+            border-color: grey;
+            padding: 5px;
+        }
+        .canButton:hover {
+            cursor: pointer;
+            background-color: darkgrey;
+        }
+        .greyButton{
+            background-color: grey;         
+            color: white;
+            border-radius: 4px;
+            border-color: grey;
+            padding: 5px;
+        }
+        .greyButton:hover {
+            cursor: pointer;
+            background-color: darkgrey;
+        }
+        
+        #targetOuter {	
+            position:relative;
+            display: inline-block;
+            text-align: center;
+            background-color: #F0E8E0;
+            width: 728px;
+            height: 90px;
+            border-radius: 4px;
+            margin-left:20px;
+        }
+        
+        .inputFile {
+            padding: 5px 0px;
+            margin-top:8px;	
+            background-color: #FFFFFF;
+            width: 48px;	
+            overflow: hidden;
+            opacity: 0;	
+            cursor:pointer;
+        }
+        
+        .icon-choose-image {
+            position: absolute;
+            opacity: 0.3;
+            top: 50%;
+            left: 50%;
+            margin-top: -24px;
+            margin-left: -24px;
+            width: 48px;
+            height: 48px;
+        }
+        
+        h1 {
+            font-size: 24px;
+        }
+        
+        a:hover +span+ div, /* when link is hovered select i */
+        a + span:hover+ div, /* when space after link is hovered select i */
+        a + span + div:hover { /* when icon is hovered select i */
+            visibility: visible;
+        }
+
+        a +span+ div { /* in all other case hide it */
+            visibility: hidden;
+        }
+        
+        a {
+            background-color: transparent;
+            -webkit-text-decoration-skip: objects;
+    
+            color: #039be5;
+            text-decoration: none;
+            -webkit-tap-highlight-color: transparent;
+        }
+                
+        td,th{
+            padding: 12px 15px;
+           
+            display: table-cell;
+            text-align: left;
+            vertical-align: middle;
+            border-radius: 2px;
+        }
+        
+        table{
+            border-spacing: 0;
+            border-collapse: collapse;
+            background-color: #fefefe;
+            
+            border: none;
+            
+            width: 100%;
+            display: table;
+            border-collapse: collapse;
+            border-spacing: 0;
+            
+            border-collapse: collapse;
+            margin: 25px 0;
+            font-size: 0.9em;
+            font-family: sans-serif;
+            min-width: 400px;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.15);
+        }
+        
+        table tbody tr {
+            border-bottom: thin solid #dddddd;
+        }
+        
+        table tbody tr:hover {
+            background-color: #F0E68C;
+        }
+        
+        
+        .stars {
+            width:100%;
+            height:26px;
+            color:white;
+            margin-bottom:20px;
+            background: url('../images/star-solid.svg'), repeat-x;
+            filter:  brightness(0) invert(1);
+        }
+        .stars:hover {
+            filter:  brightness(0) invert(1);
+        }
+        #db_content {
+            padding-left: 0px !important;
+        }
+        
+        div {
+            font-size: 14px;
+        }
+        
+        input:not([type]), input[type=text]:not(.browser-default), input[type=password]:not(.browser-default), input[type=email]:not(.browser-default), input[type=url]:not(.browser-default), input[type=time]:not(.browser-default), input[type=date]:not(.browser-default), input[type=datetime]:not(.browser-default), input[type=datetime-local]:not(.browser-default), input[type=tel]:not(.browser-default), input[type=number]:not(.browser-default), input[type=search]:not(.browser-default), textarea.materialize-textarea {
+            background-color: ghostwhite;
+        }
+        .boxShadow {box-shadow: inset 0 -3em 3em rgba(0, 0, 0, 0.1), 0 0 0 2px rgb(255, 255, 255),
+                                0.3em 0.3em 1em rgba(0, 0, 0, 0.3);}
+        
+        .collapsible {
+            background-color: #777;
+            color: white;
+            cursor: pointer;
+            padding: 18px;
+            width: 100%;
+            border: none;
+            text-align: left;
+            outline: none;
+            font-size: 15px;
+        }
+
+        .active, .collapsible:hover {
+            background-color: #555;
+        }
+        
+        .completed {
+            background-color: #50C878;
+            color: white;
+            cursor: pointer;
+            padding: 18px;
+            width: 100%;
+            border: none;
+            text-align: left;
+            outline: none;
+            font-size: 15px;
+        }
+
+        .active, .completed:hover {
+            background-color: #5F8575;
+        }
+
+        .content {
+            padding: 0 18px;
+            overflow: hidden;
+            background-color: #f1f1f1;
+            min-height: inherit !important;
+        }
+        
+        input[type="text"] {
+            width: 90px;
+        }
+                
+        .verify {
+            background-color: #F8DE7E;
+        }
+        .verify legend {
+            background-color:#FFBF00;
+            color: #000000;
+        }
+        
+        .instance {
+            font-style: normal;
+            font-size: 9px;
+            letter-spacing: 1px;
+            background-color: #999;
+            padding: 4px;
+            border-radius: 7px;
+        }
+        .recorded {
+            font-style: normal;
+            font-size: 22px;
+            letter-spacing: 1px;
+            background-color: transparent;
+            padding: 4px;
+            border-radius: 0px;
+            text-align: center;
+            width: 100%;
+            background-color: #5F8575;
+            border-bottom-left-radius: 7px;
+            border-bottom-right-radius: 7px;
+            box-shadow: 0px 10px 5px #444;
+        }
+        .recorded span {
+            font-style: normal;
+            font-size: 22px;
+            letter-spacing: 1px;
+            background-color: transparent;
+            padding: 4px;
+            border-radius: 0px;
+            text-align: center;
+            width: 50%;
+            color: ghostwhite;
+            background-color: indianred;
+            border-radius: 7px;
+        }
+        
+        .posName {
+            font-style: bold;
+            font-size: 22px;
+            letter-spacing: 1px;
+        }
+        .posName a:hover{
+            color: #41b5fe;
+        }
+        
+        .bar-container {
+            width: 100%;
+            vertical-align: middle;
+            display: flex;
+        }
+        .bar-background {
+            flex-grow: 1;
+            background: #b5b5b5;
+            height: 22px;
+            display: inline-block;
+            border-radius: 7px;
+        }
+        .key-r {
+            font-weight: bold;
+            color: ghostwhite;
+            background: #ff0803;
+            height: 100%;
+            display: inline-block;
+            letter-spacing: 1px;
+        }
+        .key-r-letter {
+            color: #ff0803;
+            background: #ddd;
+            width: 20px;
+            text-align: center;
+            font-weight: bold;
+            display: inline-block;
+            margin: 10px;
+        }
+        .key-d {
+            font-weight: bold;
+            color: ghostwhite;
+            background: #0000ff;
+            height: 100%;
+            display: inline-block;
+            letter-spacing: 1px;
+        }
+        .key-d-letter {
+            color: #0000ff;
+            background: #ddd;
+            width: 20px;
+            text-align: center;
+            font-weight: bold;
+            display: inline-block;
+            margin: 10px;
+        }
+        .key-n {
+            font-weight: bold;
+            color: #333;
+            background: #60c659;
+            height: 100%;
+            display: inline-block;
+            letter-spacing: 1px;
+        }
+        .key-n-letter {
+            color: #60c659;
+            background: #ddd;
+            width: 20px;
+            text-align: center;
+            font-weight: bold;
+            display: inline-block;
+            margin: 10px;
+        }
+        .key-g {
+            background: #e5053a;
+            height: 100%;
+            display: inline-block;
+            letter-spacing: 1px;
+        }
+        .key-g-letter {
+            color: #e5053a;
+            background: #ddd;
+            width: 20px;
+            text-align: center;
+            font-weight: bold;
+            display: inline-block;
+            margin: 10px;
+        }
+        .key-a {
+            font-weight: bold;
+            color: #333;
+            background: #c1a875;
+            height: 100%;
+            display: inline-block;
+            letter-spacing: 1px;
+        }
+        .key-a-letter {
+            color: #c1a875;
+            background: #ddd;
+            width: 20px;
+            text-align: center;
+            font-weight: bold;
+            display: inline-block;
+            margin: 10px;
+        }
+        .key-o {
+            font-weight: bold;
+            color: ghostwhite;
+            background: #000;
+            height: 100%;
+            display: inline-block;
+            letter-spacing: 1px;
+        }
+        .key-o-letter {
+            color: #000;
+            background: #ddd;
+            width: 20px;
+            text-align: center;
+            font-weight: bold;
+            display: inline-block;
+            margin: 10px;
+        }
+        
+        .partyCan {
+            width: 100%;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+        
+        .flex {
+            display:flex;
+            -webkit-flex-wrap: wrap;
+            flex-wrap: wrap;
+            min-height: 800px;
+        }
+        
+        .flexbox{
+            display: flex;
+            background-color: ghostwhite;
+            border-radius: 7px;
+        }
+        
+        .pieButton {
+            font-size: 12px;
+            font-weight: normal;
+            letter-spacing: 1px;    
+            cursor:pointer;
+            background: coral;
+            color:white;
+            border-style: outset;
+            border: 1px solid;
+            border-color: chocolate;
+            text-decoration: none;
+            border-radius: 4px;
+            transition: border 0.3s;
+            text-decoration: none;
+        }
+        .pieButton:hover {
+            background: chocolate;  
+            border-color: white;
+            color: white;
+        }
+        
+        .styled-table thead tr {
+            background-color: ghostwhite;
+        }
+        
+        .candidate{
+            font-size: 15px;
+        }
+        .votesCast{
+            font-style: oblique;
+            font-size: 14px;
+            letter-spacing: 1px;
+            font-weight: bold;
+            padding-left: 4px;
+            color: #9e9e9e;
+            border-top: 1px solid #aaa;
+            padding-top: 10px;
+        }
+        
+        .canName{
+            cursor: pointer;
+        }
+        .canName:hover{
+            color: #41b5fe;
+        }
+        
+        /*Modals*/
+        .modalTop{
+            position: fixed;
+            width: 100%;
+            height: 100%;
+            left: 0;
+            top: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            align-content: center;
+            flex-direction: row;
+            z-index:10000;
+        }
+        .modalBlackout {
+            background-color: black;
+            width: 100%;
+            height: 100%;
+            position: absolute;
+            z-index: 2;
+            opacity: .5;
+        }
+        .modalInner {
+            z-index: 3;
+            box-shadow: 0px 0px 20px 3px rgb(0 0 0 / 0.4);
+            border-radius: 7px;
+            background-color: white;
+            padding: 10px;
+            max-height: 1000px;
+        }
+        
+        @media only screen and (max-width: 400px) {
+            .posName {
+                font-size: 16px;
+            }
+            .bar-container {
+            }
+        }
+    </style>
+</head>
+<script>
+    function getDuration(target) {
+        var currentTop = $(window).scrollTop(),
+                rate = 0.5, // 1000px/500ms
+                distance;
+        distance = Math.abs(currentTop - target);
+        return distance * rate;
+    }
+    function page_scroll(){
+        $("html, body").animate({ scrollTop: ($(document).height()*15) }, 220000, "linear");
+    }
+</script>
+<body>
+<div id='db_content' style='width:98vw;height:98vh;'><input type="hidden" name="election_id" id="election_id" value="CX2HwqDvVhh1Vuyz5fxP" readonly /><input type="hidden" name="position_id" id="position_id" value="" readonly /><div style='height:100%;'><div id ='container' style='overflow:auto;'>            <fieldset style="margin:0 auto;">
+                <legend style="width:100%;font-size:25px;padding-bottom:8px;">                      
+                    <div style="display:flex;align-items:center;justify-content:space-evenly;padding:10px;flex-wrap:wrap;">
+                        <span style='font-size:25px;'>Jay County Primary Election 2026</span>                        <span style="display:flex;align-items:center;background-color:#dcdcdc;padding:3px;border-radius:5px;color:black;"><i class="fa fa-check-square-o fa-lg" aria-hidden="true" style="color:orange"></i> <span style="margin-left:2px;">Projected Winner</span></span>
+                        <span style="display:flex;align-items:center;background-color:#dcdcdc;padding:3px;border-radius:5px;color:black;"><i class="fa fa-check-square-o fa-lg" aria-hidden="true" style="color:#50C878"></i> <span style="margin-left:2px;">Official Winner</span></span>
+                    </div>
+                    <label style="width:100%;font-style:oblique;font-size:18px;letter-spacing:1px;color:black;background:#dcdcdc;padding:4px;border-radius:7px;">Status: FINAL</label>                       
+                    <label style='width:100%;font-style:oblique;font-size:20px;letter-spacing:1px;color:black;background:#dcdcdc;padding:4px;border-radius:7px;margin-top:5px;'><div style='display:flex;flex-direction:row;'><div>Voting Locations: </div><div class='bar-container' style='width:initial;background-color:transparent;position:relative;flex-grow:1;margin-left:5px;'><div class='bar-background' style='width:initial;height:initial;background-color:darkgrey;flex-grow:1;'><div style="width:100%;background-color:mediumseagreen;border-radius: 7px;">&nbsp;</div></div><span style='position:absolute;right:10px;'>3/3 Reported</span></div></div></label>                </legend>
+                <div style="display:flex;flex-direction:column;gap:10px;">
+            <div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=CX2HwqDvVhh1Vuyz5fxP&unq=jayingov&position_id=K6VfEU51Ln4g4i6pE7hD">United States Representative, Indiana District 3 - Republican</a></div><div class='votesCast'>Total Cast Votes: 2,610</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="qHEsenCJMuzrV4jm" data-position="K6VfEU51Ln4g4i6pE7hD">Jon Kenworthy</a> </div><div class="bar-container"><div class="bar-background"><div style="width:42.11%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">42.11% - <span style="font-size:12px;"><i>1,099</i></span></div></div></div></div></label><br/><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="zn9Ll0cjKiE9UE7G" data-position="K6VfEU51Ln4g4i6pE7hD">Marlin A Stutzman</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:#50C878;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:57.89%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">57.89% - <span style="font-size:12px;"><i>1,511</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=CX2HwqDvVhh1Vuyz5fxP&unq=jayingov&position_id=3rXnMMOKkokbBCIwG1Xd">Indiana State Senator, District 19 - Republican</a></div><div class='votesCast'>Total Cast Votes: 2,769</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="QTkgzS00iDZxpo7PJ5YT" data-position="3rXnMMOKkokbBCIwG1Xd">Blake Fiechter</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:#50C878;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:58.97%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">58.97% - <span style="font-size:12px;"><i>1,633</i></span></div></div></div></div></label><br/><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="uqix2jKponlc1EF5JlNY" data-position="3rXnMMOKkokbBCIwG1Xd">Travis Holdman</a> </div><div class="bar-container"><div class="bar-background"><div style="width:41.03%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">41.03% - <span style="font-size:12px;"><i>1,136</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=CX2HwqDvVhh1Vuyz5fxP&unq=jayingov&position_id=uAO4iSg33qODAWM0kqRk">Indiana State Representative, District 033 - Republican</a></div><div class='votesCast'>Total Cast Votes: 1,828</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="4lv7uL9XvJNgo2TK" data-position="uAO4iSg33qODAWM0kqRk">JD Prescott</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:#50C878;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:100.00%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">100.00% - <span style="font-size:12px;"><i>1,828</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=CX2HwqDvVhh1Vuyz5fxP&unq=jayingov&position_id=XHLLBj8sTadzNqk4nYTQ">Indiana State Representative, District 079 - Republican</a></div><div class='votesCast'>Total Cast Votes: 449</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="0ZkOQop3ZXLnTl8j" data-position="XHLLBj8sTadzNqk4nYTQ">Matthew Lehman</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:#50C878;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:100.00%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">100.00% - <span style="font-size:12px;"><i>449</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=CX2HwqDvVhh1Vuyz5fxP&unq=jayingov&position_id=ntBhSxi3Ac1tGPHhloJ8">Judge of the Jay Superior Court - Republican</a></div><div class='votesCast'>Total Cast Votes: 2,456</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="xFVlyAXX9z2x7M0QiwBh" data-position="ntBhSxi3Ac1tGPHhloJ8">Gail M Dues</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:#50C878;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:100.00%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">100.00% - <span style="font-size:12px;"><i>2,456</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=CX2HwqDvVhh1Vuyz5fxP&unq=jayingov&position_id=VE9z9wlHrYSBvLSzkfgT">Jay County Auditor - Republican</a></div><div class='votesCast'>Total Cast Votes: 2,295</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="0KK5wnumbJItux2uEwll" data-position="VE9z9wlHrYSBvLSzkfgT">Emily Franks</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:#50C878;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:100.00%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">100.00% - <span style="font-size:12px;"><i>2,295</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=CX2HwqDvVhh1Vuyz5fxP&unq=jayingov&position_id=oJWwyDJzOh6TgpubDr2D">Jay County Recorder - Republican</a></div><div class='votesCast'>Total Cast Votes: 2,728</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="WKaTJQKFJa5eeBHMugQv" data-position="oJWwyDJzOh6TgpubDr2D">Angie Byrum</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:#50C878;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:71.99%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">71.99% - <span style="font-size:12px;"><i>1,964</i></span></div></div></div></div></label><br/><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="1mxrgASMCTjMCl5WQ5ig" data-position="oJWwyDJzOh6TgpubDr2D">Sara Darby</a> </div><div class="bar-container"><div class="bar-background"><div style="width:28.01%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">28.01% - <span style="font-size:12px;"><i>764</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=CX2HwqDvVhh1Vuyz5fxP&unq=jayingov&position_id=mx32pP2i9SxlQO58Z2pE">Jay County Sheriff - Republican</a></div><div class='votesCast'>Total Cast Votes: 2,846</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="zUfeah8OBUSVQ6z99uJO" data-position="mx32pP2i9SxlQO58Z2pE">Dwane Ford</a> </div><div class="bar-container"><div class="bar-background"><div style="width:43.71%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">43.71% - <span style="font-size:12px;"><i>1,244</i></span></div></div></div></div></label><br/><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="Or2YB7nBv3PaK1Ax5DTt" data-position="mx32pP2i9SxlQO58Z2pE">Larry (Ray) Newton Jr</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:#50C878;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:56.29%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">56.29% - <span style="font-size:12px;"><i>1,602</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=CX2HwqDvVhh1Vuyz5fxP&unq=jayingov&position_id=M11RktcF7kqjomufTPue">Jay County Assessor - Republican</a></div><div class='votesCast'>Total Cast Votes: 2,698</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="nhC2IwHp3IbkExn3BSmt" data-position="M11RktcF7kqjomufTPue">Cherrie Geesaman</a> </div><div class="bar-container"><div class="bar-background"><div style="width:31.32%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">31.32% - <span style="font-size:12px;"><i>845</i></span></div></div></div></div></label><br/><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="gROQdCOvuEDkUCnCR26P" data-position="M11RktcF7kqjomufTPue">Kerioka Henkle</a> </div><div class="bar-container"><div class="bar-background"><div style="width:16.86%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">16.86% - <span style="font-size:12px;"><i>455</i></span></div></div></div></div></label><br/><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="67XRsnqTHJdLh3XqGJBU" data-position="M11RktcF7kqjomufTPue">Angela Moeller</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:#50C878;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:51.82%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">51.82% - <span style="font-size:12px;"><i>1,398</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=CX2HwqDvVhh1Vuyz5fxP&unq=jayingov&position_id=5gL1ZR97gr087ulep41F">Jay County Commissioner, Middle District - Republican</a></div><div class='votesCast'>Total Cast Votes: 2,762</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="SAcu9VIkgmutcVeQ" data-position="5gL1ZR97gr087ulep41F">Bryan Alexander</a> </div><div class="bar-container"><div class="bar-background"><div style="width:35.37%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">35.37% - <span style="font-size:12px;"><i>977</i></span></div></div></div></div></label><br/><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="2JeRWFrUNIeanHRd3BBf" data-position="5gL1ZR97gr087ulep41F">Aaron Loy</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:#50C878;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:64.63%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">64.63% - <span style="font-size:12px;"><i>1,785</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=CX2HwqDvVhh1Vuyz5fxP&unq=jayingov&position_id=xzI63Ne9pmNSTrpjTQiV">Jay County Council, District 1 - Republican</a></div><div class='votesCast'>Total Cast Votes: 571</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="9R0BdbQ1QxRKjpLrxirx" data-position="xzI63Ne9pmNSTrpjTQiV">Roy Bunch</a> </div><div class="bar-container"><div class="bar-background"><div style="width:40.11%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">40.11% - <span style="font-size:12px;"><i>229</i></span></div></div></div></div></label><br/><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="klBUmLH4i8mQSaXCPKKz" data-position="xzI63Ne9pmNSTrpjTQiV">Randy May</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:#50C878;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:59.89%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">59.89% - <span style="font-size:12px;"><i>342</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=CX2HwqDvVhh1Vuyz5fxP&unq=jayingov&position_id=OVp1DulskAcZPMoLG4J4">Jay County Council, District 2 - Republican</a></div><div class='votesCast'>Total Cast Votes: 826</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="zm7vKPyvEztzFQ0eZoHc" data-position="OVp1DulskAcZPMoLG4J4">Fona Parr Masters</a> </div><div class="bar-container"><div class="bar-background"><div style="width:41.04%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">41.04% - <span style="font-size:12px;"><i>339</i></span></div></div></div></div></label><br/><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="sC9oBHYJkGfx3HGEhZQG" data-position="OVp1DulskAcZPMoLG4J4">Harold A Towell</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:#50C878;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:58.96%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">58.96% - <span style="font-size:12px;"><i>487</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=CX2HwqDvVhh1Vuyz5fxP&unq=jayingov&position_id=b6QvjiMMORmt86D1DFB0">Jay County Council, District 3 - Republican</a></div><div class='votesCast'>Total Cast Votes: 534</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="v5SQ6rwo9BR6w3FOb7Pv" data-position="b6QvjiMMORmt86D1DFB0">Faron D Parr</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:#50C878;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:100.00%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">100.00% - <span style="font-size:12px;"><i>534</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=CX2HwqDvVhh1Vuyz5fxP&unq=jayingov&position_id=aKURAlYPjKg3cCsDeoRG">Jay County Council, District 4 - Republican</a></div><div class='votesCast'>Total Cast Votes: 681</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="oNXqZ4dojE41qnyg8502" data-position="aKURAlYPjKg3cCsDeoRG">Cindy Gagle Bracy</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:#50C878;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:100.00%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">100.00% - <span style="font-size:12px;"><i>681</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=CX2HwqDvVhh1Vuyz5fxP&unq=jayingov&position_id=v6d5xg6am4AJNwFLcE28">Bearcreek Township Trustee, Jay County - Republican</a></div><div class='votesCast'>Total Cast Votes: 166</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="CyNI0BLryJaBwtDGkgXX" data-position="v6d5xg6am4AJNwFLcE28">Steven Wendel</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:#50C878;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:100.00%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">100.00% - <span style="font-size:12px;"><i>166</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=CX2HwqDvVhh1Vuyz5fxP&unq=jayingov&position_id=6lZbUKlDUWCPzOieuMdW">Jackson Township Trustee, Jay County - Republican</a></div><div class='votesCast'>Total Cast Votes: 123</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="lwFnPpYByoZoOD66oNTr" data-position="6lZbUKlDUWCPzOieuMdW">Rex Pinkerton</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:#50C878;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:100.00%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">100.00% - <span style="font-size:12px;"><i>123</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=CX2HwqDvVhh1Vuyz5fxP&unq=jayingov&position_id=OiXp0KXsh89n22UMbxqL">Knox Township Trustee, Jay County - Republican</a></div><div class='votesCast'>Total Cast Votes: 73</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="A5mLrINccD4HJyMMfvRr" data-position="OiXp0KXsh89n22UMbxqL">Jennifer (Jenny) Cline-Wagner</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:#50C878;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:100.00%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">100.00% - <span style="font-size:12px;"><i>73</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=CX2HwqDvVhh1Vuyz5fxP&unq=jayingov&position_id=QUM63hEzfNPmOAqjBPbH">Madison Township Trustee, Jay County - Republican</a></div><div class='votesCast'>Total Cast Votes: 77</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="M2C8321dmvIxj71Qxd9r" data-position="QUM63hEzfNPmOAqjBPbH">Scott Hilfiker</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:#50C878;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:100.00%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">100.00% - <span style="font-size:12px;"><i>77</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=CX2HwqDvVhh1Vuyz5fxP&unq=jayingov&position_id=YZA95wYlQy3Jun9jkGko">Noble Township Trustee, Jay County - Republican</a></div><div class='votesCast'>Total Cast Votes: 108</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="ICQLOE6tJJyz7stkhAAl" data-position="YZA95wYlQy3Jun9jkGko">Laurin H Cline</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:#50C878;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:100.00%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">100.00% - <span style="font-size:12px;"><i>108</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=CX2HwqDvVhh1Vuyz5fxP&unq=jayingov&position_id=X0PMgQJU1zS2p9edFSkR">Penn Township Trustee, Jay County - Republican</a></div><div class='votesCast'>Total Cast Votes: 127</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="EMZfDxWDxVt2DYwzzHzZ" data-position="X0PMgQJU1zS2p9edFSkR">Nathan Springer</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:#50C878;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:100.00%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">100.00% - <span style="font-size:12px;"><i>127</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=CX2HwqDvVhh1Vuyz5fxP&unq=jayingov&position_id=nD9SSXQp98gFNg524HpE">Pike Township Trustee, Jay County - Republican</a></div><div class='votesCast'>Total Cast Votes: 162</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="cBV24qovVYHPKwaJLjft" data-position="nD9SSXQp98gFNg524HpE">Tammy Horn</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:#50C878;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:100.00%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">100.00% - <span style="font-size:12px;"><i>162</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=CX2HwqDvVhh1Vuyz5fxP&unq=jayingov&position_id=rCmtslme7FFbbBm56KTp">Wabash Township Trustee, Jay County - Republican</a></div><div class='votesCast'>Total Cast Votes: 77</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="KuNwQQ5SDzrddQgn" data-position="rCmtslme7FFbbBm56KTp">Ryan Wellman</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:#50C878;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:100.00%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">100.00% - <span style="font-size:12px;"><i>77</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=CX2HwqDvVhh1Vuyz5fxP&unq=jayingov&position_id=ElSf1rzjtHMpT9xdyI4s">Wayne Township Trustee, Jay County - Republican</a></div><div class='votesCast'>Total Cast Votes: 1,033</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="9bJbbEnXfFsaPpj7iMbx" data-position="ElSf1rzjtHMpT9xdyI4s">James E Brewster</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:#50C878;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:100.00%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">100.00% - <span style="font-size:12px;"><i>1,033</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=CX2HwqDvVhh1Vuyz5fxP&unq=jayingov&position_id=VR3AHBUjrmzASTlwj8xb">Jackson Township Board Member, Jay County - Republican</a></div><div class='votesCast'>Total Cast Votes: 171</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="Af0cUs75ZSj6nAm5IuIV" data-position="VR3AHBUjrmzASTlwj8xb">Matt Caster</a> </div><div class="bar-container"><div class="bar-background"><div style="width:35.09%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">35.09% - <span style="font-size:12px;"><i>60</i></span></div></div></div></div></label><br/><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="lAsMaPL9w7PcYGbG4Ugk" data-position="VR3AHBUjrmzASTlwj8xb">Trent Paxson</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:#50C878;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:64.91%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">64.91% - <span style="font-size:12px;"><i>111</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=CX2HwqDvVhh1Vuyz5fxP&unq=jayingov&position_id=lE1Lgflms718EEmMws9J">Jefferson Township Board Member, Jay County - Republican</a></div><div class='votesCast'>Total Cast Votes: 81</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="Wkc0T0uuG6UY4UWtKjRB" data-position="lE1Lgflms718EEmMws9J">Janet Confer</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:#50C878;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:100.00%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">100.00% - <span style="font-size:12px;"><i>81</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=CX2HwqDvVhh1Vuyz5fxP&unq=jayingov&position_id=QF1413O2QgIjGWKXXvM7">Knox Township Board Member, Jay County - Republican</a></div><div class='votesCast'>Total Cast Votes: 172</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="6cSwlcF9ZTNygwUh9iXl" data-position="QF1413O2QgIjGWKXXvM7">Lee Ann Pitman</a> </div><div class="bar-container"><div class="bar-background"><div style="width:30.23%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">30.23% - <span style="font-size:12px;"><i>52</i></span></div></div></div></div></label><br/><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="uGK3XettS3JGXsUyZaEk" data-position="QF1413O2QgIjGWKXXvM7">Joella Rinker</a> </div><div class="bar-container"><div class="bar-background"><div style="width:31.98%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">31.98% - <span style="font-size:12px;"><i>55</i></span></div></div></div></div></label><br/><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="gSGvw9DR3JqhAfuv35kC" data-position="QF1413O2QgIjGWKXXvM7">Dennis Rodgers</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:#50C878;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:37.79%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">37.79% - <span style="font-size:12px;"><i>65</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=CX2HwqDvVhh1Vuyz5fxP&unq=jayingov&position_id=WVnI3QUSBVthjtocQHnW">Madison Township Board Member, Jay County - Republican</a></div><div class='votesCast'>Total Cast Votes: 71</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="OKASsDARjVniO8NpILyi" data-position="WVnI3QUSBVthjtocQHnW">Greg Shreeve</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:#50C878;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:100.00%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">100.00% - <span style="font-size:12px;"><i>71</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=CX2HwqDvVhh1Vuyz5fxP&unq=jayingov&position_id=mFffuA1T8HX6huU2YFq2">Noble Township Board Member, Jay County - Republican</a></div><div class='votesCast'>Total Cast Votes: 109</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="0JQ6EGrfTyzNyRqaVtS5" data-position="mFffuA1T8HX6huU2YFq2">Tracy J Cline</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:#50C878;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:100.00%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">100.00% - <span style="font-size:12px;"><i>109</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=CX2HwqDvVhh1Vuyz5fxP&unq=jayingov&position_id=dmM85pDIVV62o8bmktzx">Pike Township Board Member, Jay County - Republican</a></div><div class='votesCast'>Total Cast Votes: 351</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="Xl7bXXfaz52XTJchPCSz" data-position="dmM85pDIVV62o8bmktzx">Jeff Alberson</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:#50C878;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:35.90%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">35.90% - <span style="font-size:12px;"><i>126</i></span></div></div></div></div></label><br/><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="B3LnPpmdtt9dAGHpujuR" data-position="dmM85pDIVV62o8bmktzx">Scott Coy</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:#50C878;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:29.91%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">29.91% - <span style="font-size:12px;"><i>105</i></span></div></div></div></div></label><br/><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="CRnQeKDtDkDYC6UCUAHr" data-position="dmM85pDIVV62o8bmktzx">Molly Twigg</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:#50C878;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:34.19%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">34.19% - <span style="font-size:12px;"><i>120</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=CX2HwqDvVhh1Vuyz5fxP&unq=jayingov&position_id=siEIDfifEIG0F4BLmJBr">Pennville Town Council Member, At Large - Republican</a></div><div class='votesCast'>Total Cast Votes: 84</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="sKAvpEWMX1GK920Oq6na" data-position="siEIDfifEIG0F4BLmJBr">John Gibson</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:#50C878;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:58.33%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">58.33% - <span style="font-size:12px;"><i>49</i></span></div></div></div></div></label><br/><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="5cb3lUJ8OPst1tf0Aa0t" data-position="siEIDfifEIG0F4BLmJBr">Branda Manns</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:#50C878;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:41.67%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">41.67% - <span style="font-size:12px;"><i>35</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=CX2HwqDvVhh1Vuyz5fxP&unq=jayingov&position_id=mif9xZcLzPsDFzJpCU0r">Redkey Town Council Member, At Large - Republican</a></div><div class='votesCast'>Total Cast Votes: 120</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="IQusvJTKQRQTUg8vcKgs" data-position="mif9xZcLzPsDFzJpCU0r">Floyd R Life</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:#50C878;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:50.00%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">50.00% - <span style="font-size:12px;"><i>60</i></span></div></div></div></div></label><br/><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-r-letter">R</div><a class="candidate canName" data-candidate="5CwnH4cfqshloQ2GYDuU" data-position="mif9xZcLzPsDFzJpCU0r">Jennifer Staver</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:#50C878;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:50.00%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-r"><div style="text-wrap:nowrap;margin-left:5px;">50.00% - <span style="font-size:12px;"><i>60</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=CX2HwqDvVhh1Vuyz5fxP&unq=jayingov&position_id=bTaLItnBOzzZSAMO6NsE">United States Representative, Indiana District 3 - Democratic</a></div><div class='votesCast'>Total Cast Votes: 357</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-d-letter">D</div><a class="candidate canName" data-candidate="5tfwXmF5edWdceZX2cF8" data-position="bTaLItnBOzzZSAMO6NsE">Kelly Thompson</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:#50C878;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:100.00%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-d"><div style="text-wrap:nowrap;margin-left:5px;">100.00% - <span style="font-size:12px;"><i>357</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=CX2HwqDvVhh1Vuyz5fxP&unq=jayingov&position_id=B5AnQhZ6uA0jPAHMDXI6">Indiana State Senator, District 19 - Democratic</a></div><div class='votesCast'>Total Cast Votes: 321</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-d-letter">D</div><a class="candidate canName" data-candidate="VJhYlidZrOA8abvrnI49" data-position="B5AnQhZ6uA0jPAHMDXI6">Timothy C Murphy</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:#50C878;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:100.00%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-d"><div style="text-wrap:nowrap;margin-left:5px;">100.00% - <span style="font-size:12px;"><i>321</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=CX2HwqDvVhh1Vuyz5fxP&unq=jayingov&position_id=Y39NLUw17wsWw50cdunQ">Indiana State Representative, District 033 - Democratic</a></div><div class='votesCast'>Total Cast Votes: 315</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-d-letter">D</div><a class="candidate canName" data-candidate="h8Uo2MU3DvpmyBZy" data-position="Y39NLUw17wsWw50cdunQ">John Bartlett</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:#50C878;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:100.00%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-d"><div style="text-wrap:nowrap;margin-left:5px;">100.00% - <span style="font-size:12px;"><i>315</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=CX2HwqDvVhh1Vuyz5fxP&unq=jayingov&position_id=oICm7m5WLx3NLrLiX2X4">Indiana State Representative, District 079 - Democratic</a></div><div class='votesCast'>Total Cast Votes: 37</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-d-letter">D</div><a class="candidate canName" data-candidate="dFqc3bHmHKDy6JzhWrBX" data-position="oICm7m5WLx3NLrLiX2X4">Ian G Richardson</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:#50C878;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:100.00%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-d"><div style="text-wrap:nowrap;margin-left:5px;">100.00% - <span style="font-size:12px;"><i>37</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=CX2HwqDvVhh1Vuyz5fxP&unq=jayingov&position_id=K2lnP8FCpDz2wDyJ168l">Prosecuting Attorney of Jay County, 58th Judicial Circuit - Democratic</a></div><div class='votesCast'>Total Cast Votes: 364</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-d-letter">D</div><a class="candidate canName" data-candidate="VJOFv6YH5kOZFbZEmhOa" data-position="K2lnP8FCpDz2wDyJ168l">Wesley A Schemenaur</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:#50C878;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:100.00%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-d"><div style="text-wrap:nowrap;margin-left:5px;">100.00% - <span style="font-size:12px;"><i>364</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=CX2HwqDvVhh1Vuyz5fxP&unq=jayingov&position_id=yEFiJxCH2snqv563iBtt">Jay County Sheriff - Democratic</a></div><div class='votesCast'>Total Cast Votes: 275</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-d-letter">D</div><a class="candidate canName" data-candidate="7zoymJiVuG4rJo2qvH6K" data-position="yEFiJxCH2snqv563iBtt">Watermellon Jim</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:#50C878;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:100.00%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-d"><div style="text-wrap:nowrap;margin-left:5px;">100.00% - <span style="font-size:12px;"><i>275</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=CX2HwqDvVhh1Vuyz5fxP&unq=jayingov&position_id=SgIgszvlZjE8J9OM6x1E">Richland Township Trustee, Jay County - Democratic</a></div><div class='votesCast'>Total Cast Votes: 111</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-d-letter">D</div><a class="candidate canName" data-candidate="1nrsujrNbTH9LNXv7dsa" data-position="SgIgszvlZjE8J9OM6x1E">David L Champ</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:#50C878;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:100.00%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-d"><div style="text-wrap:nowrap;margin-left:5px;">100.00% - <span style="font-size:12px;"><i>111</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=CX2HwqDvVhh1Vuyz5fxP&unq=jayingov&position_id=Gmu1LpHYibqF3zfZYluL">Bearcreek Township Board Member, Jay County - Democratic</a></div><div class='votesCast'>Total Cast Votes: 19</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-d-letter">D</div><a class="candidate canName" data-candidate="knutg7UWo3NvjDutmPi0" data-position="Gmu1LpHYibqF3zfZYluL">Thomas J Laux</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:#50C878;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:100.00%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-d"><div style="text-wrap:nowrap;margin-left:5px;">100.00% - <span style="font-size:12px;"><i>19</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=CX2HwqDvVhh1Vuyz5fxP&unq=jayingov&position_id=f5inwD8nEsPmF9QNhsl6">Jefferson Township Board Member, Jay County - Democratic</a></div><div class='votesCast'>Total Cast Votes: 10</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-d-letter">D</div><a class="candidate canName" data-candidate="zF1r0X8A2M9kVms5Sy6k" data-position="f5inwD8nEsPmF9QNhsl6">Richard Nixon</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:#50C878;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:100.00%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-d"><div style="text-wrap:nowrap;margin-left:5px;">100.00% - <span style="font-size:12px;"><i>10</i></span></div></div></div></div></label><br/></div><div style="width:100%;padding:15px 15px 25px 15px;border-radius:7px;" class="content"><div class="posName"><a href="https://centelect.com/cent/election/electionResults.php?election_id=CX2HwqDvVhh1Vuyz5fxP&unq=jayingov&position_id=MUpqObYrZxS8M69Gk112">Richland Township Board Member, Jay County - Democratic</a></div><div class='votesCast'>Total Cast Votes: 299</div><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-d-letter">D</div><a class="candidate canName" data-candidate="RxdN28JniYylDC2GUiu3" data-position="MUpqObYrZxS8M69Gk112">Robert Ford</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:#50C878;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:31.10%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-d"><div style="text-wrap:nowrap;margin-left:5px;">31.10% - <span style="font-size:12px;"><i>93</i></span></div></div></div></div></label><br/><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-d-letter">D</div><a class="candidate canName" data-candidate="NCJzkKQaXBXp3VGPiNAb" data-position="MUpqObYrZxS8M69Gk112">Gary Glogas</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:#50C878;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:37.79%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-d"><div style="text-wrap:nowrap;margin-left:5px;">37.79% - <span style="font-size:12px;"><i>113</i></span></div></div></div></div></label><br/><label class="partyCan"><div style='display:flex;flex-direction:row;align-items:center;'><div class="key-d-letter">D</div><a class="candidate canName" data-candidate="UKvEYMNSuu98gGYsN8uc" data-position="MUpqObYrZxS8M69Gk112">Joseph Lloyd</a> <i class="fa fa-check-square-o fa-3x" aria-hidden="true" style="color:#50C878;margin-left:10px;"></i></div><div class="bar-container"><div class="bar-background"><div style="width:31.10%;padding-left:4px;;background:;display:inline-block;border-radius: 7px;" class="key-d"><div style="text-wrap:nowrap;margin-left:5px;">31.10% - <span style="font-size:12px;"><i>93</i></span></div></div></div></div></label><br/></div></div></fieldset>        </div>                
+    </fieldset>
+</div> 
+    <!--Detail Modal-->
+    <div class="detailsModal modalTop" style="display:none;">
+        <div class='modalBlackout'></div>
+        <div class='modalInner' style="width:95%;height:95%;">
+            <div style="display:flex;flex-direction:column;height:100%;overflow:hidden;">
+                <div>
+                    <button id="detailsClose" class="greyButton"><i class="fa fa-times-circle fa-lg" aria-hidden="true"></i> Close</button>
+                </div>    
+                <h1 style="margin:0px;"> &#9874; Jay County Primary Election 2026 &raquo; <span id="detailsName"></span></h1>
+                <div id='detailsContainer' style='display:flex;flex-direction:column;overflow:auto;'>
+                    <table id="myTable2" class="styled-table" style="margin:0px;">
+                        
+                    </table>
+                </div>               
+            </div>
+        </div>
+    </div>
+    <!--Candidate Modal-->
+    <div class="candidateModal modalTop" style="display:none;">
+        <div class='modalBlackout'></div>
+        <div class='modalInner' style="width:70%;height:70%;">
+            <div style="display:flex;flex-direction:column;height:100%;padding:20px;overflow:hidden;">
+                
+                <div style="display:flex;flex-direction:column;height:100%;">
+                    <div style="display:flex;align-items:center;gap:20px;height:50%;">                       
+                        <div id="candidateImg" style="display:flex;align-items:center;justify-content:center;max-height:300px;max-width:300px;border:3px solid black;border-radius:200px;overflow:hidden;"></div>
+                        <div>
+                            <div id="candidateTitle" style="font-size:3rem;font-weight:bold;"></div>
+                            <div id="candidateParty" style="font-size:2.5rem;"></div>
+                        </div>
+                            
+                        <div style="flex:1;text-align:end;align-self:flex-start;">
+                            <button id="candidateClose" class="greyButton"><i class="fa fa-times-circle fa-lg" aria-hidden="true"></i> Close</button>
+                        </div>
+                    </div>
+                    <div style="display:flex;flex-direction:column;height:50%;">
+                        <div id="candidateBio" class="scrollbar" style="flex:1;overflow:auto;"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<div style="position:fixed;bottom:0;">
+    </div>
+<script>   
+    $(document).ready(function(){
+        // Intialize gallery
+        var gallery = $('.gallery a').simpleLightbox();
+    });
+    
+    $(document).on({
+        click: function (e) {
+            var electionID = "CX2HwqDvVhh1Vuyz5fxP";
+            var positionID = "";
+            var candidateID = $(this).data("candidate"); 
+            var unq = "jayingov";
+            var mode = "getCandidateElectionResults";                                    
+            $.ajax({
+                method: "POST",
+                url: "./resultsController.php",
+                dataType: "html",
+                data: {electionID:electionID,positionID:positionID,candidateID:candidateID,unq:unq,mode:mode}
+            })                   
+            .done(function(data){  
+                var arr = JSON.parse(data);
+                if(arr[0] == "0"){
+                    alert(arr[1]);
+                }else{
+                    $("#myTable2").html(arr[1]);
+                    $("#detailsName").html(arr[2]);
+                    $(".detailsModal").show();
+                }
+            });     
+        }          
+    },".canButton"); 
+    
+    //Close details
+    $("#detailsClose").on({
+        click: function(e){
+            $(".detailsModal").hide();
+            $("#myTable2").html("");
+            $("#detailsName").html("");
+        }  
+    });
+    
+    //Fetch candidate
+    $(document).on({
+        click: function (e) {
+            var elecID = "CX2HwqDvVhh1Vuyz5fxP";
+            var posID = $(this).data("position"); 
+            var candID = $(this).data("candidate"); 
+            var unq = "jayingov";
+            var mode = "displayCandidate";                                    
+            $.ajax({
+                method: "POST",
+                url: "./resultsController.php",
+                dataType: "html",
+                data: {elecID:elecID,posID:posID,candID:candID,unq:unq,mode:mode}
+            })                   
+            .done(function(data){  
+                var arr = JSON.parse(data);
+                if(arr[0] == "0"){
+                    alert(arr[1]);
+                }else{
+                    var cand = arr[1];
+                    $("#candidateTitle").text(cand['name']);
+                    
+                    var newImg = $('<img style="height:100%;width:100%;object-fit:contain" src="'+cand['imgSrc']+'"/>');
+                    $("#candidateImg").html(newImg);
+                    
+                    $("#candidateParty").text(cand['party']);
+                    $("#candidateBio").html(cand['bio']);
+                    $(".candidateModal").show();
+                }
+            });     
+        }          
+    },".canName"); 
+      
+    //Close candidate
+    $(".candidateModal .modalBlackout").on({
+        click: function(e){
+            $(".candidateModal").hide();            
+        }  
+    });
+    
+    //Close candidate
+    $("#candidateClose").on({
+        click: function(e){
+            $(".candidateModal").hide();            
+        }  
+    });
+</script>
+</body>
+</html>

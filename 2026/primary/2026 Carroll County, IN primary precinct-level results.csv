@@ -1,0 +1,835 @@
+Election,JurisdictionName,ReportingCountyName,DataEntryJurisdictionName,DataEntryLevelName,Office,OfficeCategory,BallotOrder,NameonBallot,PoliticalParty,Winner,NumberofOfficeSeats,TotalVotes
+2026 Primary Election,4,Carroll,Adams,Precinct,"United States Representative, Fourth District",US Representative,100,Craig Haggard,Republican,No,1,11
+2026 Primary Election,4,Carroll,Adams,Precinct,"United States Representative, Fourth District",US Representative,100,Darin Patrick Griesey,Democratic,No,1,0
+2026 Primary Election,4,Carroll,Adams,Precinct,"United States Representative, Fourth District",US Representative,100,Drew Cox,Democratic,Yes,1,1
+2026 Primary Election,4,Carroll,Adams,Precinct,"United States Representative, Fourth District",US Representative,100,Jayden Mccash,Democratic,No,1,0
+2026 Primary Election,4,Carroll,Adams,Precinct,"United States Representative, Fourth District",US Representative,100,Jim Baird,Republican,Yes,1,23
+2026 Primary Election,4,Carroll,Adams,Precinct,"United States Representative, Fourth District",US Representative,100,Joe Mackey,Democratic,No,1,0
+2026 Primary Election,4,Carroll,Adams,Precinct,"United States Representative, Fourth District",US Representative,100,John Phillip Whetstone,Democratic,No,1,0
+2026 Primary Election,4,Carroll,Adams,Precinct,"United States Representative, Fourth District",US Representative,100,John Piper,Republican,No,1,1
+2026 Primary Election,4,Carroll,Adams,Precinct,"United States Representative, Fourth District",US Representative,100,Paul Mcpherson,Democratic,No,1,7
+2026 Primary Election,4,Carroll,Adams,Precinct,"United States Representative, Fourth District",US Representative,100,Roger D. Day,Democratic,No,1,0
+2026 Primary Election,4,Carroll,Adams,Precinct,"United States Representative, Fourth District",US Representative,100,"Thomas D. Hall, Jr.",Democratic,No,1,2
+2026 Primary Election,4,Carroll,Burlington,Precinct,"United States Representative, Fourth District",US Representative,100,Craig Haggard,Republican,No,1,62
+2026 Primary Election,4,Carroll,Burlington,Precinct,"United States Representative, Fourth District",US Representative,100,Darin Patrick Griesey,Democratic,No,1,3
+2026 Primary Election,4,Carroll,Burlington,Precinct,"United States Representative, Fourth District",US Representative,100,Drew Cox,Democratic,Yes,1,20
+2026 Primary Election,4,Carroll,Burlington,Precinct,"United States Representative, Fourth District",US Representative,100,Jayden Mccash,Democratic,No,1,1
+2026 Primary Election,4,Carroll,Burlington,Precinct,"United States Representative, Fourth District",US Representative,100,Jim Baird,Republican,Yes,1,166
+2026 Primary Election,4,Carroll,Burlington,Precinct,"United States Representative, Fourth District",US Representative,100,Joe Mackey,Democratic,No,1,4
+2026 Primary Election,4,Carroll,Burlington,Precinct,"United States Representative, Fourth District",US Representative,100,John Phillip Whetstone,Democratic,No,1,3
+2026 Primary Election,4,Carroll,Burlington,Precinct,"United States Representative, Fourth District",US Representative,100,John Piper,Republican,No,1,20
+2026 Primary Election,4,Carroll,Burlington,Precinct,"United States Representative, Fourth District",US Representative,100,Paul Mcpherson,Democratic,No,1,6
+2026 Primary Election,4,Carroll,Burlington,Precinct,"United States Representative, Fourth District",US Representative,100,Roger D. Day,Democratic,No,1,6
+2026 Primary Election,4,Carroll,Burlington,Precinct,"United States Representative, Fourth District",US Representative,100,"Thomas D. Hall, Jr.",Democratic,No,1,6
+2026 Primary Election,4,Carroll,Carrollton,Precinct,"United States Representative, Fourth District",US Representative,100,Craig Haggard,Republican,No,1,19
+2026 Primary Election,4,Carroll,Carrollton,Precinct,"United States Representative, Fourth District",US Representative,100,Darin Patrick Griesey,Democratic,No,1,1
+2026 Primary Election,4,Carroll,Carrollton,Precinct,"United States Representative, Fourth District",US Representative,100,Drew Cox,Democratic,Yes,1,5
+2026 Primary Election,4,Carroll,Carrollton,Precinct,"United States Representative, Fourth District",US Representative,100,Jayden Mccash,Democratic,No,1,1
+2026 Primary Election,4,Carroll,Carrollton,Precinct,"United States Representative, Fourth District",US Representative,100,Jim Baird,Republican,Yes,1,57
+2026 Primary Election,4,Carroll,Carrollton,Precinct,"United States Representative, Fourth District",US Representative,100,Joe Mackey,Democratic,No,1,1
+2026 Primary Election,4,Carroll,Carrollton,Precinct,"United States Representative, Fourth District",US Representative,100,John Phillip Whetstone,Democratic,No,1,1
+2026 Primary Election,4,Carroll,Carrollton,Precinct,"United States Representative, Fourth District",US Representative,100,John Piper,Republican,No,1,5
+2026 Primary Election,4,Carroll,Carrollton,Precinct,"United States Representative, Fourth District",US Representative,100,Paul Mcpherson,Democratic,No,1,0
+2026 Primary Election,4,Carroll,Carrollton,Precinct,"United States Representative, Fourth District",US Representative,100,Roger D. Day,Democratic,No,1,0
+2026 Primary Election,4,Carroll,Carrollton,Precinct,"United States Representative, Fourth District",US Representative,100,"Thomas D. Hall, Jr.",Democratic,No,1,0
+2026 Primary Election,4,Carroll,Clay,Precinct,"United States Representative, Fourth District",US Representative,100,Craig Haggard,Republican,No,1,30
+2026 Primary Election,4,Carroll,Clay,Precinct,"United States Representative, Fourth District",US Representative,100,Darin Patrick Griesey,Democratic,No,1,0
+2026 Primary Election,4,Carroll,Clay,Precinct,"United States Representative, Fourth District",US Representative,100,Drew Cox,Democratic,Yes,1,8
+2026 Primary Election,4,Carroll,Clay,Precinct,"United States Representative, Fourth District",US Representative,100,Jayden Mccash,Democratic,No,1,3
+2026 Primary Election,4,Carroll,Clay,Precinct,"United States Representative, Fourth District",US Representative,100,Jim Baird,Republican,Yes,1,53
+2026 Primary Election,4,Carroll,Clay,Precinct,"United States Representative, Fourth District",US Representative,100,Joe Mackey,Democratic,No,1,3
+2026 Primary Election,4,Carroll,Clay,Precinct,"United States Representative, Fourth District",US Representative,100,John Phillip Whetstone,Democratic,No,1,0
+2026 Primary Election,4,Carroll,Clay,Precinct,"United States Representative, Fourth District",US Representative,100,John Piper,Republican,No,1,5
+2026 Primary Election,4,Carroll,Clay,Precinct,"United States Representative, Fourth District",US Representative,100,Paul Mcpherson,Democratic,No,1,3
+2026 Primary Election,4,Carroll,Clay,Precinct,"United States Representative, Fourth District",US Representative,100,Roger D. Day,Democratic,No,1,1
+2026 Primary Election,4,Carroll,Clay,Precinct,"United States Representative, Fourth District",US Representative,100,"Thomas D. Hall, Jr.",Democratic,No,1,0
+2026 Primary Election,4,Carroll,Deercreek I,Precinct,"United States Representative, Fourth District",US Representative,100,Craig Haggard,Republican,No,1,51
+2026 Primary Election,4,Carroll,Deercreek I,Precinct,"United States Representative, Fourth District",US Representative,100,Darin Patrick Griesey,Democratic,No,1,4
+2026 Primary Election,4,Carroll,Deercreek I,Precinct,"United States Representative, Fourth District",US Representative,100,Drew Cox,Democratic,Yes,1,9
+2026 Primary Election,4,Carroll,Deercreek I,Precinct,"United States Representative, Fourth District",US Representative,100,Jayden Mccash,Democratic,No,1,1
+2026 Primary Election,4,Carroll,Deercreek I,Precinct,"United States Representative, Fourth District",US Representative,100,Jim Baird,Republican,Yes,1,129
+2026 Primary Election,4,Carroll,Deercreek I,Precinct,"United States Representative, Fourth District",US Representative,100,Joe Mackey,Democratic,No,1,8
+2026 Primary Election,4,Carroll,Deercreek I,Precinct,"United States Representative, Fourth District",US Representative,100,John Phillip Whetstone,Democratic,No,1,0
+2026 Primary Election,4,Carroll,Deercreek I,Precinct,"United States Representative, Fourth District",US Representative,100,John Piper,Republican,No,1,13
+2026 Primary Election,4,Carroll,Deercreek I,Precinct,"United States Representative, Fourth District",US Representative,100,Paul Mcpherson,Democratic,No,1,3
+2026 Primary Election,4,Carroll,Deercreek I,Precinct,"United States Representative, Fourth District",US Representative,100,Roger D. Day,Democratic,No,1,4
+2026 Primary Election,4,Carroll,Deercreek I,Precinct,"United States Representative, Fourth District",US Representative,100,"Thomas D. Hall, Jr.",Democratic,No,1,1
+2026 Primary Election,4,Carroll,Deercreek III,Precinct,"United States Representative, Fourth District",US Representative,100,Craig Haggard,Republican,No,1,27
+2026 Primary Election,4,Carroll,Deercreek III,Precinct,"United States Representative, Fourth District",US Representative,100,Darin Patrick Griesey,Democratic,No,1,1
+2026 Primary Election,4,Carroll,Deercreek III,Precinct,"United States Representative, Fourth District",US Representative,100,Drew Cox,Democratic,Yes,1,24
+2026 Primary Election,4,Carroll,Deercreek III,Precinct,"United States Representative, Fourth District",US Representative,100,Jayden Mccash,Democratic,No,1,3
+2026 Primary Election,4,Carroll,Deercreek III,Precinct,"United States Representative, Fourth District",US Representative,100,Jim Baird,Republican,Yes,1,83
+2026 Primary Election,4,Carroll,Deercreek III,Precinct,"United States Representative, Fourth District",US Representative,100,Joe Mackey,Democratic,No,1,5
+2026 Primary Election,4,Carroll,Deercreek III,Precinct,"United States Representative, Fourth District",US Representative,100,John Phillip Whetstone,Democratic,No,1,0
+2026 Primary Election,4,Carroll,Deercreek III,Precinct,"United States Representative, Fourth District",US Representative,100,John Piper,Republican,No,1,8
+2026 Primary Election,4,Carroll,Deercreek III,Precinct,"United States Representative, Fourth District",US Representative,100,Paul Mcpherson,Democratic,No,1,2
+2026 Primary Election,4,Carroll,Deercreek III,Precinct,"United States Representative, Fourth District",US Representative,100,Roger D. Day,Democratic,No,1,2
+2026 Primary Election,4,Carroll,Deercreek III,Precinct,"United States Representative, Fourth District",US Representative,100,"Thomas D. Hall, Jr.",Democratic,No,1,3
+2026 Primary Election,4,Carroll,Deercreek V,Precinct,"United States Representative, Fourth District",US Representative,100,Craig Haggard,Republican,No,1,28
+2026 Primary Election,4,Carroll,Deercreek V,Precinct,"United States Representative, Fourth District",US Representative,100,Darin Patrick Griesey,Democratic,No,1,2
+2026 Primary Election,4,Carroll,Deercreek V,Precinct,"United States Representative, Fourth District",US Representative,100,Drew Cox,Democratic,Yes,1,20
+2026 Primary Election,4,Carroll,Deercreek V,Precinct,"United States Representative, Fourth District",US Representative,100,Jayden Mccash,Democratic,No,1,6
+2026 Primary Election,4,Carroll,Deercreek V,Precinct,"United States Representative, Fourth District",US Representative,100,Jim Baird,Republican,Yes,1,57
+2026 Primary Election,4,Carroll,Deercreek V,Precinct,"United States Representative, Fourth District",US Representative,100,Joe Mackey,Democratic,No,1,8
+2026 Primary Election,4,Carroll,Deercreek V,Precinct,"United States Representative, Fourth District",US Representative,100,John Phillip Whetstone,Democratic,No,1,0
+2026 Primary Election,4,Carroll,Deercreek V,Precinct,"United States Representative, Fourth District",US Representative,100,John Piper,Republican,No,1,10
+2026 Primary Election,4,Carroll,Deercreek V,Precinct,"United States Representative, Fourth District",US Representative,100,Paul Mcpherson,Democratic,No,1,2
+2026 Primary Election,4,Carroll,Deercreek V,Precinct,"United States Representative, Fourth District",US Representative,100,Roger D. Day,Democratic,No,1,1
+2026 Primary Election,4,Carroll,Deercreek V,Precinct,"United States Representative, Fourth District",US Representative,100,"Thomas D. Hall, Jr.",Democratic,No,1,5
+2026 Primary Election,4,Carroll,Democrat,Precinct,"United States Representative, Fourth District",US Representative,100,Craig Haggard,Republican,No,1,26
+2026 Primary Election,4,Carroll,Democrat,Precinct,"United States Representative, Fourth District",US Representative,100,Darin Patrick Griesey,Democratic,No,1,1
+2026 Primary Election,4,Carroll,Democrat,Precinct,"United States Representative, Fourth District",US Representative,100,Drew Cox,Democratic,Yes,1,8
+2026 Primary Election,4,Carroll,Democrat,Precinct,"United States Representative, Fourth District",US Representative,100,Jayden Mccash,Democratic,No,1,0
+2026 Primary Election,4,Carroll,Democrat,Precinct,"United States Representative, Fourth District",US Representative,100,Jim Baird,Republican,Yes,1,65
+2026 Primary Election,4,Carroll,Democrat,Precinct,"United States Representative, Fourth District",US Representative,100,Joe Mackey,Democratic,No,1,1
+2026 Primary Election,4,Carroll,Democrat,Precinct,"United States Representative, Fourth District",US Representative,100,John Phillip Whetstone,Democratic,No,1,0
+2026 Primary Election,4,Carroll,Democrat,Precinct,"United States Representative, Fourth District",US Representative,100,John Piper,Republican,No,1,15
+2026 Primary Election,4,Carroll,Democrat,Precinct,"United States Representative, Fourth District",US Representative,100,Paul Mcpherson,Democratic,No,1,2
+2026 Primary Election,4,Carroll,Democrat,Precinct,"United States Representative, Fourth District",US Representative,100,Roger D. Day,Democratic,No,1,2
+2026 Primary Election,4,Carroll,Democrat,Precinct,"United States Representative, Fourth District",US Representative,100,"Thomas D. Hall, Jr.",Democratic,No,1,1
+2026 Primary Election,4,Carroll,Jackson,Precinct,"United States Representative, Fourth District",US Representative,100,Craig Haggard,Republican,No,1,39
+2026 Primary Election,4,Carroll,Jackson,Precinct,"United States Representative, Fourth District",US Representative,100,Darin Patrick Griesey,Democratic,No,1,2
+2026 Primary Election,4,Carroll,Jackson,Precinct,"United States Representative, Fourth District",US Representative,100,Drew Cox,Democratic,Yes,1,6
+2026 Primary Election,4,Carroll,Jackson,Precinct,"United States Representative, Fourth District",US Representative,100,Jayden Mccash,Democratic,No,1,2
+2026 Primary Election,4,Carroll,Jackson,Precinct,"United States Representative, Fourth District",US Representative,100,Jim Baird,Republican,Yes,1,97
+2026 Primary Election,4,Carroll,Jackson,Precinct,"United States Representative, Fourth District",US Representative,100,Joe Mackey,Democratic,No,1,3
+2026 Primary Election,4,Carroll,Jackson,Precinct,"United States Representative, Fourth District",US Representative,100,John Phillip Whetstone,Democratic,No,1,1
+2026 Primary Election,4,Carroll,Jackson,Precinct,"United States Representative, Fourth District",US Representative,100,John Piper,Republican,No,1,6
+2026 Primary Election,4,Carroll,Jackson,Precinct,"United States Representative, Fourth District",US Representative,100,Paul Mcpherson,Democratic,No,1,1
+2026 Primary Election,4,Carroll,Jackson,Precinct,"United States Representative, Fourth District",US Representative,100,Roger D. Day,Democratic,No,1,4
+2026 Primary Election,4,Carroll,Jackson,Precinct,"United States Representative, Fourth District",US Representative,100,"Thomas D. Hall, Jr.",Democratic,No,1,2
+2026 Primary Election,4,Carroll,Jefferson I,Precinct,"United States Representative, Fourth District",US Representative,100,Craig Haggard,Republican,No,1,23
+2026 Primary Election,4,Carroll,Jefferson I,Precinct,"United States Representative, Fourth District",US Representative,100,Darin Patrick Griesey,Democratic,No,1,4
+2026 Primary Election,4,Carroll,Jefferson I,Precinct,"United States Representative, Fourth District",US Representative,100,Drew Cox,Democratic,Yes,1,10
+2026 Primary Election,4,Carroll,Jefferson I,Precinct,"United States Representative, Fourth District",US Representative,100,Jayden Mccash,Democratic,No,1,1
+2026 Primary Election,4,Carroll,Jefferson I,Precinct,"United States Representative, Fourth District",US Representative,100,Jim Baird,Republican,Yes,1,74
+2026 Primary Election,4,Carroll,Jefferson I,Precinct,"United States Representative, Fourth District",US Representative,100,Joe Mackey,Democratic,No,1,10
+2026 Primary Election,4,Carroll,Jefferson I,Precinct,"United States Representative, Fourth District",US Representative,100,John Phillip Whetstone,Democratic,No,1,2
+2026 Primary Election,4,Carroll,Jefferson I,Precinct,"United States Representative, Fourth District",US Representative,100,John Piper,Republican,No,1,2
+2026 Primary Election,4,Carroll,Jefferson I,Precinct,"United States Representative, Fourth District",US Representative,100,Paul Mcpherson,Democratic,No,1,0
+2026 Primary Election,4,Carroll,Jefferson I,Precinct,"United States Representative, Fourth District",US Representative,100,Roger D. Day,Democratic,No,1,1
+2026 Primary Election,4,Carroll,Jefferson I,Precinct,"United States Representative, Fourth District",US Representative,100,"Thomas D. Hall, Jr.",Democratic,No,1,3
+2026 Primary Election,4,Carroll,Jefferson Ii,Precinct,"United States Representative, Fourth District",US Representative,100,Craig Haggard,Republican,No,1,20
+2026 Primary Election,4,Carroll,Jefferson Ii,Precinct,"United States Representative, Fourth District",US Representative,100,Darin Patrick Griesey,Democratic,No,1,5
+2026 Primary Election,4,Carroll,Jefferson Ii,Precinct,"United States Representative, Fourth District",US Representative,100,Drew Cox,Democratic,Yes,1,6
+2026 Primary Election,4,Carroll,Jefferson Ii,Precinct,"United States Representative, Fourth District",US Representative,100,Jayden Mccash,Democratic,No,1,0
+2026 Primary Election,4,Carroll,Jefferson Ii,Precinct,"United States Representative, Fourth District",US Representative,100,Jim Baird,Republican,Yes,1,77
+2026 Primary Election,4,Carroll,Jefferson Ii,Precinct,"United States Representative, Fourth District",US Representative,100,Joe Mackey,Democratic,No,1,5
+2026 Primary Election,4,Carroll,Jefferson Ii,Precinct,"United States Representative, Fourth District",US Representative,100,John Phillip Whetstone,Democratic,No,1,0
+2026 Primary Election,4,Carroll,Jefferson Ii,Precinct,"United States Representative, Fourth District",US Representative,100,John Piper,Republican,No,1,8
+2026 Primary Election,4,Carroll,Jefferson Ii,Precinct,"United States Representative, Fourth District",US Representative,100,Paul Mcpherson,Democratic,No,1,1
+2026 Primary Election,4,Carroll,Jefferson Ii,Precinct,"United States Representative, Fourth District",US Representative,100,Roger D. Day,Democratic,No,1,1
+2026 Primary Election,4,Carroll,Jefferson Ii,Precinct,"United States Representative, Fourth District",US Representative,100,"Thomas D. Hall, Jr.",Democratic,No,1,2
+2026 Primary Election,4,Carroll,Liberty,Precinct,"United States Representative, Fourth District",US Representative,100,Craig Haggard,Republican,No,1,6
+2026 Primary Election,4,Carroll,Liberty,Precinct,"United States Representative, Fourth District",US Representative,100,Darin Patrick Griesey,Democratic,No,1,0
+2026 Primary Election,4,Carroll,Liberty,Precinct,"United States Representative, Fourth District",US Representative,100,Drew Cox,Democratic,Yes,1,4
+2026 Primary Election,4,Carroll,Liberty,Precinct,"United States Representative, Fourth District",US Representative,100,Jayden Mccash,Democratic,No,1,1
+2026 Primary Election,4,Carroll,Liberty,Precinct,"United States Representative, Fourth District",US Representative,100,Jim Baird,Republican,Yes,1,38
+2026 Primary Election,4,Carroll,Liberty,Precinct,"United States Representative, Fourth District",US Representative,100,Joe Mackey,Democratic,No,1,3
+2026 Primary Election,4,Carroll,Liberty,Precinct,"United States Representative, Fourth District",US Representative,100,John Phillip Whetstone,Democratic,No,1,0
+2026 Primary Election,4,Carroll,Liberty,Precinct,"United States Representative, Fourth District",US Representative,100,John Piper,Republican,No,1,5
+2026 Primary Election,4,Carroll,Liberty,Precinct,"United States Representative, Fourth District",US Representative,100,Paul Mcpherson,Democratic,No,1,0
+2026 Primary Election,4,Carroll,Liberty,Precinct,"United States Representative, Fourth District",US Representative,100,Roger D. Day,Democratic,No,1,1
+2026 Primary Election,4,Carroll,Liberty,Precinct,"United States Representative, Fourth District",US Representative,100,"Thomas D. Hall, Jr.",Democratic,No,1,0
+2026 Primary Election,4,Carroll,Madison,Precinct,"United States Representative, Fourth District",US Representative,100,Craig Haggard,Republican,No,1,14
+2026 Primary Election,4,Carroll,Madison,Precinct,"United States Representative, Fourth District",US Representative,100,Darin Patrick Griesey,Democratic,No,1,21
+2026 Primary Election,4,Carroll,Madison,Precinct,"United States Representative, Fourth District",US Representative,100,Drew Cox,Democratic,Yes,1,1
+2026 Primary Election,4,Carroll,Madison,Precinct,"United States Representative, Fourth District",US Representative,100,Jayden Mccash,Democratic,No,1,2
+2026 Primary Election,4,Carroll,Madison,Precinct,"United States Representative, Fourth District",US Representative,100,Jim Baird,Republican,Yes,1,39
+2026 Primary Election,4,Carroll,Madison,Precinct,"United States Representative, Fourth District",US Representative,100,Joe Mackey,Democratic,No,1,1
+2026 Primary Election,4,Carroll,Madison,Precinct,"United States Representative, Fourth District",US Representative,100,John Phillip Whetstone,Democratic,No,1,1
+2026 Primary Election,4,Carroll,Madison,Precinct,"United States Representative, Fourth District",US Representative,100,John Piper,Republican,No,1,5
+2026 Primary Election,4,Carroll,Madison,Precinct,"United States Representative, Fourth District",US Representative,100,Paul Mcpherson,Democratic,No,1,0
+2026 Primary Election,4,Carroll,Madison,Precinct,"United States Representative, Fourth District",US Representative,100,Roger D. Day,Democratic,No,1,0
+2026 Primary Election,4,Carroll,Madison,Precinct,"United States Representative, Fourth District",US Representative,100,"Thomas D. Hall, Jr.",Democratic,No,1,0
+2026 Primary Election,4,Carroll,Monroe I,Precinct,"United States Representative, Fourth District",US Representative,100,Craig Haggard,Republican,No,1,20
+2026 Primary Election,4,Carroll,Monroe I,Precinct,"United States Representative, Fourth District",US Representative,100,Darin Patrick Griesey,Democratic,No,1,0
+2026 Primary Election,4,Carroll,Monroe I,Precinct,"United States Representative, Fourth District",US Representative,100,Drew Cox,Democratic,Yes,1,8
+2026 Primary Election,4,Carroll,Monroe I,Precinct,"United States Representative, Fourth District",US Representative,100,Jayden Mccash,Democratic,No,1,1
+2026 Primary Election,4,Carroll,Monroe I,Precinct,"United States Representative, Fourth District",US Representative,100,Jim Baird,Republican,Yes,1,79
+2026 Primary Election,4,Carroll,Monroe I,Precinct,"United States Representative, Fourth District",US Representative,100,Joe Mackey,Democratic,No,1,2
+2026 Primary Election,4,Carroll,Monroe I,Precinct,"United States Representative, Fourth District",US Representative,100,John Phillip Whetstone,Democratic,No,1,3
+2026 Primary Election,4,Carroll,Monroe I,Precinct,"United States Representative, Fourth District",US Representative,100,John Piper,Republican,No,1,7
+2026 Primary Election,4,Carroll,Monroe I,Precinct,"United States Representative, Fourth District",US Representative,100,Paul Mcpherson,Democratic,No,1,2
+2026 Primary Election,4,Carroll,Monroe I,Precinct,"United States Representative, Fourth District",US Representative,100,Roger D. Day,Democratic,No,1,1
+2026 Primary Election,4,Carroll,Monroe I,Precinct,"United States Representative, Fourth District",US Representative,100,"Thomas D. Hall, Jr.",Democratic,No,1,1
+2026 Primary Election,4,Carroll,Monroe Ii,Precinct,"United States Representative, Fourth District",US Representative,100,Craig Haggard,Republican,No,1,21
+2026 Primary Election,4,Carroll,Monroe Ii,Precinct,"United States Representative, Fourth District",US Representative,100,Darin Patrick Griesey,Democratic,No,1,2
+2026 Primary Election,4,Carroll,Monroe Ii,Precinct,"United States Representative, Fourth District",US Representative,100,Drew Cox,Democratic,Yes,1,10
+2026 Primary Election,4,Carroll,Monroe Ii,Precinct,"United States Representative, Fourth District",US Representative,100,Jayden Mccash,Democratic,No,1,5
+2026 Primary Election,4,Carroll,Monroe Ii,Precinct,"United States Representative, Fourth District",US Representative,100,Jim Baird,Republican,Yes,1,111
+2026 Primary Election,4,Carroll,Monroe Ii,Precinct,"United States Representative, Fourth District",US Representative,100,Joe Mackey,Democratic,No,1,12
+2026 Primary Election,4,Carroll,Monroe Ii,Precinct,"United States Representative, Fourth District",US Representative,100,John Phillip Whetstone,Democratic,No,1,2
+2026 Primary Election,4,Carroll,Monroe Ii,Precinct,"United States Representative, Fourth District",US Representative,100,John Piper,Republican,No,1,5
+2026 Primary Election,4,Carroll,Monroe Ii,Precinct,"United States Representative, Fourth District",US Representative,100,Paul Mcpherson,Democratic,No,1,2
+2026 Primary Election,4,Carroll,Monroe Ii,Precinct,"United States Representative, Fourth District",US Representative,100,Roger D. Day,Democratic,No,1,3
+2026 Primary Election,4,Carroll,Monroe Ii,Precinct,"United States Representative, Fourth District",US Representative,100,"Thomas D. Hall, Jr.",Democratic,No,1,4
+2026 Primary Election,4,Carroll,Rock Creek,Precinct,"United States Representative, Fourth District",US Representative,100,Craig Haggard,Republican,No,1,9
+2026 Primary Election,4,Carroll,Rock Creek,Precinct,"United States Representative, Fourth District",US Representative,100,Darin Patrick Griesey,Democratic,No,1,1
+2026 Primary Election,4,Carroll,Rock Creek,Precinct,"United States Representative, Fourth District",US Representative,100,Drew Cox,Democratic,Yes,1,4
+2026 Primary Election,4,Carroll,Rock Creek,Precinct,"United States Representative, Fourth District",US Representative,100,Jayden Mccash,Democratic,No,1,1
+2026 Primary Election,4,Carroll,Rock Creek,Precinct,"United States Representative, Fourth District",US Representative,100,Jim Baird,Republican,Yes,1,26
+2026 Primary Election,4,Carroll,Rock Creek,Precinct,"United States Representative, Fourth District",US Representative,100,Joe Mackey,Democratic,No,1,3
+2026 Primary Election,4,Carroll,Rock Creek,Precinct,"United States Representative, Fourth District",US Representative,100,John Phillip Whetstone,Democratic,No,1,0
+2026 Primary Election,4,Carroll,Rock Creek,Precinct,"United States Representative, Fourth District",US Representative,100,John Piper,Republican,No,1,3
+2026 Primary Election,4,Carroll,Rock Creek,Precinct,"United States Representative, Fourth District",US Representative,100,Paul Mcpherson,Democratic,No,1,0
+2026 Primary Election,4,Carroll,Rock Creek,Precinct,"United States Representative, Fourth District",US Representative,100,Roger D. Day,Democratic,No,1,0
+2026 Primary Election,4,Carroll,Rock Creek,Precinct,"United States Representative, Fourth District",US Representative,100,"Thomas D. Hall, Jr.",Democratic,No,1,0
+2026 Primary Election,4,Carroll,Tippecanoe I,Precinct,"United States Representative, Fourth District",US Representative,100,Craig Haggard,Republican,No,1,18
+2026 Primary Election,4,Carroll,Tippecanoe I,Precinct,"United States Representative, Fourth District",US Representative,100,Darin Patrick Griesey,Democratic,No,1,0
+2026 Primary Election,4,Carroll,Tippecanoe I,Precinct,"United States Representative, Fourth District",US Representative,100,Drew Cox,Democratic,Yes,1,23
+2026 Primary Election,4,Carroll,Tippecanoe I,Precinct,"United States Representative, Fourth District",US Representative,100,Jayden Mccash,Democratic,No,1,4
+2026 Primary Election,4,Carroll,Tippecanoe I,Precinct,"United States Representative, Fourth District",US Representative,100,Jim Baird,Republican,Yes,1,87
+2026 Primary Election,4,Carroll,Tippecanoe I,Precinct,"United States Representative, Fourth District",US Representative,100,Joe Mackey,Democratic,No,1,9
+2026 Primary Election,4,Carroll,Tippecanoe I,Precinct,"United States Representative, Fourth District",US Representative,100,John Phillip Whetstone,Democratic,No,1,4
+2026 Primary Election,4,Carroll,Tippecanoe I,Precinct,"United States Representative, Fourth District",US Representative,100,John Piper,Republican,No,1,11
+2026 Primary Election,4,Carroll,Tippecanoe I,Precinct,"United States Representative, Fourth District",US Representative,100,Paul Mcpherson,Democratic,No,1,2
+2026 Primary Election,4,Carroll,Tippecanoe I,Precinct,"United States Representative, Fourth District",US Representative,100,Roger D. Day,Democratic,No,1,4
+2026 Primary Election,4,Carroll,Tippecanoe I,Precinct,"United States Representative, Fourth District",US Representative,100,"Thomas D. Hall, Jr.",Democratic,No,1,3
+2026 Primary Election,4,Carroll,Tippecanoe Ii,Precinct,"United States Representative, Fourth District",US Representative,100,Craig Haggard,Republican,No,1,17
+2026 Primary Election,4,Carroll,Tippecanoe Ii,Precinct,"United States Representative, Fourth District",US Representative,100,Darin Patrick Griesey,Democratic,No,1,3
+2026 Primary Election,4,Carroll,Tippecanoe Ii,Precinct,"United States Representative, Fourth District",US Representative,100,Drew Cox,Democratic,Yes,1,12
+2026 Primary Election,4,Carroll,Tippecanoe Ii,Precinct,"United States Representative, Fourth District",US Representative,100,Jayden Mccash,Democratic,No,1,2
+2026 Primary Election,4,Carroll,Tippecanoe Ii,Precinct,"United States Representative, Fourth District",US Representative,100,Jim Baird,Republican,Yes,1,61
+2026 Primary Election,4,Carroll,Tippecanoe Ii,Precinct,"United States Representative, Fourth District",US Representative,100,Joe Mackey,Democratic,No,1,11
+2026 Primary Election,4,Carroll,Tippecanoe Ii,Precinct,"United States Representative, Fourth District",US Representative,100,John Phillip Whetstone,Democratic,No,1,0
+2026 Primary Election,4,Carroll,Tippecanoe Ii,Precinct,"United States Representative, Fourth District",US Representative,100,John Piper,Republican,No,1,8
+2026 Primary Election,4,Carroll,Tippecanoe Ii,Precinct,"United States Representative, Fourth District",US Representative,100,Paul Mcpherson,Democratic,No,1,2
+2026 Primary Election,4,Carroll,Tippecanoe Ii,Precinct,"United States Representative, Fourth District",US Representative,100,Roger D. Day,Democratic,No,1,3
+2026 Primary Election,4,Carroll,Tippecanoe Ii,Precinct,"United States Representative, Fourth District",US Representative,100,"Thomas D. Hall, Jr.",Democratic,No,1,2
+2026 Primary Election,4,Carroll,Washington,Precinct,"United States Representative, Fourth District",US Representative,100,Craig Haggard,Republican,No,1,13
+2026 Primary Election,4,Carroll,Washington,Precinct,"United States Representative, Fourth District",US Representative,100,Darin Patrick Griesey,Democratic,No,1,0
+2026 Primary Election,4,Carroll,Washington,Precinct,"United States Representative, Fourth District",US Representative,100,Drew Cox,Democratic,Yes,1,4
+2026 Primary Election,4,Carroll,Washington,Precinct,"United States Representative, Fourth District",US Representative,100,Jayden Mccash,Democratic,No,1,0
+2026 Primary Election,4,Carroll,Washington,Precinct,"United States Representative, Fourth District",US Representative,100,Jim Baird,Republican,Yes,1,38
+2026 Primary Election,4,Carroll,Washington,Precinct,"United States Representative, Fourth District",US Representative,100,Joe Mackey,Democratic,No,1,2
+2026 Primary Election,4,Carroll,Washington,Precinct,"United States Representative, Fourth District",US Representative,100,John Phillip Whetstone,Democratic,No,1,1
+2026 Primary Election,4,Carroll,Washington,Precinct,"United States Representative, Fourth District",US Representative,100,John Piper,Republican,No,1,2
+2026 Primary Election,4,Carroll,Washington,Precinct,"United States Representative, Fourth District",US Representative,100,Paul Mcpherson,Democratic,No,1,2
+2026 Primary Election,4,Carroll,Washington,Precinct,"United States Representative, Fourth District",US Representative,100,Roger D. Day,Democratic,No,1,1
+2026 Primary Election,4,Carroll,Washington,Precinct,"United States Representative, Fourth District",US Representative,100,"Thomas D. Hall, Jr.",Democratic,No,1,2
+2026 Primary Election,22,Carroll,Adams,Precinct,"State Senator, District 22",State Senator,110,Marlena Edmondson,Democratic,No,1,4
+2026 Primary Election,22,Carroll,Adams,Precinct,"State Senator, District 22",State Senator,110,Natasha Baker,Democratic,Yes,1,5
+2026 Primary Election,22,Carroll,Adams,Precinct,"State Senator, District 22",State Senator,110,Richard Bagsby,Republican,No,1,19
+2026 Primary Election,22,Carroll,Adams,Precinct,"State Senator, District 22",State Senator,110,Ron Alting,Republican,Yes,1,15
+2026 Primary Election,22,Carroll,Burlington,Precinct,"State Senator, District 22",State Senator,110,Marlena Edmondson,Democratic,No,1,16
+2026 Primary Election,22,Carroll,Burlington,Precinct,"State Senator, District 22",State Senator,110,Natasha Baker,Democratic,Yes,1,35
+2026 Primary Election,22,Carroll,Burlington,Precinct,"State Senator, District 22",State Senator,110,Richard Bagsby,Republican,No,1,102
+2026 Primary Election,22,Carroll,Burlington,Precinct,"State Senator, District 22",State Senator,110,Ron Alting,Republican,Yes,1,146
+2026 Primary Election,22,Carroll,Carrollton,Precinct,"State Senator, District 22",State Senator,110,Marlena Edmondson,Democratic,No,1,1
+2026 Primary Election,22,Carroll,Carrollton,Precinct,"State Senator, District 22",State Senator,110,Natasha Baker,Democratic,Yes,1,8
+2026 Primary Election,22,Carroll,Carrollton,Precinct,"State Senator, District 22",State Senator,110,Richard Bagsby,Republican,No,1,38
+2026 Primary Election,22,Carroll,Carrollton,Precinct,"State Senator, District 22",State Senator,110,Ron Alting,Republican,Yes,1,44
+2026 Primary Election,22,Carroll,Clay,Precinct,"State Senator, District 22",State Senator,110,Marlena Edmondson,Democratic,No,1,3
+2026 Primary Election,22,Carroll,Clay,Precinct,"State Senator, District 22",State Senator,110,Natasha Baker,Democratic,Yes,1,14
+2026 Primary Election,22,Carroll,Clay,Precinct,"State Senator, District 22",State Senator,110,Richard Bagsby,Republican,No,1,40
+2026 Primary Election,22,Carroll,Clay,Precinct,"State Senator, District 22",State Senator,110,Ron Alting,Republican,Yes,1,49
+2026 Primary Election,22,Carroll,Deercreek I,Precinct,"State Senator, District 22",State Senator,110,Marlena Edmondson,Democratic,No,1,10
+2026 Primary Election,22,Carroll,Deercreek I,Precinct,"State Senator, District 22",State Senator,110,Natasha Baker,Democratic,Yes,1,18
+2026 Primary Election,22,Carroll,Deercreek I,Precinct,"State Senator, District 22",State Senator,110,Richard Bagsby,Republican,No,1,83
+2026 Primary Election,22,Carroll,Deercreek I,Precinct,"State Senator, District 22",State Senator,110,Ron Alting,Republican,Yes,1,111
+2026 Primary Election,22,Carroll,Deercreek III,Precinct,"State Senator, District 22",State Senator,110,Marlena Edmondson,Democratic,No,1,14
+2026 Primary Election,22,Carroll,Deercreek III,Precinct,"State Senator, District 22",State Senator,110,Natasha Baker,Democratic,Yes,1,25
+2026 Primary Election,22,Carroll,Deercreek III,Precinct,"State Senator, District 22",State Senator,110,Richard Bagsby,Republican,No,1,51
+2026 Primary Election,22,Carroll,Deercreek III,Precinct,"State Senator, District 22",State Senator,110,Ron Alting,Republican,Yes,1,72
+2026 Primary Election,22,Carroll,Deercreek V,Precinct,"State Senator, District 22",State Senator,110,Marlena Edmondson,Democratic,No,1,29
+2026 Primary Election,22,Carroll,Deercreek V,Precinct,"State Senator, District 22",State Senator,110,Natasha Baker,Democratic,Yes,1,28
+2026 Primary Election,22,Carroll,Deercreek V,Precinct,"State Senator, District 22",State Senator,110,Richard Bagsby,Republican,No,1,44
+2026 Primary Election,22,Carroll,Deercreek V,Precinct,"State Senator, District 22",State Senator,110,Ron Alting,Republican,Yes,1,50
+2026 Primary Election,22,Carroll,Democrat,Precinct,"State Senator, District 22",State Senator,110,Marlena Edmondson,Democratic,No,1,0
+2026 Primary Election,22,Carroll,Democrat,Precinct,"State Senator, District 22",State Senator,110,Natasha Baker,Democratic,Yes,1,14
+2026 Primary Election,22,Carroll,Democrat,Precinct,"State Senator, District 22",State Senator,110,Richard Bagsby,Republican,No,1,52
+2026 Primary Election,22,Carroll,Democrat,Precinct,"State Senator, District 22",State Senator,110,Ron Alting,Republican,Yes,1,55
+2026 Primary Election,22,Carroll,Jackson,Precinct,"State Senator, District 22",State Senator,110,Marlena Edmondson,Democratic,No,1,7
+2026 Primary Election,22,Carroll,Jackson,Precinct,"State Senator, District 22",State Senator,110,Natasha Baker,Democratic,Yes,1,14
+2026 Primary Election,22,Carroll,Jackson,Precinct,"State Senator, District 22",State Senator,110,Richard Bagsby,Republican,No,1,72
+2026 Primary Election,22,Carroll,Jackson,Precinct,"State Senator, District 22",State Senator,110,Ron Alting,Republican,Yes,1,77
+2026 Primary Election,22,Carroll,Jefferson I,Precinct,"State Senator, District 22",State Senator,110,Marlena Edmondson,Democratic,No,1,19
+2026 Primary Election,22,Carroll,Jefferson I,Precinct,"State Senator, District 22",State Senator,110,Natasha Baker,Democratic,Yes,1,11
+2026 Primary Election,22,Carroll,Jefferson I,Precinct,"State Senator, District 22",State Senator,110,Richard Bagsby,Republican,No,1,33
+2026 Primary Election,22,Carroll,Jefferson I,Precinct,"State Senator, District 22",State Senator,110,Ron Alting,Republican,Yes,1,67
+2026 Primary Election,22,Carroll,Jefferson Ii,Precinct,"State Senator, District 22",State Senator,110,Marlena Edmondson,Democratic,No,1,5
+2026 Primary Election,22,Carroll,Jefferson Ii,Precinct,"State Senator, District 22",State Senator,110,Natasha Baker,Democratic,Yes,1,17
+2026 Primary Election,22,Carroll,Jefferson Ii,Precinct,"State Senator, District 22",State Senator,110,Richard Bagsby,Republican,No,1,41
+2026 Primary Election,22,Carroll,Jefferson Ii,Precinct,"State Senator, District 22",State Senator,110,Ron Alting,Republican,Yes,1,67
+2026 Primary Election,22,Carroll,Liberty,Precinct,"State Senator, District 22",State Senator,110,Marlena Edmondson,Democratic,No,1,3
+2026 Primary Election,22,Carroll,Liberty,Precinct,"State Senator, District 22",State Senator,110,Natasha Baker,Democratic,Yes,1,6
+2026 Primary Election,22,Carroll,Liberty,Precinct,"State Senator, District 22",State Senator,110,Richard Bagsby,Republican,No,1,24
+2026 Primary Election,22,Carroll,Liberty,Precinct,"State Senator, District 22",State Senator,110,Ron Alting,Republican,Yes,1,25
+2026 Primary Election,22,Carroll,Madison,Precinct,"State Senator, District 22",State Senator,110,Marlena Edmondson,Democratic,No,1,5
+2026 Primary Election,22,Carroll,Madison,Precinct,"State Senator, District 22",State Senator,110,Natasha Baker,Democratic,Yes,1,3
+2026 Primary Election,22,Carroll,Madison,Precinct,"State Senator, District 22",State Senator,110,Richard Bagsby,Republican,No,1,24
+2026 Primary Election,22,Carroll,Madison,Precinct,"State Senator, District 22",State Senator,110,Ron Alting,Republican,Yes,1,35
+2026 Primary Election,22,Carroll,Monroe I,Precinct,"State Senator, District 22",State Senator,110,Marlena Edmondson,Democratic,No,1,4
+2026 Primary Election,22,Carroll,Monroe I,Precinct,"State Senator, District 22",State Senator,110,Natasha Baker,Democratic,Yes,1,14
+2026 Primary Election,22,Carroll,Monroe I,Precinct,"State Senator, District 22",State Senator,110,Richard Bagsby,Republican,No,1,42
+2026 Primary Election,22,Carroll,Monroe I,Precinct,"State Senator, District 22",State Senator,110,Ron Alting,Republican,Yes,1,59
+2026 Primary Election,22,Carroll,Monroe Ii,Precinct,"State Senator, District 22",State Senator,110,Marlena Edmondson,Democratic,No,1,19
+2026 Primary Election,22,Carroll,Monroe Ii,Precinct,"State Senator, District 22",State Senator,110,Natasha Baker,Democratic,Yes,1,25
+2026 Primary Election,22,Carroll,Monroe Ii,Precinct,"State Senator, District 22",State Senator,110,Richard Bagsby,Republican,No,1,55
+2026 Primary Election,22,Carroll,Monroe Ii,Precinct,"State Senator, District 22",State Senator,110,Ron Alting,Republican,Yes,1,85
+2026 Primary Election,22,Carroll,Rock Creek,Precinct,"State Senator, District 22",State Senator,110,Marlena Edmondson,Democratic,No,1,3
+2026 Primary Election,22,Carroll,Rock Creek,Precinct,"State Senator, District 22",State Senator,110,Natasha Baker,Democratic,Yes,1,6
+2026 Primary Election,22,Carroll,Rock Creek,Precinct,"State Senator, District 22",State Senator,110,Richard Bagsby,Republican,No,1,14
+2026 Primary Election,22,Carroll,Rock Creek,Precinct,"State Senator, District 22",State Senator,110,Ron Alting,Republican,Yes,1,24
+2026 Primary Election,22,Carroll,Tippecanoe I,Precinct,"State Senator, District 22",State Senator,110,Marlena Edmondson,Democratic,No,1,10
+2026 Primary Election,22,Carroll,Tippecanoe I,Precinct,"State Senator, District 22",State Senator,110,Natasha Baker,Democratic,Yes,1,38
+2026 Primary Election,22,Carroll,Tippecanoe I,Precinct,"State Senator, District 22",State Senator,110,Richard Bagsby,Republican,No,1,48
+2026 Primary Election,22,Carroll,Tippecanoe I,Precinct,"State Senator, District 22",State Senator,110,Ron Alting,Republican,Yes,1,69
+2026 Primary Election,22,Carroll,Tippecanoe Ii,Precinct,"State Senator, District 22",State Senator,110,Marlena Edmondson,Democratic,No,1,9
+2026 Primary Election,22,Carroll,Tippecanoe Ii,Precinct,"State Senator, District 22",State Senator,110,Natasha Baker,Democratic,Yes,1,26
+2026 Primary Election,22,Carroll,Tippecanoe Ii,Precinct,"State Senator, District 22",State Senator,110,Richard Bagsby,Republican,No,1,45
+2026 Primary Election,22,Carroll,Tippecanoe Ii,Precinct,"State Senator, District 22",State Senator,110,Ron Alting,Republican,Yes,1,41
+2026 Primary Election,22,Carroll,Washington,Precinct,"State Senator, District 22",State Senator,110,Marlena Edmondson,Democratic,No,1,5
+2026 Primary Election,22,Carroll,Washington,Precinct,"State Senator, District 22",State Senator,110,Natasha Baker,Democratic,Yes,1,8
+2026 Primary Election,22,Carroll,Washington,Precinct,"State Senator, District 22",State Senator,110,Richard Bagsby,Republican,No,1,17
+2026 Primary Election,22,Carroll,Washington,Precinct,"State Senator, District 22",State Senator,110,Ron Alting,Republican,Yes,1,36
+2026 Primary Election,38,Carroll,Adams,Precinct,"State Representative, District 038",State Representative,120,Heath R. Vannatter,Republican,Yes,1,19
+2026 Primary Election,38,Carroll,Adams,Precinct,"State Representative, District 038",State Representative,120,Mark Hufford,Republican,No,1,15
+2026 Primary Election,38,Carroll,Adams,Precinct,"State Representative, District 038",State Representative,120,Nate Stout,Democratic,Yes,1,7
+2026 Primary Election,38,Carroll,Burlington,Precinct,"State Representative, District 038",State Representative,120,Heath R. Vannatter,Republican,Yes,1,142
+2026 Primary Election,38,Carroll,Burlington,Precinct,"State Representative, District 038",State Representative,120,Mark Hufford,Republican,No,1,107
+2026 Primary Election,38,Carroll,Burlington,Precinct,"State Representative, District 038",State Representative,120,Nate Stout,Democratic,Yes,1,43
+2026 Primary Election,38,Carroll,Carrollton,Precinct,"State Representative, District 038",State Representative,120,Heath R. Vannatter,Republican,Yes,1,44
+2026 Primary Election,38,Carroll,Carrollton,Precinct,"State Representative, District 038",State Representative,120,Mark Hufford,Republican,No,1,36
+2026 Primary Election,38,Carroll,Carrollton,Precinct,"State Representative, District 038",State Representative,120,Nate Stout,Democratic,Yes,1,4
+2026 Primary Election,38,Carroll,Clay,Precinct,"State Representative, District 038",State Representative,120,Heath R. Vannatter,Republican,Yes,1,34
+2026 Primary Election,38,Carroll,Clay,Precinct,"State Representative, District 038",State Representative,120,Mark Hufford,Republican,No,1,54
+2026 Primary Election,38,Carroll,Clay,Precinct,"State Representative, District 038",State Representative,120,Nate Stout,Democratic,Yes,1,17
+2026 Primary Election,38,Carroll,Deercreek I,Precinct,"State Representative, District 038",State Representative,120,Heath R. Vannatter,Republican,Yes,1,97
+2026 Primary Election,38,Carroll,Deercreek I,Precinct,"State Representative, District 038",State Representative,120,Mark Hufford,Republican,No,1,96
+2026 Primary Election,38,Carroll,Deercreek I,Precinct,"State Representative, District 038",State Representative,120,Nate Stout,Democratic,Yes,1,23
+2026 Primary Election,38,Carroll,Deercreek III,Precinct,"State Representative, District 038",State Representative,120,Heath R. Vannatter,Republican,Yes,1,72
+2026 Primary Election,38,Carroll,Deercreek III,Precinct,"State Representative, District 038",State Representative,120,Mark Hufford,Republican,No,1,48
+2026 Primary Election,38,Carroll,Deercreek III,Precinct,"State Representative, District 038",State Representative,120,Nate Stout,Democratic,Yes,1,34
+2026 Primary Election,38,Carroll,Deercreek V,Precinct,"State Representative, District 038",State Representative,120,Heath R. Vannatter,Republican,Yes,1,43
+2026 Primary Election,38,Carroll,Deercreek V,Precinct,"State Representative, District 038",State Representative,120,Mark Hufford,Republican,No,1,51
+2026 Primary Election,38,Carroll,Deercreek V,Precinct,"State Representative, District 038",State Representative,120,Nate Stout,Democratic,Yes,1,36
+2026 Primary Election,38,Carroll,Democrat,Precinct,"State Representative, District 038",State Representative,120,Heath R. Vannatter,Republican,Yes,1,46
+2026 Primary Election,38,Carroll,Democrat,Precinct,"State Representative, District 038",State Representative,120,Mark Hufford,Republican,No,1,63
+2026 Primary Election,38,Carroll,Democrat,Precinct,"State Representative, District 038",State Representative,120,Nate Stout,Democratic,Yes,1,13
+2026 Primary Election,38,Carroll,Jackson,Precinct,"State Representative, District 038",State Representative,120,Heath R. Vannatter,Republican,Yes,1,82
+2026 Primary Election,38,Carroll,Jackson,Precinct,"State Representative, District 038",State Representative,120,Mark Hufford,Republican,No,1,63
+2026 Primary Election,38,Carroll,Jackson,Precinct,"State Representative, District 038",State Representative,120,Nate Stout,Democratic,Yes,1,19
+2026 Primary Election,38,Carroll,Jefferson I,Precinct,"State Representative, District 038",State Representative,120,Heath R. Vannatter,Republican,Yes,1,58
+2026 Primary Election,38,Carroll,Jefferson I,Precinct,"State Representative, District 038",State Representative,120,Mark Hufford,Republican,No,1,38
+2026 Primary Election,38,Carroll,Jefferson I,Precinct,"State Representative, District 038",State Representative,120,Nate Stout,Democratic,Yes,1,25
+2026 Primary Election,38,Carroll,Jefferson Ii,Precinct,"State Representative, District 038",State Representative,120,Heath R. Vannatter,Republican,Yes,1,60
+2026 Primary Election,38,Carroll,Jefferson Ii,Precinct,"State Representative, District 038",State Representative,120,Mark Hufford,Republican,No,1,42
+2026 Primary Election,38,Carroll,Jefferson Ii,Precinct,"State Representative, District 038",State Representative,120,Nate Stout,Democratic,Yes,1,16
+2026 Primary Election,38,Carroll,Liberty,Precinct,"State Representative, District 038",State Representative,120,Heath R. Vannatter,Republican,Yes,1,22
+2026 Primary Election,38,Carroll,Liberty,Precinct,"State Representative, District 038",State Representative,120,Mark Hufford,Republican,No,1,28
+2026 Primary Election,38,Carroll,Liberty,Precinct,"State Representative, District 038",State Representative,120,Nate Stout,Democratic,Yes,1,8
+2026 Primary Election,38,Carroll,Madison,Precinct,"State Representative, District 038",State Representative,120,Heath R. Vannatter,Republican,Yes,1,22
+2026 Primary Election,38,Carroll,Madison,Precinct,"State Representative, District 038",State Representative,120,Mark Hufford,Republican,No,1,38
+2026 Primary Election,38,Carroll,Madison,Precinct,"State Representative, District 038",State Representative,120,Nate Stout,Democratic,Yes,1,8
+2026 Primary Election,38,Carroll,Monroe I,Precinct,"State Representative, District 038",State Representative,120,Heath R. Vannatter,Republican,Yes,1,39
+2026 Primary Election,38,Carroll,Monroe I,Precinct,"State Representative, District 038",State Representative,120,Mark Hufford,Republican,No,1,65
+2026 Primary Election,38,Carroll,Monroe I,Precinct,"State Representative, District 038",State Representative,120,Nate Stout,Democratic,Yes,1,17
+2026 Primary Election,38,Carroll,Monroe Ii,Precinct,"State Representative, District 038",State Representative,120,Heath R. Vannatter,Republican,Yes,1,79
+2026 Primary Election,38,Carroll,Monroe Ii,Precinct,"State Representative, District 038",State Representative,120,Mark Hufford,Republican,No,1,63
+2026 Primary Election,38,Carroll,Monroe Ii,Precinct,"State Representative, District 038",State Representative,120,Nate Stout,Democratic,Yes,1,36
+2026 Primary Election,38,Carroll,Rock Creek,Precinct,"State Representative, District 038",State Representative,120,Heath R. Vannatter,Republican,Yes,1,22
+2026 Primary Election,38,Carroll,Rock Creek,Precinct,"State Representative, District 038",State Representative,120,Mark Hufford,Republican,No,1,15
+2026 Primary Election,38,Carroll,Rock Creek,Precinct,"State Representative, District 038",State Representative,120,Nate Stout,Democratic,Yes,1,6
+2026 Primary Election,38,Carroll,Tippecanoe I,Precinct,"State Representative, District 038",State Representative,120,Heath R. Vannatter,Republican,Yes,1,59
+2026 Primary Election,38,Carroll,Tippecanoe I,Precinct,"State Representative, District 038",State Representative,120,Mark Hufford,Republican,No,1,56
+2026 Primary Election,38,Carroll,Tippecanoe I,Precinct,"State Representative, District 038",State Representative,120,Nate Stout,Democratic,Yes,1,44
+2026 Primary Election,38,Carroll,Tippecanoe Ii,Precinct,"State Representative, District 038",State Representative,120,Heath R. Vannatter,Republican,Yes,1,37
+2026 Primary Election,38,Carroll,Tippecanoe Ii,Precinct,"State Representative, District 038",State Representative,120,Mark Hufford,Republican,No,1,48
+2026 Primary Election,38,Carroll,Tippecanoe Ii,Precinct,"State Representative, District 038",State Representative,120,Nate Stout,Democratic,Yes,1,28
+2026 Primary Election,38,Carroll,Washington,Precinct,"State Representative, District 038",State Representative,120,Heath R. Vannatter,Republican,Yes,1,33
+2026 Primary Election,38,Carroll,Washington,Precinct,"State Representative, District 038",State Representative,120,Mark Hufford,Republican,No,1,23
+2026 Primary Election,38,Carroll,Washington,Precinct,"State Representative, District 038",State Representative,120,Nate Stout,Democratic,Yes,1,10
+2026 Primary Election,Carroll,Carroll,Adams,Precinct,Judge Of The Carroll Superior Court,"Judge, Superior Court",140,Troy M. Hawkins,Republican,Yes,1,29
+2026 Primary Election,Carroll,Carroll,Burlington,Precinct,Judge Of The Carroll Superior Court,"Judge, Superior Court",140,Troy M. Hawkins,Republican,Yes,1,220
+2026 Primary Election,Carroll,Carroll,Carrollton,Precinct,Judge Of The Carroll Superior Court,"Judge, Superior Court",140,Troy M. Hawkins,Republican,Yes,1,71
+2026 Primary Election,Carroll,Carroll,Clay,Precinct,Judge Of The Carroll Superior Court,"Judge, Superior Court",140,Troy M. Hawkins,Republican,Yes,1,73
+2026 Primary Election,Carroll,Carroll,Deercreek I,Precinct,Judge Of The Carroll Superior Court,"Judge, Superior Court",140,Troy M. Hawkins,Republican,Yes,1,172
+2026 Primary Election,Carroll,Carroll,Deercreek III,Precinct,Judge Of The Carroll Superior Court,"Judge, Superior Court",140,Troy M. Hawkins,Republican,Yes,1,106
+2026 Primary Election,Carroll,Carroll,Deercreek V,Precinct,Judge Of The Carroll Superior Court,"Judge, Superior Court",140,Troy M. Hawkins,Republican,Yes,1,77
+2026 Primary Election,Carroll,Carroll,Democrat,Precinct,Judge Of The Carroll Superior Court,"Judge, Superior Court",140,Troy M. Hawkins,Republican,Yes,1,88
+2026 Primary Election,Carroll,Carroll,Jackson,Precinct,Judge Of The Carroll Superior Court,"Judge, Superior Court",140,Troy M. Hawkins,Republican,Yes,1,134
+2026 Primary Election,Carroll,Carroll,Jefferson I,Precinct,Judge Of The Carroll Superior Court,"Judge, Superior Court",140,Troy M. Hawkins,Republican,Yes,1,91
+2026 Primary Election,Carroll,Carroll,Jefferson Ii,Precinct,Judge Of The Carroll Superior Court,"Judge, Superior Court",140,Troy M. Hawkins,Republican,Yes,1,98
+2026 Primary Election,Carroll,Carroll,Liberty,Precinct,Judge Of The Carroll Superior Court,"Judge, Superior Court",140,Troy M. Hawkins,Republican,Yes,1,44
+2026 Primary Election,Carroll,Carroll,Madison,Precinct,Judge Of The Carroll Superior Court,"Judge, Superior Court",140,Troy M. Hawkins,Republican,Yes,1,57
+2026 Primary Election,Carroll,Carroll,Monroe I,Precinct,Judge Of The Carroll Superior Court,"Judge, Superior Court",140,Troy M. Hawkins,Republican,Yes,1,95
+2026 Primary Election,Carroll,Carroll,Monroe Ii,Precinct,Judge Of The Carroll Superior Court,"Judge, Superior Court",140,Troy M. Hawkins,Republican,Yes,1,120
+2026 Primary Election,Carroll,Carroll,Rock Creek,Precinct,Judge Of The Carroll Superior Court,"Judge, Superior Court",140,Troy M. Hawkins,Republican,Yes,1,32
+2026 Primary Election,Carroll,Carroll,Tippecanoe I,Precinct,Judge Of The Carroll Superior Court,"Judge, Superior Court",140,Troy M. Hawkins,Republican,Yes,1,101
+2026 Primary Election,Carroll,Carroll,Tippecanoe Ii,Precinct,Judge Of The Carroll Superior Court,"Judge, Superior Court",140,Troy M. Hawkins,Republican,Yes,1,72
+2026 Primary Election,Carroll,Carroll,Washington,Precinct,Judge Of The Carroll Superior Court,"Judge, Superior Court",140,Troy M. Hawkins,Republican,Yes,1,43
+2026 Primary Election,Carroll,Carroll,Adams,Precinct,"Prosecuting Attorney Of Carroll County, 74th Judicial Circuit",Prosecuting Attorney,170,Nicholas C. Mcleland,Republican,Yes,1,30
+2026 Primary Election,Carroll,Carroll,Burlington,Precinct,"Prosecuting Attorney Of Carroll County, 74th Judicial Circuit",Prosecuting Attorney,170,Nicholas C. Mcleland,Republican,Yes,1,213
+2026 Primary Election,Carroll,Carroll,Carrollton,Precinct,"Prosecuting Attorney Of Carroll County, 74th Judicial Circuit",Prosecuting Attorney,170,Nicholas C. Mcleland,Republican,Yes,1,65
+2026 Primary Election,Carroll,Carroll,Clay,Precinct,"Prosecuting Attorney Of Carroll County, 74th Judicial Circuit",Prosecuting Attorney,170,Nicholas C. Mcleland,Republican,Yes,1,72
+2026 Primary Election,Carroll,Carroll,Deercreek I,Precinct,"Prosecuting Attorney Of Carroll County, 74th Judicial Circuit",Prosecuting Attorney,170,Nicholas C. Mcleland,Republican,Yes,1,167
+2026 Primary Election,Carroll,Carroll,Deercreek III,Precinct,"Prosecuting Attorney Of Carroll County, 74th Judicial Circuit",Prosecuting Attorney,170,Nicholas C. Mcleland,Republican,Yes,1,105
+2026 Primary Election,Carroll,Carroll,Deercreek V,Precinct,"Prosecuting Attorney Of Carroll County, 74th Judicial Circuit",Prosecuting Attorney,170,Nicholas C. Mcleland,Republican,Yes,1,80
+2026 Primary Election,Carroll,Carroll,Democrat,Precinct,"Prosecuting Attorney Of Carroll County, 74th Judicial Circuit",Prosecuting Attorney,170,Nicholas C. Mcleland,Republican,Yes,1,84
+2026 Primary Election,Carroll,Carroll,Jackson,Precinct,"Prosecuting Attorney Of Carroll County, 74th Judicial Circuit",Prosecuting Attorney,170,Nicholas C. Mcleland,Republican,Yes,1,126
+2026 Primary Election,Carroll,Carroll,Jefferson I,Precinct,"Prosecuting Attorney Of Carroll County, 74th Judicial Circuit",Prosecuting Attorney,170,Nicholas C. Mcleland,Republican,Yes,1,186
+2026 Primary Election,Carroll,Carroll,Jefferson Ii,Precinct,"Prosecuting Attorney Of Carroll County, 74th Judicial Circuit",Prosecuting Attorney,170,Nicholas C. Mcleland,Republican,Yes,1,96
+2026 Primary Election,Carroll,Carroll,Liberty,Precinct,"Prosecuting Attorney Of Carroll County, 74th Judicial Circuit",Prosecuting Attorney,170,Nicholas C. Mcleland,Republican,Yes,1,43
+2026 Primary Election,Carroll,Carroll,Madison,Precinct,"Prosecuting Attorney Of Carroll County, 74th Judicial Circuit",Prosecuting Attorney,170,Nicholas C. Mcleland,Republican,Yes,1,53
+2026 Primary Election,Carroll,Carroll,Monroe I,Precinct,"Prosecuting Attorney Of Carroll County, 74th Judicial Circuit",Prosecuting Attorney,170,Nicholas C. Mcleland,Republican,Yes,1,93
+2026 Primary Election,Carroll,Carroll,Monroe Ii,Precinct,"Prosecuting Attorney Of Carroll County, 74th Judicial Circuit",Prosecuting Attorney,170,Nicholas C. Mcleland,Republican,Yes,1,118
+2026 Primary Election,Carroll,Carroll,Rock Creek,Precinct,"Prosecuting Attorney Of Carroll County, 74th Judicial Circuit",Prosecuting Attorney,170,Nicholas C. Mcleland,Republican,Yes,1,30
+2026 Primary Election,Carroll,Carroll,Tippecanoe I,Precinct,"Prosecuting Attorney Of Carroll County, 74th Judicial Circuit",Prosecuting Attorney,170,Nicholas C. Mcleland,Republican,Yes,1,103
+2026 Primary Election,Carroll,Carroll,Tippecanoe Ii,Precinct,"Prosecuting Attorney Of Carroll County, 74th Judicial Circuit",Prosecuting Attorney,170,Nicholas C. Mcleland,Republican,Yes,1,72
+2026 Primary Election,Carroll,Carroll,Washington,Precinct,"Prosecuting Attorney Of Carroll County, 74th Judicial Circuit",Prosecuting Attorney,170,Nicholas C. Mcleland,Republican,Yes,1,44
+2026 Primary Election,Carroll,Carroll,Adams,Precinct,Carroll County Auditor,County Auditor,190,Jan Raderstorf,Republican,No,1,23
+2026 Primary Election,Carroll,Carroll,Adams,Precinct,Carroll County Auditor,County Auditor,190,Melinda K Rossetter,Republican,Yes,1,13
+2026 Primary Election,Carroll,Carroll,Burlington,Precinct,Carroll County Auditor,County Auditor,190,Jan Raderstorf,Republican,No,1,126
+2026 Primary Election,Carroll,Carroll,Burlington,Precinct,Carroll County Auditor,County Auditor,190,Melinda K Rossetter,Republican,Yes,1,109
+2026 Primary Election,Carroll,Carroll,Carrollton,Precinct,Carroll County Auditor,County Auditor,190,Jan Raderstorf,Republican,No,1,37
+2026 Primary Election,Carroll,Carroll,Carrollton,Precinct,Carroll County Auditor,County Auditor,190,Melinda K Rossetter,Republican,Yes,1,40
+2026 Primary Election,Carroll,Carroll,Clay,Precinct,Carroll County Auditor,County Auditor,190,Jan Raderstorf,Republican,No,1,28
+2026 Primary Election,Carroll,Carroll,Clay,Precinct,Carroll County Auditor,County Auditor,190,Melinda K Rossetter,Republican,Yes,1,54
+2026 Primary Election,Carroll,Carroll,Deercreek I,Precinct,Carroll County Auditor,County Auditor,190,Jan Raderstorf,Republican,No,1,74
+2026 Primary Election,Carroll,Carroll,Deercreek I,Precinct,Carroll County Auditor,County Auditor,190,Melinda K Rossetter,Republican,Yes,1,109
+2026 Primary Election,Carroll,Carroll,Deercreek III,Precinct,Carroll County Auditor,County Auditor,190,Jan Raderstorf,Republican,No,1,48
+2026 Primary Election,Carroll,Carroll,Deercreek III,Precinct,Carroll County Auditor,County Auditor,190,Melinda K Rossetter,Republican,Yes,1,66
+2026 Primary Election,Carroll,Carroll,Deercreek V,Precinct,Carroll County Auditor,County Auditor,190,Jan Raderstorf,Republican,No,1,46
+2026 Primary Election,Carroll,Carroll,Deercreek V,Precinct,Carroll County Auditor,County Auditor,190,Melinda K Rossetter,Republican,Yes,1,48
+2026 Primary Election,Carroll,Carroll,Democrat,Precinct,Carroll County Auditor,County Auditor,190,Jan Raderstorf,Republican,No,1,44
+2026 Primary Election,Carroll,Carroll,Democrat,Precinct,Carroll County Auditor,County Auditor,190,Melinda K Rossetter,Republican,Yes,1,57
+2026 Primary Election,Carroll,Carroll,Jackson,Precinct,Carroll County Auditor,County Auditor,190,Jan Raderstorf,Republican,No,1,76
+2026 Primary Election,Carroll,Carroll,Jackson,Precinct,Carroll County Auditor,County Auditor,190,Melinda K Rossetter,Republican,Yes,1,68
+2026 Primary Election,Carroll,Carroll,Jefferson I,Precinct,Carroll County Auditor,County Auditor,190,Jan Raderstorf,Republican,No,1,42
+2026 Primary Election,Carroll,Carroll,Jefferson I,Precinct,Carroll County Auditor,County Auditor,190,Melinda K Rossetter,Republican,Yes,1,55
+2026 Primary Election,Carroll,Carroll,Jefferson Ii,Precinct,Carroll County Auditor,County Auditor,190,Jan Raderstorf,Republican,No,1,38
+2026 Primary Election,Carroll,Carroll,Jefferson Ii,Precinct,Carroll County Auditor,County Auditor,190,Melinda K Rossetter,Republican,Yes,1,63
+2026 Primary Election,Carroll,Carroll,Liberty,Precinct,Carroll County Auditor,County Auditor,190,Jan Raderstorf,Republican,No,1,31
+2026 Primary Election,Carroll,Carroll,Liberty,Precinct,Carroll County Auditor,County Auditor,190,Melinda K Rossetter,Republican,Yes,1,18
+2026 Primary Election,Carroll,Carroll,Madison,Precinct,Carroll County Auditor,County Auditor,190,Jan Raderstorf,Republican,No,1,24
+2026 Primary Election,Carroll,Carroll,Madison,Precinct,Carroll County Auditor,County Auditor,190,Melinda K Rossetter,Republican,Yes,1,35
+2026 Primary Election,Carroll,Carroll,Monroe I,Precinct,Carroll County Auditor,County Auditor,190,Jan Raderstorf,Republican,No,1,32
+2026 Primary Election,Carroll,Carroll,Monroe I,Precinct,Carroll County Auditor,County Auditor,190,Melinda K Rossetter,Republican,Yes,1,66
+2026 Primary Election,Carroll,Carroll,Monroe Ii,Precinct,Carroll County Auditor,County Auditor,190,Jan Raderstorf,Republican,No,1,65
+2026 Primary Election,Carroll,Carroll,Monroe Ii,Precinct,Carroll County Auditor,County Auditor,190,Melinda K Rossetter,Republican,Yes,1,66
+2026 Primary Election,Carroll,Carroll,Rock Creek,Precinct,Carroll County Auditor,County Auditor,190,Jan Raderstorf,Republican,No,1,19
+2026 Primary Election,Carroll,Carroll,Rock Creek,Precinct,Carroll County Auditor,County Auditor,190,Melinda K Rossetter,Republican,Yes,1,16
+2026 Primary Election,Carroll,Carroll,Tippecanoe I,Precinct,Carroll County Auditor,County Auditor,190,Jan Raderstorf,Republican,No,1,36
+2026 Primary Election,Carroll,Carroll,Tippecanoe I,Precinct,Carroll County Auditor,County Auditor,190,Melinda K Rossetter,Republican,Yes,1,77
+2026 Primary Election,Carroll,Carroll,Tippecanoe Ii,Precinct,Carroll County Auditor,County Auditor,190,Jan Raderstorf,Republican,No,1,26
+2026 Primary Election,Carroll,Carroll,Tippecanoe Ii,Precinct,Carroll County Auditor,County Auditor,190,Melinda K Rossetter,Republican,Yes,1,59
+2026 Primary Election,Carroll,Carroll,Washington,Precinct,Carroll County Auditor,County Auditor,190,Jan Raderstorf,Republican,No,1,33
+2026 Primary Election,Carroll,Carroll,Washington,Precinct,Carroll County Auditor,County Auditor,190,Melinda K Rossetter,Republican,Yes,1,20
+2026 Primary Election,Carroll,Carroll,Adams,Precinct,Carroll County Treasurer,County Treasurer,210,Tracy L Stonebraker,Republican,Yes,1,30
+2026 Primary Election,Carroll,Carroll,Burlington,Precinct,Carroll County Treasurer,County Treasurer,210,Tracy L Stonebraker,Republican,Yes,1,219
+2026 Primary Election,Carroll,Carroll,Carrollton,Precinct,Carroll County Treasurer,County Treasurer,210,Tracy L Stonebraker,Republican,Yes,1,70
+2026 Primary Election,Carroll,Carroll,Clay,Precinct,Carroll County Treasurer,County Treasurer,210,Tracy L Stonebraker,Republican,Yes,1,79
+2026 Primary Election,Carroll,Carroll,Deercreek I,Precinct,Carroll County Treasurer,County Treasurer,210,Tracy L Stonebraker,Republican,Yes,1,163
+2026 Primary Election,Carroll,Carroll,Deercreek III,Precinct,Carroll County Treasurer,County Treasurer,210,Tracy L Stonebraker,Republican,Yes,1,103
+2026 Primary Election,Carroll,Carroll,Deercreek V,Precinct,Carroll County Treasurer,County Treasurer,210,Tracy L Stonebraker,Republican,Yes,1,76
+2026 Primary Election,Carroll,Carroll,Democrat,Precinct,Carroll County Treasurer,County Treasurer,210,Tracy L Stonebraker,Republican,Yes,1,93
+2026 Primary Election,Carroll,Carroll,Jackson,Precinct,Carroll County Treasurer,County Treasurer,210,Tracy L Stonebraker,Republican,Yes,1,132
+2026 Primary Election,Carroll,Carroll,Jefferson I,Precinct,Carroll County Treasurer,County Treasurer,210,Tracy L Stonebraker,Republican,Yes,1,95
+2026 Primary Election,Carroll,Carroll,Jefferson Ii,Precinct,Carroll County Treasurer,County Treasurer,210,Tracy L Stonebraker,Republican,Yes,1,93
+2026 Primary Election,Carroll,Carroll,Liberty,Precinct,Carroll County Treasurer,County Treasurer,210,Tracy L Stonebraker,Republican,Yes,1,46
+2026 Primary Election,Carroll,Carroll,Madison,Precinct,Carroll County Treasurer,County Treasurer,210,Tracy L Stonebraker,Republican,Yes,1,55
+2026 Primary Election,Carroll,Carroll,Monroe I,Precinct,Carroll County Treasurer,County Treasurer,210,Tracy L Stonebraker,Republican,Yes,1,92
+2026 Primary Election,Carroll,Carroll,Monroe Ii,Precinct,Carroll County Treasurer,County Treasurer,210,Tracy L Stonebraker,Republican,Yes,1,117
+2026 Primary Election,Carroll,Carroll,Rock Creek,Precinct,Carroll County Treasurer,County Treasurer,210,Tracy L Stonebraker,Republican,Yes,1,28
+2026 Primary Election,Carroll,Carroll,Tippecanoe I,Precinct,Carroll County Treasurer,County Treasurer,210,Tracy L Stonebraker,Republican,Yes,1,101
+2026 Primary Election,Carroll,Carroll,Tippecanoe Ii,Precinct,Carroll County Treasurer,County Treasurer,210,Tracy L Stonebraker,Republican,Yes,1,74
+2026 Primary Election,Carroll,Carroll,Washington,Precinct,Carroll County Treasurer,County Treasurer,210,Tracy L Stonebraker,Republican,Yes,1,45
+2026 Primary Election,Carroll,Carroll,Adams,Precinct,Carroll County Sheriff,County Sheriff,220,Tony Liggett,Republican,Yes,1,29
+2026 Primary Election,Carroll,Carroll,Burlington,Precinct,Carroll County Sheriff,County Sheriff,220,Tony Liggett,Republican,Yes,1,225
+2026 Primary Election,Carroll,Carroll,Carrollton,Precinct,Carroll County Sheriff,County Sheriff,220,Tony Liggett,Republican,Yes,1,69
+2026 Primary Election,Carroll,Carroll,Clay,Precinct,Carroll County Sheriff,County Sheriff,220,Tony Liggett,Republican,Yes,1,77
+2026 Primary Election,Carroll,Carroll,Deercreek I,Precinct,Carroll County Sheriff,County Sheriff,220,Tony Liggett,Republican,Yes,1,172
+2026 Primary Election,Carroll,Carroll,Deercreek III,Precinct,Carroll County Sheriff,County Sheriff,220,Tony Liggett,Republican,Yes,1,111
+2026 Primary Election,Carroll,Carroll,Deercreek V,Precinct,Carroll County Sheriff,County Sheriff,220,Tony Liggett,Republican,Yes,1,78
+2026 Primary Election,Carroll,Carroll,Democrat,Precinct,Carroll County Sheriff,County Sheriff,220,Tony Liggett,Republican,Yes,1,95
+2026 Primary Election,Carroll,Carroll,Jackson,Precinct,Carroll County Sheriff,County Sheriff,220,Tony Liggett,Republican,Yes,1,127
+2026 Primary Election,Carroll,Carroll,Jefferson I,Precinct,Carroll County Sheriff,County Sheriff,220,Tony Liggett,Republican,Yes,1,95
+2026 Primary Election,Carroll,Carroll,Jefferson Ii,Precinct,Carroll County Sheriff,County Sheriff,220,Tony Liggett,Republican,Yes,1,94
+2026 Primary Election,Carroll,Carroll,Liberty,Precinct,Carroll County Sheriff,County Sheriff,220,Tony Liggett,Republican,Yes,1,42
+2026 Primary Election,Carroll,Carroll,Madison,Precinct,Carroll County Sheriff,County Sheriff,220,Tony Liggett,Republican,Yes,1,55
+2026 Primary Election,Carroll,Carroll,Monroe I,Precinct,Carroll County Sheriff,County Sheriff,220,Tony Liggett,Republican,Yes,1,90
+2026 Primary Election,Carroll,Carroll,Monroe Ii,Precinct,Carroll County Sheriff,County Sheriff,220,Tony Liggett,Republican,Yes,1,120
+2026 Primary Election,Carroll,Carroll,Rock Creek,Precinct,Carroll County Sheriff,County Sheriff,220,Tony Liggett,Republican,Yes,1,29
+2026 Primary Election,Carroll,Carroll,Tippecanoe I,Precinct,Carroll County Sheriff,County Sheriff,220,Tony Liggett,Republican,Yes,1,101
+2026 Primary Election,Carroll,Carroll,Tippecanoe Ii,Precinct,Carroll County Sheriff,County Sheriff,220,Tony Liggett,Republican,Yes,1,72
+2026 Primary Election,Carroll,Carroll,Washington,Precinct,Carroll County Sheriff,County Sheriff,220,Tony Liggett,Republican,Yes,1,46
+2026 Primary Election,Carroll,Carroll,Adams,Precinct,Carroll County Assessor,County Assessor,250,Lauren E Duff,Republican,Yes,1,30
+2026 Primary Election,Carroll,Carroll,Burlington,Precinct,Carroll County Assessor,County Assessor,250,Lauren E Duff,Republican,Yes,1,227
+2026 Primary Election,Carroll,Carroll,Carrollton,Precinct,Carroll County Assessor,County Assessor,250,Lauren E Duff,Republican,Yes,1,70
+2026 Primary Election,Carroll,Carroll,Clay,Precinct,Carroll County Assessor,County Assessor,250,Lauren E Duff,Republican,Yes,1,75
+2026 Primary Election,Carroll,Carroll,Deercreek I,Precinct,Carroll County Assessor,County Assessor,250,Lauren E Duff,Republican,Yes,1,166
+2026 Primary Election,Carroll,Carroll,Deercreek III,Precinct,Carroll County Assessor,County Assessor,250,Lauren E Duff,Republican,Yes,1,104
+2026 Primary Election,Carroll,Carroll,Deercreek V,Precinct,Carroll County Assessor,County Assessor,250,Lauren E Duff,Republican,Yes,1,82
+2026 Primary Election,Carroll,Carroll,Democrat,Precinct,Carroll County Assessor,County Assessor,250,Lauren E Duff,Republican,Yes,1,95
+2026 Primary Election,Carroll,Carroll,Jackson,Precinct,Carroll County Assessor,County Assessor,250,Lauren E Duff,Republican,Yes,1,132
+2026 Primary Election,Carroll,Carroll,Jefferson I,Precinct,Carroll County Assessor,County Assessor,250,Lauren E Duff,Republican,Yes,1,95
+2026 Primary Election,Carroll,Carroll,Jefferson Ii,Precinct,Carroll County Assessor,County Assessor,250,Lauren E Duff,Republican,Yes,1,96
+2026 Primary Election,Carroll,Carroll,Liberty,Precinct,Carroll County Assessor,County Assessor,250,Lauren E Duff,Republican,Yes,1,46
+2026 Primary Election,Carroll,Carroll,Madison,Precinct,Carroll County Assessor,County Assessor,250,Lauren E Duff,Republican,Yes,1,55
+2026 Primary Election,Carroll,Carroll,Monroe I,Precinct,Carroll County Assessor,County Assessor,250,Lauren E Duff,Republican,Yes,1,92
+2026 Primary Election,Carroll,Carroll,Monroe Ii,Precinct,Carroll County Assessor,County Assessor,250,Lauren E Duff,Republican,Yes,1,118
+2026 Primary Election,Carroll,Carroll,Rock Creek,Precinct,Carroll County Assessor,County Assessor,250,Lauren E Duff,Republican,Yes,1,30
+2026 Primary Election,Carroll,Carroll,Tippecanoe I,Precinct,Carroll County Assessor,County Assessor,250,Lauren E Duff,Republican,Yes,1,100
+2026 Primary Election,Carroll,Carroll,Tippecanoe Ii,Precinct,Carroll County Assessor,County Assessor,250,Lauren E Duff,Republican,Yes,1,76
+2026 Primary Election,Carroll,Carroll,Washington,Precinct,Carroll County Assessor,County Assessor,250,Lauren E Duff,Republican,Yes,1,45
+2026 Primary Election,Carroll,Carroll,Adams,Precinct,"Carroll County Commissioner, District 1",County Commissioner,260,Loren T Hylton,Republican,Yes,1,18
+2026 Primary Election,Carroll,Carroll,Adams,Precinct,"Carroll County Commissioner, District 1",County Commissioner,260,Tracy J Martin,Republican,No,1,16
+2026 Primary Election,Carroll,Carroll,Burlington,Precinct,"Carroll County Commissioner, District 1",County Commissioner,260,Loren T Hylton,Republican,Yes,1,129
+2026 Primary Election,Carroll,Carroll,Burlington,Precinct,"Carroll County Commissioner, District 1",County Commissioner,260,Tracy J Martin,Republican,No,1,101
+2026 Primary Election,Carroll,Carroll,Carrollton,Precinct,"Carroll County Commissioner, District 1",County Commissioner,260,Loren T Hylton,Republican,Yes,1,46
+2026 Primary Election,Carroll,Carroll,Carrollton,Precinct,"Carroll County Commissioner, District 1",County Commissioner,260,Tracy J Martin,Republican,No,1,32
+2026 Primary Election,Carroll,Carroll,Clay,Precinct,"Carroll County Commissioner, District 1",County Commissioner,260,Loren T Hylton,Republican,Yes,1,34
+2026 Primary Election,Carroll,Carroll,Clay,Precinct,"Carroll County Commissioner, District 1",County Commissioner,260,Tracy J Martin,Republican,No,1,48
+2026 Primary Election,Carroll,Carroll,Deercreek I,Precinct,"Carroll County Commissioner, District 1",County Commissioner,260,Loren T Hylton,Republican,Yes,1,82
+2026 Primary Election,Carroll,Carroll,Deercreek I,Precinct,"Carroll County Commissioner, District 1",County Commissioner,260,Tracy J Martin,Republican,No,1,97
+2026 Primary Election,Carroll,Carroll,Deercreek III,Precinct,"Carroll County Commissioner, District 1",County Commissioner,260,Loren T Hylton,Republican,Yes,1,68
+2026 Primary Election,Carroll,Carroll,Deercreek III,Precinct,"Carroll County Commissioner, District 1",County Commissioner,260,Tracy J Martin,Republican,No,1,51
+2026 Primary Election,Carroll,Carroll,Deercreek V,Precinct,"Carroll County Commissioner, District 1",County Commissioner,260,Loren T Hylton,Republican,Yes,1,45
+2026 Primary Election,Carroll,Carroll,Deercreek V,Precinct,"Carroll County Commissioner, District 1",County Commissioner,260,Tracy J Martin,Republican,No,1,46
+2026 Primary Election,Carroll,Carroll,Democrat,Precinct,"Carroll County Commissioner, District 1",County Commissioner,260,Loren T Hylton,Republican,Yes,1,70
+2026 Primary Election,Carroll,Carroll,Democrat,Precinct,"Carroll County Commissioner, District 1",County Commissioner,260,Tracy J Martin,Republican,No,1,33
+2026 Primary Election,Carroll,Carroll,Jackson,Precinct,"Carroll County Commissioner, District 1",County Commissioner,260,Loren T Hylton,Republican,Yes,1,85
+2026 Primary Election,Carroll,Carroll,Jackson,Precinct,"Carroll County Commissioner, District 1",County Commissioner,260,Tracy J Martin,Republican,No,1,55
+2026 Primary Election,Carroll,Carroll,Jefferson I,Precinct,"Carroll County Commissioner, District 1",County Commissioner,260,Loren T Hylton,Republican,Yes,1,36
+2026 Primary Election,Carroll,Carroll,Jefferson I,Precinct,"Carroll County Commissioner, District 1",County Commissioner,260,Tracy J Martin,Republican,No,1,59
+2026 Primary Election,Carroll,Carroll,Jefferson Ii,Precinct,"Carroll County Commissioner, District 1",County Commissioner,260,Loren T Hylton,Republican,Yes,1,32
+2026 Primary Election,Carroll,Carroll,Jefferson Ii,Precinct,"Carroll County Commissioner, District 1",County Commissioner,260,Tracy J Martin,Republican,No,1,70
+2026 Primary Election,Carroll,Carroll,Liberty,Precinct,"Carroll County Commissioner, District 1",County Commissioner,260,Loren T Hylton,Republican,Yes,1,28
+2026 Primary Election,Carroll,Carroll,Liberty,Precinct,"Carroll County Commissioner, District 1",County Commissioner,260,Tracy J Martin,Republican,No,1,22
+2026 Primary Election,Carroll,Carroll,Madison,Precinct,"Carroll County Commissioner, District 1",County Commissioner,260,Loren T Hylton,Republican,Yes,1,30
+2026 Primary Election,Carroll,Carroll,Madison,Precinct,"Carroll County Commissioner, District 1",County Commissioner,260,Tracy J Martin,Republican,No,1,26
+2026 Primary Election,Carroll,Carroll,Monroe I,Precinct,"Carroll County Commissioner, District 1",County Commissioner,260,Loren T Hylton,Republican,Yes,1,56
+2026 Primary Election,Carroll,Carroll,Monroe I,Precinct,"Carroll County Commissioner, District 1",County Commissioner,260,Tracy J Martin,Republican,No,1,41
+2026 Primary Election,Carroll,Carroll,Monroe Ii,Precinct,"Carroll County Commissioner, District 1",County Commissioner,260,Loren T Hylton,Republican,Yes,1,83
+2026 Primary Election,Carroll,Carroll,Monroe Ii,Precinct,"Carroll County Commissioner, District 1",County Commissioner,260,Tracy J Martin,Republican,No,1,52
+2026 Primary Election,Carroll,Carroll,Rock Creek,Precinct,"Carroll County Commissioner, District 1",County Commissioner,260,Loren T Hylton,Republican,Yes,1,16
+2026 Primary Election,Carroll,Carroll,Rock Creek,Precinct,"Carroll County Commissioner, District 1",County Commissioner,260,Tracy J Martin,Republican,No,1,21
+2026 Primary Election,Carroll,Carroll,Tippecanoe I,Precinct,"Carroll County Commissioner, District 1",County Commissioner,260,Loren T Hylton,Republican,Yes,1,52
+2026 Primary Election,Carroll,Carroll,Tippecanoe I,Precinct,"Carroll County Commissioner, District 1",County Commissioner,260,Tracy J Martin,Republican,No,1,61
+2026 Primary Election,Carroll,Carroll,Tippecanoe Ii,Precinct,"Carroll County Commissioner, District 1",County Commissioner,260,Loren T Hylton,Republican,Yes,1,37
+2026 Primary Election,Carroll,Carroll,Tippecanoe Ii,Precinct,"Carroll County Commissioner, District 1",County Commissioner,260,Tracy J Martin,Republican,No,1,46
+2026 Primary Election,Carroll,Carroll,Washington,Precinct,"Carroll County Commissioner, District 1",County Commissioner,260,Loren T Hylton,Republican,Yes,1,42
+2026 Primary Election,Carroll,Carroll,Washington,Precinct,"Carroll County Commissioner, District 1",County Commissioner,260,Tracy J Martin,Republican,No,1,14
+2026 Primary Election,1,Carroll,Adams,Precinct,"Carroll County Council, District 1",County Council Member,270,Jack Begley,Republican,Yes,1,27
+2026 Primary Election,1,Carroll,Jefferson I,Precinct,"Carroll County Council, District 1",County Council Member,270,Jack Begley,Republican,Yes,1,90
+2026 Primary Election,1,Carroll,Jefferson Ii,Precinct,"Carroll County Council, District 1",County Council Member,270,Jack Begley,Republican,Yes,1,91
+2026 Primary Election,1,Carroll,Tippecanoe I,Precinct,"Carroll County Council, District 1",County Council Member,270,Jack Begley,Republican,Yes,1,96
+2026 Primary Election,1,Carroll,Tippecanoe Ii,Precinct,"Carroll County Council, District 1",County Council Member,270,Jack Begley,Republican,Yes,1,71
+2026 Primary Election,2,Carroll,Burlington,Precinct,"Carroll County Council, District 2",County Council Member,270,Brady Wiles,Republican,Yes,1,181
+2026 Primary Election,2,Carroll,Burlington,Precinct,"Carroll County Council, District 2",County Council Member,270,Michael Williams,Republican,No,1,68
+2026 Primary Election,2,Carroll,Carrollton,Precinct,"Carroll County Council, District 2",County Council Member,270,Brady Wiles,Republican,Yes,1,54
+2026 Primary Election,2,Carroll,Carrollton,Precinct,"Carroll County Council, District 2",County Council Member,270,Michael Williams,Republican,No,1,26
+2026 Primary Election,2,Carroll,Jackson,Precinct,"Carroll County Council, District 2",County Council Member,270,Brady Wiles,Republican,Yes,1,105
+2026 Primary Election,2,Carroll,Jackson,Precinct,"Carroll County Council, District 2",County Council Member,270,Michael Williams,Republican,No,1,34
+2026 Primary Election,2,Carroll,Liberty,Precinct,"Carroll County Council, District 2",County Council Member,270,Brady Wiles,Republican,Yes,1,30
+2026 Primary Election,2,Carroll,Liberty,Precinct,"Carroll County Council, District 2",County Council Member,270,Michael Williams,Republican,No,1,16
+2026 Primary Election,2,Carroll,Rock Creek,Precinct,"Carroll County Council, District 2",County Council Member,270,Brady Wiles,Republican,Yes,1,24
+2026 Primary Election,2,Carroll,Rock Creek,Precinct,"Carroll County Council, District 2",County Council Member,270,Michael Williams,Republican,No,1,12
+2026 Primary Election,2,Carroll,Washington,Precinct,"Carroll County Council, District 2",County Council Member,270,Brady Wiles,Republican,Yes,1,39
+2026 Primary Election,2,Carroll,Washington,Precinct,"Carroll County Council, District 2",County Council Member,270,Michael Williams,Republican,No,1,14
+2026 Primary Election,3,Carroll,Clay,Precinct,"Carroll County Council, District 3",County Council Member,270,Taylor Fife,Republican,Yes,1,76
+2026 Primary Election,3,Carroll,Democrat,Precinct,"Carroll County Council, District 3",County Council Member,270,Taylor Fife,Republican,Yes,1,95
+2026 Primary Election,3,Carroll,Monroe I,Precinct,"Carroll County Council, District 3",County Council Member,270,Taylor Fife,Republican,Yes,1,98
+2026 Primary Election,3,Carroll,Monroe Ii,Precinct,"Carroll County Council, District 3",County Council Member,270,Taylor Fife,Republican,Yes,1,125
+2026 Primary Election,4,Carroll,Deercreek I,Precinct,"Carroll County Council, District 4",County Council Member,270,John Michael Beale,Republican,Yes,1,136
+2026 Primary Election,4,Carroll,Deercreek I,Precinct,"Carroll County Council, District 4",County Council Member,270,Paul Rider,Republican,No,1,53
+2026 Primary Election,4,Carroll,Deercreek III,Precinct,"Carroll County Council, District 4",County Council Member,270,John Michael Beale,Republican,Yes,1,88
+2026 Primary Election,4,Carroll,Deercreek III,Precinct,"Carroll County Council, District 4",County Council Member,270,Paul Rider,Republican,No,1,30
+2026 Primary Election,4,Carroll,Deercreek V,Precinct,"Carroll County Council, District 4",County Council Member,270,John Michael Beale,Republican,Yes,1,57
+2026 Primary Election,4,Carroll,Deercreek V,Precinct,"Carroll County Council, District 4",County Council Member,270,Paul Rider,Republican,No,1,35
+2026 Primary Election,4,Carroll,Madison,Precinct,"Carroll County Council, District 4",County Council Member,270,John Michael Beale,Republican,Yes,1,42
+2026 Primary Election,4,Carroll,Madison,Precinct,"Carroll County Council, District 4",County Council Member,270,Paul Rider,Republican,No,1,15
+2026 Primary Election,Burlington,Carroll,Burlington,Precinct,"Burlington Township Trustee, Carroll County",Township Trustee,290,Alan D Jackson,Democratic,Yes,1,48
+2026 Primary Election,Carrollton,Carroll,Carrollton,Precinct,"Carrollton Township Trustee, Carroll County",Township Trustee,290,Penny J Titus,Republican,Yes,1,72
+2026 Primary Election,Democrat,Carroll,Democrat,Precinct,"Democrat Township Trustee, Carroll County",Township Trustee,290,Ross Brown,Republican,Yes,1,86
+2026 Primary Election,Jackson,Carroll,Jackson,Precinct,"Jackson Township Trustee, Carroll County",Township Trustee,290,Deborah Deb Foreman,Republican,Yes,1,138
+2026 Primary Election,Jefferson,Carroll,Jefferson I,Precinct,"Jefferson Township Trustee, Carroll County",Township Trustee,290,Jamie Paul Rough,Republican,Yes,1,88
+2026 Primary Election,Jefferson,Carroll,Jefferson Ii,Precinct,"Jefferson Township Trustee, Carroll County",Township Trustee,290,Jamie Paul Rough,Republican,Yes,1,87
+2026 Primary Election,Liberty,Carroll,Liberty,Precinct,"Liberty Township Trustee, Carroll County",Township Trustee,290,Kathy A Justice,Republican,Yes,1,45
+2026 Primary Election,Monroe,Carroll,Monroe I,Precinct,"Monroe Township Trustee, Carroll County",Township Trustee,290,Sarah Hanaway,Republican,Yes,1,100
+2026 Primary Election,Monroe,Carroll,Monroe Ii,Precinct,"Monroe Township Trustee, Carroll County",Township Trustee,290,Sarah Hanaway,Republican,Yes,1,124
+2026 Primary Election,Rock Creek,Carroll,Rock Creek,Precinct,"Rock Creek Township Trustee, Carroll County",Township Trustee,290,Kathy Zink,Republican,Yes,1,36
+2026 Primary Election,Tri-Township,Carroll,Deercreek I,Precinct,"Tri-Township Township Trustee, Carroll County",Township Trustee,290,Morgan A Minnicus Anderson,Republican,Yes,1,171
+2026 Primary Election,Tri-Township,Carroll,Deercreek III,Precinct,"Tri-Township Township Trustee, Carroll County",Township Trustee,290,Morgan A Minnicus Anderson,Republican,Yes,1,102
+2026 Primary Election,Tri-Township,Carroll,Deercreek V,Precinct,"Tri-Township Township Trustee, Carroll County",Township Trustee,290,Morgan A Minnicus Anderson,Republican,Yes,1,82
+2026 Primary Election,Tri-Township,Carroll,Madison,Precinct,"Tri-Township Township Trustee, Carroll County",Township Trustee,290,Morgan A Minnicus Anderson,Republican,Yes,1,54
+2026 Primary Election,Tri-Township,Carroll,Tippecanoe I,Precinct,"Tri-Township Township Trustee, Carroll County",Township Trustee,290,Morgan A Minnicus Anderson,Republican,Yes,1,98
+2026 Primary Election,Tri-Township,Carroll,Tippecanoe Ii,Precinct,"Tri-Township Township Trustee, Carroll County",Township Trustee,290,Morgan A Minnicus Anderson,Republican,Yes,1,72
+2026 Primary Election,Washington,Carroll,Washington,Precinct,"Washington Township Trustee, Carroll County",Township Trustee,290,Emily A Meek,Republican,Yes,1,51
+2026 Primary Election,Burlington,Carroll,Burlington,Precinct,"Burlington Township Board Member, Carroll County",Township Board Member,300,Brad Moore,Republican,Yes,3,192
+2026 Primary Election,Burlington,Carroll,Burlington,Precinct,"Burlington Township Board Member, Carroll County",Township Board Member,300,Joe Bill Northcutt,Republican,Yes,3,189
+2026 Primary Election,Burlington,Carroll,Burlington,Precinct,"Burlington Township Board Member, Carroll County",Township Board Member,300,Lance Alter,Republican,Yes,3,196
+2026 Primary Election,Carrollton,Carroll,Carrollton,Precinct,"Carrollton Township Board Member, Carroll County",Township Board Member,300,Renee Randolph,Republican,No,3,44
+2026 Primary Election,Carrollton,Carroll,Carrollton,Precinct,"Carrollton Township Board Member, Carroll County",Township Board Member,300,Richard Stout,Republican,Yes,3,54
+2026 Primary Election,Carrollton,Carroll,Carrollton,Precinct,"Carrollton Township Board Member, Carroll County",Township Board Member,300,Stephen Lee Mcdaniel,Republican,No,3,44
+2026 Primary Election,Carrollton,Carroll,Carrollton,Precinct,"Carrollton Township Board Member, Carroll County",Township Board Member,300,Steve May,Republican,Yes,3,65
+2026 Primary Election,Clay,Carroll,Clay,Precinct,"Clay Township Board Member, Carroll County",Township Board Member,300,Jerry Frey,Republican,Yes,3,74
+2026 Primary Election,Jackson,Carroll,Jackson,Precinct,"Jackson Township Board Member, Carroll County",Township Board Member,300,Jill Moudy,Republican,Yes,3,123
+2026 Primary Election,Jackson,Carroll,Jackson,Precinct,"Jackson Township Board Member, Carroll County",Township Board Member,300,Lisa Ringer,Republican,Yes,3,124
+2026 Primary Election,Jackson,Carroll,Jackson,Precinct,"Jackson Township Board Member, Carroll County",Township Board Member,300,Marlene Gail Frye,Republican,Yes,3,117
+2026 Primary Election,Jefferson,Carroll,Jefferson I,Precinct,"Jefferson Township Board Member, Carroll County",Township Board Member,300,Jane L Rehwinkel,Republican,Yes,3,65
+2026 Primary Election,Jefferson,Carroll,Jefferson I,Precinct,"Jefferson Township Board Member, Carroll County",Township Board Member,300,Ronald Felz,Republican,Yes,3,73
+2026 Primary Election,Jefferson,Carroll,Jefferson I,Precinct,"Jefferson Township Board Member, Carroll County",Township Board Member,300,Vicki Criswell,Republican,Yes,3,82
+2026 Primary Election,Jefferson,Carroll,Jefferson Ii,Precinct,"Jefferson Township Board Member, Carroll County",Township Board Member,300,Jane L Rehwinkel,Republican,Yes,3,67
+2026 Primary Election,Jefferson,Carroll,Jefferson Ii,Precinct,"Jefferson Township Board Member, Carroll County",Township Board Member,300,Ronald Felz,Republican,Yes,3,83
+2026 Primary Election,Jefferson,Carroll,Jefferson Ii,Precinct,"Jefferson Township Board Member, Carroll County",Township Board Member,300,Vicki Criswell,Republican,Yes,3,84
+2026 Primary Election,Liberty,Carroll,Liberty,Precinct,"Liberty Township Board Member, Carroll County",Township Board Member,300,Aaron Goodman,Republican,No,3,21
+2026 Primary Election,Liberty,Carroll,Liberty,Precinct,"Liberty Township Board Member, Carroll County",Township Board Member,300,Joseph Martin,Republican,Yes,3,38
+2026 Primary Election,Liberty,Carroll,Liberty,Precinct,"Liberty Township Board Member, Carroll County",Township Board Member,300,Karlee Sparks,Republican,Yes,3,41
+2026 Primary Election,Liberty,Carroll,Liberty,Precinct,"Liberty Township Board Member, Carroll County",Township Board Member,300,Kathleen Shoemaker,Republican,Yes,3,30
+2026 Primary Election,Monroe,Carroll,Monroe I,Precinct,"Monroe Township Board Member, Carroll County",Township Board Member,300,Judy Ayres,Republican,Yes,3,77
+2026 Primary Election,Monroe,Carroll,Monroe I,Precinct,"Monroe Township Board Member, Carroll County",Township Board Member,300,Scott Sisson,Republican,Yes,3,101
+2026 Primary Election,Monroe,Carroll,Monroe I,Precinct,"Monroe Township Board Member, Carroll County",Township Board Member,300,Tina Albaugh,Republican,Yes,3,87
+2026 Primary Election,Monroe,Carroll,Monroe Ii,Precinct,"Monroe Township Board Member, Carroll County",Township Board Member,300,Judy Ayres,Republican,Yes,3,96
+2026 Primary Election,Monroe,Carroll,Monroe Ii,Precinct,"Monroe Township Board Member, Carroll County",Township Board Member,300,Scott Sisson,Republican,Yes,3,129
+2026 Primary Election,Monroe,Carroll,Monroe Ii,Precinct,"Monroe Township Board Member, Carroll County",Township Board Member,300,Tina Albaugh,Republican,Yes,3,103
+2026 Primary Election,Rock Creek,Carroll,Rock Creek,Precinct,"Rock Creek Township Board Member, Carroll County",Township Board Member,300,Larry L Leach,Republican,Yes,3,32
+2026 Primary Election,Tri-Township,Carroll,Deercreek I,Precinct,"Tri-Township Township Board Member, Carroll County",Township Board Member,300,Anne Edwards,Republican,No,3,27
+2026 Primary Election,Tri-Township,Carroll,Deercreek I,Precinct,"Tri-Township Township Board Member, Carroll County",Township Board Member,300,Danny Lepage,Republican,No,3,0
+2026 Primary Election,Tri-Township,Carroll,Deercreek I,Precinct,"Tri-Township Township Board Member, Carroll County",Township Board Member,300,Kevin Gaskill,Republican,Yes,3,46
+2026 Primary Election,Tri-Township,Carroll,Deercreek I,Precinct,"Tri-Township Township Board Member, Carroll County",Township Board Member,300,Marcia Jura,Republican,Yes,3,0
+2026 Primary Election,Tri-Township,Carroll,Deercreek I,Precinct,"Tri-Township Township Board Member, Carroll County",Township Board Member,300,Peggy Minnicus,Republican,Yes,3,110
+2026 Primary Election,Tri-Township,Carroll,Deercreek III,Precinct,"Tri-Township Township Board Member, Carroll County",Township Board Member,300,Anne Edwards,Republican,No,3,24
+2026 Primary Election,Tri-Township,Carroll,Deercreek III,Precinct,"Tri-Township Township Board Member, Carroll County",Township Board Member,300,Danny Lepage,Republican,No,3,0
+2026 Primary Election,Tri-Township,Carroll,Deercreek III,Precinct,"Tri-Township Township Board Member, Carroll County",Township Board Member,300,Kevin Gaskill,Republican,Yes,3,27
+2026 Primary Election,Tri-Township,Carroll,Deercreek III,Precinct,"Tri-Township Township Board Member, Carroll County",Township Board Member,300,Marcia Jura,Republican,Yes,3,0
+2026 Primary Election,Tri-Township,Carroll,Deercreek III,Precinct,"Tri-Township Township Board Member, Carroll County",Township Board Member,300,Peggy Minnicus,Republican,Yes,3,64
+2026 Primary Election,Tri-Township,Carroll,Deercreek V,Precinct,"Tri-Township Township Board Member, Carroll County",Township Board Member,300,Anne Edwards,Republican,No,3,20
+2026 Primary Election,Tri-Township,Carroll,Deercreek V,Precinct,"Tri-Township Township Board Member, Carroll County",Township Board Member,300,Danny Lepage,Republican,No,3,0
+2026 Primary Election,Tri-Township,Carroll,Deercreek V,Precinct,"Tri-Township Township Board Member, Carroll County",Township Board Member,300,Kevin Gaskill,Republican,Yes,3,37
+2026 Primary Election,Tri-Township,Carroll,Deercreek V,Precinct,"Tri-Township Township Board Member, Carroll County",Township Board Member,300,Marcia Jura,Republican,Yes,3,0
+2026 Primary Election,Tri-Township,Carroll,Deercreek V,Precinct,"Tri-Township Township Board Member, Carroll County",Township Board Member,300,Peggy Minnicus,Republican,Yes,3,37
+2026 Primary Election,Tri-Township,Carroll,Madison,Precinct,"Tri-Township Township Board Member, Carroll County",Township Board Member,300,Anne Edwards,Republican,No,3,0
+2026 Primary Election,Tri-Township,Carroll,Madison,Precinct,"Tri-Township Township Board Member, Carroll County",Township Board Member,300,Danny Lepage,Republican,No,3,57
+2026 Primary Election,Tri-Township,Carroll,Madison,Precinct,"Tri-Township Township Board Member, Carroll County",Township Board Member,300,Kevin Gaskill,Republican,Yes,3,0
+2026 Primary Election,Tri-Township,Carroll,Madison,Precinct,"Tri-Township Township Board Member, Carroll County",Township Board Member,300,Marcia Jura,Republican,Yes,3,0
+2026 Primary Election,Tri-Township,Carroll,Madison,Precinct,"Tri-Township Township Board Member, Carroll County",Township Board Member,300,Peggy Minnicus,Republican,Yes,3,0
+2026 Primary Election,Tri-Township,Carroll,Tippecanoe I,Precinct,"Tri-Township Township Board Member, Carroll County",Township Board Member,300,Anne Edwards,Republican,No,3,0
+2026 Primary Election,Tri-Township,Carroll,Tippecanoe I,Precinct,"Tri-Township Township Board Member, Carroll County",Township Board Member,300,Danny Lepage,Republican,No,3,0
+2026 Primary Election,Tri-Township,Carroll,Tippecanoe I,Precinct,"Tri-Township Township Board Member, Carroll County",Township Board Member,300,Kevin Gaskill,Republican,Yes,3,0
+2026 Primary Election,Tri-Township,Carroll,Tippecanoe I,Precinct,"Tri-Township Township Board Member, Carroll County",Township Board Member,300,Marcia Jura,Republican,Yes,3,98
+2026 Primary Election,Tri-Township,Carroll,Tippecanoe I,Precinct,"Tri-Township Township Board Member, Carroll County",Township Board Member,300,Peggy Minnicus,Republican,Yes,3,0
+2026 Primary Election,Tri-Township,Carroll,Tippecanoe Ii,Precinct,"Tri-Township Township Board Member, Carroll County",Township Board Member,300,Anne Edwards,Republican,No,3,0
+2026 Primary Election,Tri-Township,Carroll,Tippecanoe Ii,Precinct,"Tri-Township Township Board Member, Carroll County",Township Board Member,300,Danny Lepage,Republican,No,3,0
+2026 Primary Election,Tri-Township,Carroll,Tippecanoe Ii,Precinct,"Tri-Township Township Board Member, Carroll County",Township Board Member,300,Kevin Gaskill,Republican,Yes,3,0
+2026 Primary Election,Tri-Township,Carroll,Tippecanoe Ii,Precinct,"Tri-Township Township Board Member, Carroll County",Township Board Member,300,Marcia Jura,Republican,Yes,3,69
+2026 Primary Election,Tri-Township,Carroll,Tippecanoe Ii,Precinct,"Tri-Township Township Board Member, Carroll County",Township Board Member,300,Peggy Minnicus,Republican,Yes,3,0
+2026 Primary Election,Washington,Carroll,Washington,Precinct,"Washington Township Board Member, Carroll County",Township Board Member,300,Gail Moffitt,Republican,Yes,3,44
+2026 Primary Election,Washington,Carroll,Washington,Precinct,"Washington Township Board Member, Carroll County",Township Board Member,300,Joseph Mylet,Democratic,Yes,3,13
+2026 Primary Election,Washington,Carroll,Washington,Precinct,"Washington Township Board Member, Carroll County",Township Board Member,300,Patrick O'donnell,Republican,Yes,3,40
+2026 Primary Election,Flora,Carroll,Monroe I,Precinct,"Flora Town Council, At Large (2 Seats)",Town Council Member,390,Darrell Yoder,Republican,Yes,2,56
+2026 Primary Election,Flora,Carroll,Monroe I,Precinct,"Flora Town Council, At Large (2 Seats)",Town Council Member,390,Robert Rob Kauffman,Republican,Yes,2,48
+2026 Primary Election,Flora,Carroll,Monroe Ii,Precinct,"Flora Town Council, At Large (2 Seats)",Town Council Member,390,Darrell Yoder,Republican,Yes,2,94
+2026 Primary Election,Flora,Carroll,Monroe Ii,Precinct,"Flora Town Council, At Large (2 Seats)",Town Council Member,390,Robert Rob Kauffman,Republican,Yes,2,84
+2026 Primary Election,Carroll,Carroll,Adams,Precinct,Carroll County Democratic Convention Delegate,Convention Delegate,550,"James L Wells, Jr",Democratic,Yes,3,8
+2026 Primary Election,Carroll,Carroll,Adams,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Albert J Heber,Republican,No,8,20
+2026 Primary Election,Carroll,Carroll,Adams,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Dale R Seward,Republican,Yes,8,18
+2026 Primary Election,Carroll,Carroll,Adams,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Jacob Jake Adams,Republican,Yes,8,21
+2026 Primary Election,Carroll,Carroll,Adams,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Jeffrey C Rider,Republican,Yes,8,14
+2026 Primary Election,Carroll,Carroll,Adams,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,John Denmark,Republican,Yes,8,13
+2026 Primary Election,Carroll,Carroll,Adams,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Kevin Gaskill,Republican,Yes,8,16
+2026 Primary Election,Carroll,Carroll,Adams,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Mark Hufford,Republican,Yes,8,20
+2026 Primary Election,Carroll,Carroll,Adams,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Patricia Cole,Republican,No,8,13
+2026 Primary Election,Carroll,Carroll,Adams,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Sarah Hanaway,Republican,Yes,8,22
+2026 Primary Election,Carroll,Carroll,Adams,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Sharon Milburn,Republican,Yes,8,17
+2026 Primary Election,Carroll,Carroll,Burlington,Precinct,Carroll County Democratic Convention Delegate,Convention Delegate,550,"James L Wells, Jr",Democratic,Yes,3,43
+2026 Primary Election,Carroll,Carroll,Burlington,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Albert J Heber,Republican,No,8,96
+2026 Primary Election,Carroll,Carroll,Burlington,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Dale R Seward,Republican,Yes,8,163
+2026 Primary Election,Carroll,Carroll,Burlington,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Jacob Jake Adams,Republican,Yes,8,151
+2026 Primary Election,Carroll,Carroll,Burlington,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Jeffrey C Rider,Republican,Yes,8,109
+2026 Primary Election,Carroll,Carroll,Burlington,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,John Denmark,Republican,Yes,8,114
+2026 Primary Election,Carroll,Carroll,Burlington,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Kevin Gaskill,Republican,Yes,8,117
+2026 Primary Election,Carroll,Carroll,Burlington,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Mark Hufford,Republican,Yes,8,166
+2026 Primary Election,Carroll,Carroll,Burlington,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Patricia Cole,Republican,No,8,117
+2026 Primary Election,Carroll,Carroll,Burlington,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Sarah Hanaway,Republican,Yes,8,154
+2026 Primary Election,Carroll,Carroll,Burlington,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Sharon Milburn,Republican,Yes,8,146
+2026 Primary Election,Carroll,Carroll,Carrollton,Precinct,Carroll County Democratic Convention Delegate,Convention Delegate,550,"James L Wells, Jr",Democratic,Yes,3,6
+2026 Primary Election,Carroll,Carroll,Carrollton,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Albert J Heber,Republican,No,8,34
+2026 Primary Election,Carroll,Carroll,Carrollton,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Dale R Seward,Republican,Yes,8,56
+2026 Primary Election,Carroll,Carroll,Carrollton,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Jacob Jake Adams,Republican,Yes,8,54
+2026 Primary Election,Carroll,Carroll,Carrollton,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Jeffrey C Rider,Republican,Yes,8,37
+2026 Primary Election,Carroll,Carroll,Carrollton,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,John Denmark,Republican,Yes,8,34
+2026 Primary Election,Carroll,Carroll,Carrollton,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Kevin Gaskill,Republican,Yes,8,31
+2026 Primary Election,Carroll,Carroll,Carrollton,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Mark Hufford,Republican,Yes,8,48
+2026 Primary Election,Carroll,Carroll,Carrollton,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Patricia Cole,Republican,No,8,30
+2026 Primary Election,Carroll,Carroll,Carrollton,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Sarah Hanaway,Republican,Yes,8,61
+2026 Primary Election,Carroll,Carroll,Carrollton,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Sharon Milburn,Republican,Yes,8,53
+2026 Primary Election,Carroll,Carroll,Clay,Precinct,Carroll County Democratic Convention Delegate,Convention Delegate,550,"James L Wells, Jr",Democratic,Yes,3,18
+2026 Primary Election,Carroll,Carroll,Clay,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Albert J Heber,Republican,No,8,34
+2026 Primary Election,Carroll,Carroll,Clay,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Dale R Seward,Republican,Yes,8,51
+2026 Primary Election,Carroll,Carroll,Clay,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Jacob Jake Adams,Republican,Yes,8,48
+2026 Primary Election,Carroll,Carroll,Clay,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Jeffrey C Rider,Republican,Yes,8,48
+2026 Primary Election,Carroll,Carroll,Clay,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,John Denmark,Republican,Yes,8,41
+2026 Primary Election,Carroll,Carroll,Clay,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Kevin Gaskill,Republican,Yes,8,46
+2026 Primary Election,Carroll,Carroll,Clay,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Mark Hufford,Republican,Yes,8,65
+2026 Primary Election,Carroll,Carroll,Clay,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Patricia Cole,Republican,No,8,43
+2026 Primary Election,Carroll,Carroll,Clay,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Sarah Hanaway,Republican,Yes,8,49
+2026 Primary Election,Carroll,Carroll,Clay,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Sharon Milburn,Republican,Yes,8,46
+2026 Primary Election,Carroll,Carroll,Deercreek I,Precinct,Carroll County Democratic Convention Delegate,Convention Delegate,550,"James L Wells, Jr",Democratic,Yes,3,24
+2026 Primary Election,Carroll,Carroll,Deercreek I,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Albert J Heber,Republican,No,8,103
+2026 Primary Election,Carroll,Carroll,Deercreek I,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Dale R Seward,Republican,Yes,8,100
+2026 Primary Election,Carroll,Carroll,Deercreek I,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Jacob Jake Adams,Republican,Yes,8,118
+2026 Primary Election,Carroll,Carroll,Deercreek I,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Jeffrey C Rider,Republican,Yes,8,92
+2026 Primary Election,Carroll,Carroll,Deercreek I,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,John Denmark,Republican,Yes,8,97
+2026 Primary Election,Carroll,Carroll,Deercreek I,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Kevin Gaskill,Republican,Yes,8,98
+2026 Primary Election,Carroll,Carroll,Deercreek I,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Mark Hufford,Republican,Yes,8,131
+2026 Primary Election,Carroll,Carroll,Deercreek I,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Patricia Cole,Republican,No,8,77
+2026 Primary Election,Carroll,Carroll,Deercreek I,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Sarah Hanaway,Republican,Yes,8,122
+2026 Primary Election,Carroll,Carroll,Deercreek I,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Sharon Milburn,Republican,Yes,8,102
+2026 Primary Election,Carroll,Carroll,Deercreek III,Precinct,Carroll County Democratic Convention Delegate,Convention Delegate,550,"James L Wells, Jr",Democratic,Yes,3,33
+2026 Primary Election,Carroll,Carroll,Deercreek III,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Albert J Heber,Republican,No,8,56
+2026 Primary Election,Carroll,Carroll,Deercreek III,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Dale R Seward,Republican,Yes,8,70
+2026 Primary Election,Carroll,Carroll,Deercreek III,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Jacob Jake Adams,Republican,Yes,8,74
+2026 Primary Election,Carroll,Carroll,Deercreek III,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Jeffrey C Rider,Republican,Yes,8,61
+2026 Primary Election,Carroll,Carroll,Deercreek III,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,John Denmark,Republican,Yes,8,52
+2026 Primary Election,Carroll,Carroll,Deercreek III,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Kevin Gaskill,Republican,Yes,8,60
+2026 Primary Election,Carroll,Carroll,Deercreek III,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Mark Hufford,Republican,Yes,8,77
+2026 Primary Election,Carroll,Carroll,Deercreek III,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Patricia Cole,Republican,No,8,54
+2026 Primary Election,Carroll,Carroll,Deercreek III,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Sarah Hanaway,Republican,Yes,8,80
+2026 Primary Election,Carroll,Carroll,Deercreek III,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Sharon Milburn,Republican,Yes,8,63
+2026 Primary Election,Carroll,Carroll,Deercreek V,Precinct,Carroll County Democratic Convention Delegate,Convention Delegate,550,"James L Wells, Jr",Democratic,Yes,3,35
+2026 Primary Election,Carroll,Carroll,Deercreek V,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Albert J Heber,Republican,No,8,43
+2026 Primary Election,Carroll,Carroll,Deercreek V,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Dale R Seward,Republican,Yes,8,60
+2026 Primary Election,Carroll,Carroll,Deercreek V,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Jacob Jake Adams,Republican,Yes,8,66
+2026 Primary Election,Carroll,Carroll,Deercreek V,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Jeffrey C Rider,Republican,Yes,8,47
+2026 Primary Election,Carroll,Carroll,Deercreek V,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,John Denmark,Republican,Yes,8,47
+2026 Primary Election,Carroll,Carroll,Deercreek V,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Kevin Gaskill,Republican,Yes,8,47
+2026 Primary Election,Carroll,Carroll,Deercreek V,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Mark Hufford,Republican,Yes,8,59
+2026 Primary Election,Carroll,Carroll,Deercreek V,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Patricia Cole,Republican,No,8,39
+2026 Primary Election,Carroll,Carroll,Deercreek V,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Sarah Hanaway,Republican,Yes,8,60
+2026 Primary Election,Carroll,Carroll,Deercreek V,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Sharon Milburn,Republican,Yes,8,51
+2026 Primary Election,Carroll,Carroll,Democrat,Precinct,Carroll County Democratic Convention Delegate,Convention Delegate,550,"James L Wells, Jr",Democratic,Yes,3,35
+2026 Primary Election,Carroll,Carroll,Democrat,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Albert J Heber,Republican,No,8,51
+2026 Primary Election,Carroll,Carroll,Democrat,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Dale R Seward,Republican,Yes,8,69
+2026 Primary Election,Carroll,Carroll,Democrat,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Jacob Jake Adams,Republican,Yes,8,67
+2026 Primary Election,Carroll,Carroll,Democrat,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Jeffrey C Rider,Republican,Yes,8,57
+2026 Primary Election,Carroll,Carroll,Democrat,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,John Denmark,Republican,Yes,8,50
+2026 Primary Election,Carroll,Carroll,Democrat,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Kevin Gaskill,Republican,Yes,8,51
+2026 Primary Election,Carroll,Carroll,Democrat,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Mark Hufford,Republican,Yes,8,85
+2026 Primary Election,Carroll,Carroll,Democrat,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Patricia Cole,Republican,No,8,47
+2026 Primary Election,Carroll,Carroll,Democrat,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Sarah Hanaway,Republican,Yes,8,67
+2026 Primary Election,Carroll,Carroll,Democrat,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Sharon Milburn,Republican,Yes,8,58
+2026 Primary Election,Carroll,Carroll,Jackson,Precinct,Carroll County Democratic Convention Delegate,Convention Delegate,550,"James L Wells, Jr",Democratic,Yes,3,20
+2026 Primary Election,Carroll,Carroll,Jackson,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Albert J Heber,Republican,No,8,64
+2026 Primary Election,Carroll,Carroll,Jackson,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Dale R Seward,Republican,Yes,8,83
+2026 Primary Election,Carroll,Carroll,Jackson,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Jacob Jake Adams,Republican,Yes,8,94
+2026 Primary Election,Carroll,Carroll,Jackson,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Jeffrey C Rider,Republican,Yes,8,66
+2026 Primary Election,Carroll,Carroll,Jackson,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,John Denmark,Republican,Yes,8,72
+2026 Primary Election,Carroll,Carroll,Jackson,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Kevin Gaskill,Republican,Yes,8,68
+2026 Primary Election,Carroll,Carroll,Jackson,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Mark Hufford,Republican,Yes,8,93
+2026 Primary Election,Carroll,Carroll,Jackson,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Patricia Cole,Republican,No,8,55
+2026 Primary Election,Carroll,Carroll,Jackson,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Sarah Hanaway,Republican,Yes,8,111
+2026 Primary Election,Carroll,Carroll,Jackson,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Sharon Milburn,Republican,Yes,8,90
+2026 Primary Election,Carroll,Carroll,Jefferson I,Precinct,Carroll County Democratic Convention Delegate,Convention Delegate,550,"James L Wells, Jr",Democratic,Yes,3,27
+2026 Primary Election,Carroll,Carroll,Jefferson I,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Albert J Heber,Republican,No,8,44
+2026 Primary Election,Carroll,Carroll,Jefferson I,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Dale R Seward,Republican,Yes,8,64
+2026 Primary Election,Carroll,Carroll,Jefferson I,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Jacob Jake Adams,Republican,Yes,8,57
+2026 Primary Election,Carroll,Carroll,Jefferson I,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Jeffrey C Rider,Republican,Yes,8,59
+2026 Primary Election,Carroll,Carroll,Jefferson I,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,John Denmark,Republican,Yes,8,57
+2026 Primary Election,Carroll,Carroll,Jefferson I,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Kevin Gaskill,Republican,Yes,8,52
+2026 Primary Election,Carroll,Carroll,Jefferson I,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Mark Hufford,Republican,Yes,8,65
+2026 Primary Election,Carroll,Carroll,Jefferson I,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Patricia Cole,Republican,No,8,55
+2026 Primary Election,Carroll,Carroll,Jefferson I,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Sarah Hanaway,Republican,Yes,8,65
+2026 Primary Election,Carroll,Carroll,Jefferson I,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Sharon Milburn,Republican,Yes,8,59
+2026 Primary Election,Carroll,Carroll,Jefferson Ii,Precinct,Carroll County Democratic Convention Delegate,Convention Delegate,550,"James L Wells, Jr",Democratic,Yes,3,18
+2026 Primary Election,Carroll,Carroll,Jefferson Ii,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Albert J Heber,Republican,No,8,44
+2026 Primary Election,Carroll,Carroll,Jefferson Ii,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Dale R Seward,Republican,Yes,8,62
+2026 Primary Election,Carroll,Carroll,Jefferson Ii,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Jacob Jake Adams,Republican,Yes,8,69
+2026 Primary Election,Carroll,Carroll,Jefferson Ii,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Jeffrey C Rider,Republican,Yes,8,53
+2026 Primary Election,Carroll,Carroll,Jefferson Ii,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,John Denmark,Republican,Yes,8,47
+2026 Primary Election,Carroll,Carroll,Jefferson Ii,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Kevin Gaskill,Republican,Yes,8,54
+2026 Primary Election,Carroll,Carroll,Jefferson Ii,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Mark Hufford,Republican,Yes,8,69
+2026 Primary Election,Carroll,Carroll,Jefferson Ii,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Patricia Cole,Republican,No,8,47
+2026 Primary Election,Carroll,Carroll,Jefferson Ii,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Sarah Hanaway,Republican,Yes,8,59
+2026 Primary Election,Carroll,Carroll,Jefferson Ii,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Sharon Milburn,Republican,Yes,8,55
+2026 Primary Election,Carroll,Carroll,Liberty,Precinct,Carroll County Democratic Convention Delegate,Convention Delegate,550,"James L Wells, Jr",Democratic,Yes,3,7
+2026 Primary Election,Carroll,Carroll,Liberty,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Albert J Heber,Republican,No,8,18
+2026 Primary Election,Carroll,Carroll,Liberty,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Dale R Seward,Republican,Yes,8,32
+2026 Primary Election,Carroll,Carroll,Liberty,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Jacob Jake Adams,Republican,Yes,8,30
+2026 Primary Election,Carroll,Carroll,Liberty,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Jeffrey C Rider,Republican,Yes,8,27
+2026 Primary Election,Carroll,Carroll,Liberty,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,John Denmark,Republican,Yes,8,30
+2026 Primary Election,Carroll,Carroll,Liberty,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Kevin Gaskill,Republican,Yes,8,27
+2026 Primary Election,Carroll,Carroll,Liberty,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Mark Hufford,Republican,Yes,8,31
+2026 Primary Election,Carroll,Carroll,Liberty,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Patricia Cole,Republican,No,8,26
+2026 Primary Election,Carroll,Carroll,Liberty,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Sarah Hanaway,Republican,Yes,8,35
+2026 Primary Election,Carroll,Carroll,Liberty,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Sharon Milburn,Republican,Yes,8,35
+2026 Primary Election,Carroll,Carroll,Madison,Precinct,Carroll County Democratic Convention Delegate,Convention Delegate,550,"James L Wells, Jr",Democratic,Yes,3,8
+2026 Primary Election,Carroll,Carroll,Madison,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Albert J Heber,Republican,No,8,24
+2026 Primary Election,Carroll,Carroll,Madison,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Dale R Seward,Republican,Yes,8,29
+2026 Primary Election,Carroll,Carroll,Madison,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Jacob Jake Adams,Republican,Yes,8,35
+2026 Primary Election,Carroll,Carroll,Madison,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Jeffrey C Rider,Republican,Yes,8,32
+2026 Primary Election,Carroll,Carroll,Madison,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,John Denmark,Republican,Yes,8,22
+2026 Primary Election,Carroll,Carroll,Madison,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Kevin Gaskill,Republican,Yes,8,23
+2026 Primary Election,Carroll,Carroll,Madison,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Mark Hufford,Republican,Yes,8,48
+2026 Primary Election,Carroll,Carroll,Madison,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Patricia Cole,Republican,No,8,13
+2026 Primary Election,Carroll,Carroll,Madison,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Sarah Hanaway,Republican,Yes,8,41
+2026 Primary Election,Carroll,Carroll,Madison,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Sharon Milburn,Republican,Yes,8,33
+2026 Primary Election,Carroll,Carroll,Monroe I,Precinct,Carroll County Democratic Convention Delegate,Convention Delegate,550,"James L Wells, Jr",Democratic,Yes,3,15
+2026 Primary Election,Carroll,Carroll,Monroe I,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Albert J Heber,Republican,No,8,44
+2026 Primary Election,Carroll,Carroll,Monroe I,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Dale R Seward,Republican,Yes,8,65
+2026 Primary Election,Carroll,Carroll,Monroe I,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Jacob Jake Adams,Republican,Yes,8,70
+2026 Primary Election,Carroll,Carroll,Monroe I,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Jeffrey C Rider,Republican,Yes,8,46
+2026 Primary Election,Carroll,Carroll,Monroe I,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,John Denmark,Republican,Yes,8,47
+2026 Primary Election,Carroll,Carroll,Monroe I,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Kevin Gaskill,Republican,Yes,8,45
+2026 Primary Election,Carroll,Carroll,Monroe I,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Mark Hufford,Republican,Yes,8,78
+2026 Primary Election,Carroll,Carroll,Monroe I,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Patricia Cole,Republican,No,8,48
+2026 Primary Election,Carroll,Carroll,Monroe I,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Sarah Hanaway,Republican,Yes,8,84
+2026 Primary Election,Carroll,Carroll,Monroe I,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Sharon Milburn,Republican,Yes,8,54
+2026 Primary Election,Carroll,Carroll,Monroe Ii,Precinct,Carroll County Democratic Convention Delegate,Convention Delegate,550,"James L Wells, Jr",Democratic,Yes,3,38
+2026 Primary Election,Carroll,Carroll,Monroe Ii,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Albert J Heber,Republican,No,8,55
+2026 Primary Election,Carroll,Carroll,Monroe Ii,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Dale R Seward,Republican,Yes,8,91
+2026 Primary Election,Carroll,Carroll,Monroe Ii,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Jacob Jake Adams,Republican,Yes,8,97
+2026 Primary Election,Carroll,Carroll,Monroe Ii,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Jeffrey C Rider,Republican,Yes,8,49
+2026 Primary Election,Carroll,Carroll,Monroe Ii,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,John Denmark,Republican,Yes,8,56
+2026 Primary Election,Carroll,Carroll,Monroe Ii,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Kevin Gaskill,Republican,Yes,8,51
+2026 Primary Election,Carroll,Carroll,Monroe Ii,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Mark Hufford,Republican,Yes,8,97
+2026 Primary Election,Carroll,Carroll,Monroe Ii,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Patricia Cole,Republican,No,8,51
+2026 Primary Election,Carroll,Carroll,Monroe Ii,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Sarah Hanaway,Republican,Yes,8,102
+2026 Primary Election,Carroll,Carroll,Monroe Ii,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Sharon Milburn,Republican,Yes,8,74
+2026 Primary Election,Carroll,Carroll,Rock Creek,Precinct,Carroll County Democratic Convention Delegate,Convention Delegate,550,"James L Wells, Jr",Democratic,Yes,3,7
+2026 Primary Election,Carroll,Carroll,Rock Creek,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Albert J Heber,Republican,No,8,18
+2026 Primary Election,Carroll,Carroll,Rock Creek,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Dale R Seward,Republican,Yes,8,18
+2026 Primary Election,Carroll,Carroll,Rock Creek,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Jacob Jake Adams,Republican,Yes,8,24
+2026 Primary Election,Carroll,Carroll,Rock Creek,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Jeffrey C Rider,Republican,Yes,8,16
+2026 Primary Election,Carroll,Carroll,Rock Creek,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,John Denmark,Republican,Yes,8,19
+2026 Primary Election,Carroll,Carroll,Rock Creek,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Kevin Gaskill,Republican,Yes,8,18
+2026 Primary Election,Carroll,Carroll,Rock Creek,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Mark Hufford,Republican,Yes,8,24
+2026 Primary Election,Carroll,Carroll,Rock Creek,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Patricia Cole,Republican,No,8,20
+2026 Primary Election,Carroll,Carroll,Rock Creek,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Sarah Hanaway,Republican,Yes,8,25
+2026 Primary Election,Carroll,Carroll,Rock Creek,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Sharon Milburn,Republican,Yes,8,20
+2026 Primary Election,Carroll,Carroll,Tippecanoe I,Precinct,Carroll County Democratic Convention Delegate,Convention Delegate,550,"James L Wells, Jr",Democratic,Yes,3,44
+2026 Primary Election,Carroll,Carroll,Tippecanoe I,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Albert J Heber,Republican,No,8,46
+2026 Primary Election,Carroll,Carroll,Tippecanoe I,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Dale R Seward,Republican,Yes,8,60
+2026 Primary Election,Carroll,Carroll,Tippecanoe I,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Jacob Jake Adams,Republican,Yes,8,78
+2026 Primary Election,Carroll,Carroll,Tippecanoe I,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Jeffrey C Rider,Republican,Yes,8,57
+2026 Primary Election,Carroll,Carroll,Tippecanoe I,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,John Denmark,Republican,Yes,8,58
+2026 Primary Election,Carroll,Carroll,Tippecanoe I,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Kevin Gaskill,Republican,Yes,8,57
+2026 Primary Election,Carroll,Carroll,Tippecanoe I,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Mark Hufford,Republican,Yes,8,80
+2026 Primary Election,Carroll,Carroll,Tippecanoe I,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Patricia Cole,Republican,No,8,56
+2026 Primary Election,Carroll,Carroll,Tippecanoe I,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Sarah Hanaway,Republican,Yes,8,71
+2026 Primary Election,Carroll,Carroll,Tippecanoe I,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Sharon Milburn,Republican,Yes,8,72
+2026 Primary Election,Carroll,Carroll,Tippecanoe Ii,Precinct,Carroll County Democratic Convention Delegate,Convention Delegate,550,"James L Wells, Jr",Democratic,Yes,3,32
+2026 Primary Election,Carroll,Carroll,Tippecanoe Ii,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Albert J Heber,Republican,No,8,44
+2026 Primary Election,Carroll,Carroll,Tippecanoe Ii,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Dale R Seward,Republican,Yes,8,44
+2026 Primary Election,Carroll,Carroll,Tippecanoe Ii,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Jacob Jake Adams,Republican,Yes,8,58
+2026 Primary Election,Carroll,Carroll,Tippecanoe Ii,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Jeffrey C Rider,Republican,Yes,8,45
+2026 Primary Election,Carroll,Carroll,Tippecanoe Ii,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,John Denmark,Republican,Yes,8,46
+2026 Primary Election,Carroll,Carroll,Tippecanoe Ii,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Kevin Gaskill,Republican,Yes,8,45
+2026 Primary Election,Carroll,Carroll,Tippecanoe Ii,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Mark Hufford,Republican,Yes,8,57
+2026 Primary Election,Carroll,Carroll,Tippecanoe Ii,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Patricia Cole,Republican,No,8,43
+2026 Primary Election,Carroll,Carroll,Tippecanoe Ii,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Sarah Hanaway,Republican,Yes,8,59
+2026 Primary Election,Carroll,Carroll,Tippecanoe Ii,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Sharon Milburn,Republican,Yes,8,50
+2026 Primary Election,Carroll,Carroll,Washington,Precinct,Carroll County Democratic Convention Delegate,Convention Delegate,550,"James L Wells, Jr",Democratic,Yes,3,11
+2026 Primary Election,Carroll,Carroll,Washington,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Albert J Heber,Republican,No,8,22
+2026 Primary Election,Carroll,Carroll,Washington,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Dale R Seward,Republican,Yes,8,36
+2026 Primary Election,Carroll,Carroll,Washington,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Jacob Jake Adams,Republican,Yes,8,35
+2026 Primary Election,Carroll,Carroll,Washington,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Jeffrey C Rider,Republican,Yes,8,22
+2026 Primary Election,Carroll,Carroll,Washington,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,John Denmark,Republican,Yes,8,21
+2026 Primary Election,Carroll,Carroll,Washington,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Kevin Gaskill,Republican,Yes,8,21
+2026 Primary Election,Carroll,Carroll,Washington,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Mark Hufford,Republican,Yes,8,36
+2026 Primary Election,Carroll,Carroll,Washington,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Patricia Cole,Republican,No,8,24
+2026 Primary Election,Carroll,Carroll,Washington,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Sarah Hanaway,Republican,Yes,8,38
+2026 Primary Election,Carroll,Carroll,Washington,Precinct,Carroll County Republican Convention Delegate,Convention Delegate,550,Sharon Milburn,Republican,Yes,8,32
+2026 Primary Election,Deercreek V,Carroll,Deercreek V,Precinct,"Deer Creek V Democratic Precinct Committeeman, Carroll County",Precinct Committeeman,560,"James L Wells, Jr",Democratic,Yes,1,35

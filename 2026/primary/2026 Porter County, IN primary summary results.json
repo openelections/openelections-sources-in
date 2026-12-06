@@ -1,0 +1,3160 @@
+{
+ "election": {
+  "id": "01000000-e1bf-99bd-8476-08deaab7eada",
+  "name": "2026 Primary Election",
+  "electionDate": "2026-05-05",
+  "isOfficialResults": false,
+  "asOf": "2026-05-06T01:23:44.3705706Z",
+  "totalVoters": 132756.0,
+  "ballotsCast": 19240.0,
+  "jurisdiction": "Porter County, IN (enhancedvoting public results portal)"
+ },
+ "contests": [
+  {
+   "contest": "REP US REPRESENTATIVE DISTRICT 1",
+   "voteFor": "Vote for 1",
+   "contestType": "Candidate",
+   "voteTotal": 8087,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": [
+    {
+     "name": "BARB REGNITZ",
+     "party": null,
+     "voteCount": 4955,
+     "groups": {
+      "Election Day": 3404,
+      "Early Voting": 1551
+     }
+    },
+    {
+     "name": "BEN RUIZ",
+     "party": null,
+     "voteCount": 1483,
+     "groups": {
+      "Election Day": 1134,
+      "Early Voting": 349
+     }
+    },
+    {
+     "name": "JAMES KENT (JIM) SCHENKE",
+     "party": null,
+     "voteCount": 1649,
+     "groups": {
+      "Election Day": 1238,
+      "Early Voting": 411
+     }
+    }
+   ]
+  },
+  {
+   "contest": "REP STATE SENATOR DISTRICT 4",
+   "voteFor": "Vote for 1",
+   "contestType": "Candidate",
+   "voteTotal": 3152,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": [
+    {
+     "name": "JOHANNES POULARD",
+     "party": null,
+     "voteCount": 675,
+     "groups": {
+      "Election Day": 481,
+      "Early Voting": 194
+     }
+    },
+    {
+     "name": "NATE ULDRICKS",
+     "party": null,
+     "voteCount": 2477,
+     "groups": {
+      "Election Day": 1819,
+      "Early Voting": 658
+     }
+    }
+   ]
+  },
+  {
+   "contest": "REP STATE REPRESENTATIVE DISTRICT 4",
+   "voteFor": "Vote for 1",
+   "contestType": "Candidate",
+   "voteTotal": 3388,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": [
+    {
+     "name": "ED SOLIDAY",
+     "party": null,
+     "voteCount": 3388,
+     "groups": {
+      "Election Day": 2384,
+      "Early Voting": 1004
+     }
+    }
+   ]
+  },
+  {
+   "contest": "REP STATE REPRESENTATIVE DISTRICT 9",
+   "voteFor": "Vote for 1",
+   "contestType": "Candidate",
+   "voteTotal": 933,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": [
+    {
+     "name": "CHRIS CLEVELAND",
+     "party": null,
+     "voteCount": 933,
+     "groups": {
+      "Election Day": 661,
+      "Early Voting": 272
+     }
+    }
+   ]
+  },
+  {
+   "contest": "REP STATE REPRESENTATIVE DISTRICT 10",
+   "voteFor": "Vote for 1",
+   "contestType": "Candidate",
+   "voteTotal": 2020,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": [
+    {
+     "name": "TED UZELAC",
+     "party": null,
+     "voteCount": 2020,
+     "groups": {
+      "Election Day": 1492,
+      "Early Voting": 528
+     }
+    }
+   ]
+  },
+  {
+   "contest": "REP STATE REPRESENTATIVE DISTRICT 11",
+   "voteFor": "Vote for 1",
+   "contestType": "Candidate",
+   "voteTotal": 217,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": [
+    {
+     "name": "MICHAEL J. AYLESWORTH",
+     "party": null,
+     "voteCount": 217,
+     "groups": {
+      "Election Day": 139,
+      "Early Voting": 78
+     }
+    }
+   ]
+  },
+  {
+   "contest": "REP STATE REPRESENTATIVE DISTRICT 19",
+   "voteFor": "Vote for 1",
+   "contestType": "Candidate",
+   "voteTotal": 681,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": [
+    {
+     "name": "JULIE OLTHOFF",
+     "party": null,
+     "voteCount": 681,
+     "groups": {
+      "Election Day": 483,
+      "Early Voting": 198
+     }
+    }
+   ]
+  },
+  {
+   "contest": "REP JUDGE OF THE CIRCUIT COURT 67TH DISTRICT",
+   "voteFor": "Vote for 1",
+   "contestType": "Candidate",
+   "voteTotal": 7285,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": [
+    {
+     "name": "REBECCA LYNN BUITENDORP",
+     "party": null,
+     "voteCount": 7285,
+     "groups": {
+      "Election Day": 5179,
+      "Early Voting": 2106
+     }
+    }
+   ]
+  },
+  {
+   "contest": "REP JUDGE OF THE SUPERIOR COURT I",
+   "voteFor": "Vote for 1",
+   "contestType": "Candidate",
+   "voteTotal": 7457,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": [
+    {
+     "name": "MIKE FISH",
+     "party": null,
+     "voteCount": 7457,
+     "groups": {
+      "Election Day": 5311,
+      "Early Voting": 2146
+     }
+    }
+   ]
+  },
+  {
+   "contest": "REP JUDGE OF THE SUPERIOR COURT IV",
+   "voteFor": "Vote for 1",
+   "contestType": "Candidate",
+   "voteTotal": 7411,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": [
+    {
+     "name": "CHRISTOPHER A. BUCKLEY",
+     "party": null,
+     "voteCount": 7411,
+     "groups": {
+      "Election Day": 5265,
+      "Early Voting": 2146
+     }
+    }
+   ]
+  },
+  {
+   "contest": "REP PROSECUTING ATTORNEY",
+   "voteFor": "Vote for 1",
+   "contestType": "Candidate",
+   "voteTotal": 8006,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": [
+    {
+     "name": "ANDREW L. BENNETT",
+     "party": null,
+     "voteCount": 4995,
+     "groups": {
+      "Election Day": 3570,
+      "Early Voting": 1425
+     }
+    },
+    {
+     "name": "HARRY PETERSON",
+     "party": null,
+     "voteCount": 3011,
+     "groups": {
+      "Election Day": 2140,
+      "Early Voting": 871
+     }
+    }
+   ]
+  },
+  {
+   "contest": "REP CLERK OF THE CIRCUIT COURT",
+   "voteFor": "Vote for 1",
+   "contestType": "Candidate",
+   "voteTotal": 7409,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": [
+    {
+     "name": "JACKIE HANEY",
+     "party": null,
+     "voteCount": 7409,
+     "groups": {
+      "Election Day": 5251,
+      "Early Voting": 2158
+     }
+    }
+   ]
+  },
+  {
+   "contest": "REP COUNTY AUDITOR",
+   "voteFor": "Vote for 1",
+   "contestType": "Candidate",
+   "voteTotal": 7317,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": [
+    {
+     "name": "KAREN MARTIN",
+     "party": null,
+     "voteCount": 7317,
+     "groups": {
+      "Election Day": 5191,
+      "Early Voting": 2126
+     }
+    }
+   ]
+  },
+  {
+   "contest": "REP COUNTY RECORDER",
+   "voteFor": "Vote for 1",
+   "contestType": "Candidate",
+   "voteTotal": 7452,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": [
+    {
+     "name": "JON MILLER",
+     "party": null,
+     "voteCount": 7452,
+     "groups": {
+      "Election Day": 5288,
+      "Early Voting": 2164
+     }
+    }
+   ]
+  },
+  {
+   "contest": "REP COUNTY SHERIFF",
+   "voteFor": "Vote for 1",
+   "contestType": "Candidate",
+   "voteTotal": 7749,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": [
+    {
+     "name": "JEFFREY A. BALON",
+     "party": null,
+     "voteCount": 7749,
+     "groups": {
+      "Election Day": 5508,
+      "Early Voting": 2241
+     }
+    }
+   ]
+  },
+  {
+   "contest": "REP COUNTY CORONER",
+   "voteFor": "Vote for 1",
+   "contestType": "Candidate",
+   "voteTotal": 7859,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": [
+    {
+     "name": "JEFF BEACH",
+     "party": null,
+     "voteCount": 2806,
+     "groups": {
+      "Election Day": 1975,
+      "Early Voting": 831
+     }
+    },
+    {
+     "name": "BRIAN BOWLES",
+     "party": null,
+     "voteCount": 3069,
+     "groups": {
+      "Election Day": 2209,
+      "Early Voting": 860
+     }
+    },
+    {
+     "name": "JERAME SIMPSON",
+     "party": null,
+     "voteCount": 1984,
+     "groups": {
+      "Election Day": 1392,
+      "Early Voting": 592
+     }
+    }
+   ]
+  },
+  {
+   "contest": "REP COUNTY ASSESSOR",
+   "voteFor": "Vote for 1",
+   "contestType": "Candidate",
+   "voteTotal": 7524,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": [
+    {
+     "name": "SUE NEFF",
+     "party": null,
+     "voteCount": 7524,
+     "groups": {
+      "Election Day": 5336,
+      "Early Voting": 2188
+     }
+    }
+   ]
+  },
+  {
+   "contest": "REP COUNTY COMMISSIONER DISTRICT 2 - CENTER",
+   "voteFor": "Vote for 1",
+   "contestType": "Candidate",
+   "voteTotal": 8062,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": [
+    {
+     "name": "MIKE BRICKNER",
+     "party": null,
+     "voteCount": 4783,
+     "groups": {
+      "Election Day": 3426,
+      "Early Voting": 1357
+     }
+    },
+    {
+     "name": "CYNDI DYKES",
+     "party": null,
+     "voteCount": 3279,
+     "groups": {
+      "Election Day": 2313,
+      "Early Voting": 966
+     }
+    }
+   ]
+  },
+  {
+   "contest": "REP COUNTY COUNCIL MEMBER DISTRICT 1",
+   "voteFor": "Vote for 1",
+   "contestType": "Candidate",
+   "voteTotal": 2102,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": [
+    {
+     "name": "RONALD (RED) STONE",
+     "party": null,
+     "voteCount": 2102,
+     "groups": {
+      "Election Day": 1486,
+      "Early Voting": 616
+     }
+    }
+   ]
+  },
+  {
+   "contest": "REP COUNTY COUNCIL MEMBER DISTRICT 2",
+   "voteFor": "Vote for 1",
+   "contestType": "Candidate",
+   "voteTotal": 1006,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": [
+    {
+     "name": "SPENCER LEMMONS",
+     "party": null,
+     "voteCount": 1006,
+     "groups": {
+      "Election Day": 776,
+      "Early Voting": 230
+     }
+    }
+   ]
+  },
+  {
+   "contest": "REP COUNTY COUNCIL MEMBER DISTRICT 3",
+   "voteFor": "Vote for 1",
+   "contestType": "Candidate",
+   "voteTotal": 2296,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": [
+    {
+     "name": "DAWN MILLER",
+     "party": null,
+     "voteCount": 1197,
+     "groups": {
+      "Election Day": 778,
+      "Early Voting": 419
+     }
+    },
+    {
+     "name": "KYLE REYNOLDS",
+     "party": null,
+     "voteCount": 1099,
+     "groups": {
+      "Election Day": 750,
+      "Early Voting": 349
+     }
+    }
+   ]
+  },
+  {
+   "contest": "REP COUNTY COUNCIL MEMBER DISTRICT 4",
+   "voteFor": "Vote for 1",
+   "contestType": "Candidate",
+   "voteTotal": 2325,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": [
+    {
+     "name": "CRAIG KENWORTHY",
+     "party": null,
+     "voteCount": 1457,
+     "groups": {
+      "Election Day": 1071,
+      "Early Voting": 386
+     }
+    },
+    {
+     "name": "ANDY VASQUEZ",
+     "party": null,
+     "voteCount": 868,
+     "groups": {
+      "Election Day": 643,
+      "Early Voting": 225
+     }
+    }
+   ]
+  },
+  {
+   "contest": "REP ASSESSOR PORTAGE TOWNSHIP",
+   "voteFor": "Vote for 1",
+   "contestType": "Candidate",
+   "voteTotal": 1186,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": [
+    {
+     "name": "DAVID M ONDROVICH",
+     "party": null,
+     "voteCount": 1186,
+     "groups": {
+      "Election Day": 893,
+      "Early Voting": 293
+     }
+    }
+   ]
+  },
+  {
+   "contest": "REP TRUSTEE BOONE TOWNSHIP",
+   "voteFor": "Vote for 1",
+   "contestType": "Candidate",
+   "voteTotal": 244,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": [
+    {
+     "name": "HOWARD O'CONNOR",
+     "party": null,
+     "voteCount": 244,
+     "groups": {
+      "Election Day": 151,
+      "Early Voting": 93
+     }
+    }
+   ]
+  },
+  {
+   "contest": "REP TRUSTEE CENTER TOWNSHIP",
+   "voteFor": "Vote for 1",
+   "contestType": "Candidate",
+   "voteTotal": 2432,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": [
+    {
+     "name": "CHUCK HARRIS",
+     "party": null,
+     "voteCount": 2432,
+     "groups": {
+      "Election Day": 1611,
+      "Early Voting": 821
+     }
+    }
+   ]
+  },
+  {
+   "contest": "REP TRUSTEE JACKSON TOWNSHIP",
+   "voteFor": "Vote for 1",
+   "contestType": "Candidate",
+   "voteTotal": 363,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": [
+    {
+     "name": "RUDOLPH (RUDY) JIMENEZ",
+     "party": null,
+     "voteCount": 200,
+     "groups": {
+      "Election Day": 162,
+      "Early Voting": 38
+     }
+    },
+    {
+     "name": "JULIE ANN WAGNER",
+     "party": null,
+     "voteCount": 163,
+     "groups": {
+      "Election Day": 117,
+      "Early Voting": 46
+     }
+    }
+   ]
+  },
+  {
+   "contest": "REP TRUSTEE LIBERTY TOWNSHIP",
+   "voteFor": "Vote for 1",
+   "contestType": "Candidate",
+   "voteTotal": 512,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": [
+    {
+     "name": "MATT KEISER",
+     "party": null,
+     "voteCount": 512,
+     "groups": {
+      "Election Day": 373,
+      "Early Voting": 139
+     }
+    }
+   ]
+  },
+  {
+   "contest": "REP TRUSTEE MORGAN TOWNSHIP",
+   "voteFor": "Vote for 1",
+   "contestType": "Candidate",
+   "voteTotal": 320,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": [
+    {
+     "name": "ANDY BLASTICK",
+     "party": null,
+     "voteCount": 320,
+     "groups": {
+      "Election Day": 248,
+      "Early Voting": 72
+     }
+    }
+   ]
+  },
+  {
+   "contest": "REP TRUSTEE PINE TOWNSHIP",
+   "voteFor": "Vote for 1",
+   "contestType": "Candidate",
+   "voteTotal": 133,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": [
+    {
+     "name": "JAMES PHARES",
+     "party": null,
+     "voteCount": 133,
+     "groups": {
+      "Election Day": 96,
+      "Early Voting": 37
+     }
+    }
+   ]
+  },
+  {
+   "contest": "REP TRUSTEE PLEASANT TOWNSHIP",
+   "voteFor": "Vote for 1",
+   "contestType": "Candidate",
+   "voteTotal": 269,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": [
+    {
+     "name": "KARYL VANDYKE",
+     "party": null,
+     "voteCount": 269,
+     "groups": {
+      "Election Day": 232,
+      "Early Voting": 37
+     }
+    }
+   ]
+  },
+  {
+   "contest": "REP TRUSTEE PORTAGE TOWNSHIP",
+   "voteFor": "Vote for 1",
+   "contestType": "Candidate",
+   "voteTotal": 1176,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": [
+    {
+     "name": "NICHOLAS PAPPAS",
+     "party": null,
+     "voteCount": 1176,
+     "groups": {
+      "Election Day": 888,
+      "Early Voting": 288
+     }
+    }
+   ]
+  },
+  {
+   "contest": "REP TRUSTEE PORTER TOWNSHIP",
+   "voteFor": "Vote for 1",
+   "contestType": "Candidate",
+   "voteTotal": 523,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": [
+    {
+     "name": "CHRIS HENDRON",
+     "party": null,
+     "voteCount": 523,
+     "groups": {
+      "Election Day": 384,
+      "Early Voting": 139
+     }
+    }
+   ]
+  },
+  {
+   "contest": "REP TRUSTEE UNION TOWNSHIP",
+   "voteFor": "Vote for 1",
+   "contestType": "Candidate",
+   "voteTotal": 472,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": [
+    {
+     "name": "GEORGE H. TOPOLL",
+     "party": null,
+     "voteCount": 472,
+     "groups": {
+      "Election Day": 329,
+      "Early Voting": 143
+     }
+    }
+   ]
+  },
+  {
+   "contest": "REP TRUSTEE WASHINGTON TOWNSHIP",
+   "voteFor": "Vote for 1",
+   "contestType": "Candidate",
+   "voteTotal": 300,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": [
+    {
+     "name": "SCOTT GILBERT",
+     "party": null,
+     "voteCount": 300,
+     "groups": {
+      "Election Day": 225,
+      "Early Voting": 75
+     }
+    }
+   ]
+  },
+  {
+   "contest": "REP TRUSTEE WESTCHESTER TOWNSHIP",
+   "voteFor": "Vote for 1",
+   "contestType": "Candidate",
+   "voteTotal": 788,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": [
+    {
+     "name": "TODD ELLIOTT",
+     "party": null,
+     "voteCount": 788,
+     "groups": {
+      "Election Day": 534,
+      "Early Voting": 254
+     }
+    }
+   ]
+  },
+  {
+   "contest": "REP BOARD MEMBER BOONE TOWNSHIP",
+   "voteFor": "Vote for 3",
+   "contestType": "Candidate",
+   "voteTotal": 375,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": [
+    {
+     "name": "CHESTER EBNER",
+     "party": null,
+     "voteCount": 155,
+     "groups": {
+      "Election Day": 90,
+      "Early Voting": 65
+     }
+    },
+    {
+     "name": "SHAUN MORROW",
+     "party": null,
+     "voteCount": 220,
+     "groups": {
+      "Election Day": 144,
+      "Early Voting": 76
+     }
+    }
+   ]
+  },
+  {
+   "contest": "REP BOARD MEMBER CENTER TOWNSHIP",
+   "voteFor": "Vote for 3",
+   "contestType": "Candidate",
+   "voteTotal": 5538,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": [
+    {
+     "name": "NICOLE BAKER",
+     "party": null,
+     "voteCount": 1754,
+     "groups": {
+      "Election Day": 1140,
+      "Early Voting": 614
+     }
+    },
+    {
+     "name": "STEPHEN BUCK",
+     "party": null,
+     "voteCount": 1911,
+     "groups": {
+      "Election Day": 1262,
+      "Early Voting": 649
+     }
+    },
+    {
+     "name": "MIKE SIMPSON",
+     "party": null,
+     "voteCount": 1873,
+     "groups": {
+      "Election Day": 1232,
+      "Early Voting": 641
+     }
+    }
+   ]
+  },
+  {
+   "contest": "REP BOARD MEMBER JACKSON TOWNSHIP",
+   "voteFor": "Vote for 3",
+   "contestType": "Candidate",
+   "voteTotal": 346,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": [
+    {
+     "name": "MARK J. JAEGER",
+     "party": null,
+     "voteCount": 346,
+     "groups": {
+      "Election Day": 266,
+      "Early Voting": 80
+     }
+    }
+   ]
+  },
+  {
+   "contest": "REP BOARD MEMBER LIBERTY TOWNSHIP",
+   "voteFor": "Vote for 3",
+   "contestType": "Candidate",
+   "voteTotal": 1383,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": [
+    {
+     "name": "TERRY DUNN",
+     "party": null,
+     "voteCount": 377,
+     "groups": {
+      "Election Day": 268,
+      "Early Voting": 109
+     }
+    },
+    {
+     "name": "BRYCE R. GAWRONSKI",
+     "party": null,
+     "voteCount": 329,
+     "groups": {
+      "Election Day": 242,
+      "Early Voting": 87
+     }
+    },
+    {
+     "name": "PHIL GRALIK",
+     "party": null,
+     "voteCount": 367,
+     "groups": {
+      "Election Day": 262,
+      "Early Voting": 105
+     }
+    },
+    {
+     "name": "ROBYN LANE",
+     "party": null,
+     "voteCount": 310,
+     "groups": {
+      "Election Day": 219,
+      "Early Voting": 91
+     }
+    }
+   ]
+  },
+  {
+   "contest": "REP BOARD MEMBER MORGAN TOWNSHIP",
+   "voteFor": "Vote for 3",
+   "contestType": "Candidate",
+   "voteTotal": 498,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": [
+    {
+     "name": "LEROY KLEIST",
+     "party": null,
+     "voteCount": 228,
+     "groups": {
+      "Election Day": 175,
+      "Early Voting": 53
+     }
+    },
+    {
+     "name": "JEFF A. SCHULTZ",
+     "party": null,
+     "voteCount": 270,
+     "groups": {
+      "Election Day": 209,
+      "Early Voting": 61
+     }
+    }
+   ]
+  },
+  {
+   "contest": "REP BOARD MEMBER PINE TOWNSHIP",
+   "voteFor": "Vote for 3",
+   "contestType": "Candidate",
+   "voteTotal": 213,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": [
+    {
+     "name": "SUSAN FAZEKAS",
+     "party": null,
+     "voteCount": 107,
+     "groups": {
+      "Election Day": 74,
+      "Early Voting": 33
+     }
+    },
+    {
+     "name": "RONALD D WRIGHT",
+     "party": null,
+     "voteCount": 106,
+     "groups": {
+      "Election Day": 75,
+      "Early Voting": 31
+     }
+    }
+   ]
+  },
+  {
+   "contest": "REP BOARD MEMBER PLEASANT TOWNSHIP",
+   "voteFor": "Vote for 3",
+   "contestType": "Candidate",
+   "voteTotal": 765,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": [
+    {
+     "name": "JOSHUA M BIRKY",
+     "party": null,
+     "voteCount": 231,
+     "groups": {
+      "Election Day": 198,
+      "Early Voting": 33
+     }
+    },
+    {
+     "name": "MELISSA A. BIRKY",
+     "party": null,
+     "voteCount": 217,
+     "groups": {
+      "Election Day": 184,
+      "Early Voting": 33
+     }
+    },
+    {
+     "name": "JOSEPH COOPER",
+     "party": null,
+     "voteCount": 118,
+     "groups": {
+      "Election Day": 106,
+      "Early Voting": 12
+     }
+    },
+    {
+     "name": "JEFFREY PRESS",
+     "party": null,
+     "voteCount": 199,
+     "groups": {
+      "Election Day": 167,
+      "Early Voting": 32
+     }
+    }
+   ]
+  },
+  {
+   "contest": "REP BOARD MEMBER PORTAGE TOWNSHIP",
+   "voteFor": "Vote for 3",
+   "contestType": "Candidate",
+   "voteTotal": 2535,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": [
+    {
+     "name": "STEVE BENSING",
+     "party": null,
+     "voteCount": 928,
+     "groups": {
+      "Election Day": 702,
+      "Early Voting": 226
+     }
+    },
+    {
+     "name": "JENA-RAE MALDONADO",
+     "party": null,
+     "voteCount": 814,
+     "groups": {
+      "Election Day": 615,
+      "Early Voting": 199
+     }
+    },
+    {
+     "name": "KERI MCCOOLE",
+     "party": null,
+     "voteCount": 793,
+     "groups": {
+      "Election Day": 593,
+      "Early Voting": 200
+     }
+    }
+   ]
+  },
+  {
+   "contest": "REP BOARD MEMBER PORTER TOWNSHIP",
+   "voteFor": "Vote for 3",
+   "contestType": "Candidate",
+   "voteTotal": 787,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": [
+    {
+     "name": "WALTER W COFFMAN",
+     "party": null,
+     "voteCount": 384,
+     "groups": {
+      "Election Day": 278,
+      "Early Voting": 106
+     }
+    },
+    {
+     "name": "KATHY C. SHERMAN",
+     "party": null,
+     "voteCount": 403,
+     "groups": {
+      "Election Day": 293,
+      "Early Voting": 110
+     }
+    }
+   ]
+  },
+  {
+   "contest": "REP BOARD MEMBER UNION TOWNSHIP",
+   "voteFor": "Vote for 3",
+   "contestType": "Candidate",
+   "voteTotal": 1101,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": [
+    {
+     "name": "ROBERT D. (BOB) EMERY",
+     "party": null,
+     "voteCount": 392,
+     "groups": {
+      "Election Day": 266,
+      "Early Voting": 126
+     }
+    },
+    {
+     "name": "JEFF ENRIGHT",
+     "party": null,
+     "voteCount": 368,
+     "groups": {
+      "Election Day": 261,
+      "Early Voting": 107
+     }
+    },
+    {
+     "name": "BRYAN WAISANEN",
+     "party": null,
+     "voteCount": 341,
+     "groups": {
+      "Election Day": 229,
+      "Early Voting": 112
+     }
+    }
+   ]
+  },
+  {
+   "contest": "REP BOARD MEMBER WASHINGTON TOWNSHIP",
+   "voteFor": "Vote for 3",
+   "contestType": "Candidate",
+   "voteTotal": 726,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": [
+    {
+     "name": "ANDREW FUNK",
+     "party": null,
+     "voteCount": 245,
+     "groups": {
+      "Election Day": 190,
+      "Early Voting": 55
+     }
+    },
+    {
+     "name": "JEAN MARTIN",
+     "party": null,
+     "voteCount": 232,
+     "groups": {
+      "Election Day": 178,
+      "Early Voting": 54
+     }
+    },
+    {
+     "name": "PAUL WHITCOMB",
+     "party": null,
+     "voteCount": 249,
+     "groups": {
+      "Election Day": 193,
+      "Early Voting": 56
+     }
+    }
+   ]
+  },
+  {
+   "contest": "REP BOARD MEMBER WESTCHESTER TOWNSHIP",
+   "voteFor": "Vote for 3",
+   "contestType": "Candidate",
+   "voteTotal": 1697,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": [
+    {
+     "name": "CHERYL EVANS",
+     "party": null,
+     "voteCount": 633,
+     "groups": {
+      "Election Day": 423,
+      "Early Voting": 210
+     }
+    },
+    {
+     "name": "JACQUELINE (JACCI) MOORE",
+     "party": null,
+     "voteCount": 561,
+     "groups": {
+      "Election Day": 377,
+      "Early Voting": 184
+     }
+    },
+    {
+     "name": "ALEKSANDAR POPIVODA",
+     "party": null,
+     "voteCount": 503,
+     "groups": {
+      "Election Day": 351,
+      "Early Voting": 152
+     }
+    }
+   ]
+  },
+  {
+   "contest": "REP OGDEN DUNES CLERK",
+   "voteFor": "Vote for 1",
+   "contestType": "Candidate",
+   "voteTotal": 0,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": []
+  },
+  {
+   "contest": "REP OGDEN DUNES COUNCIL MEMBER AT-LARGE",
+   "voteFor": "Vote for 1",
+   "contestType": "Candidate",
+   "voteTotal": 0,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": []
+  },
+  {
+   "contest": "REP TOWN OF KOUTS COUNCIL MEMBER DISTRICT 2",
+   "voteFor": "Vote for 1",
+   "contestType": "Candidate",
+   "voteTotal": 0,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": []
+  },
+  {
+   "contest": "REP TOWN OF KOUTS COUNCIL MEMBER DISTRICT 4",
+   "voteFor": "Vote for 1",
+   "contestType": "Candidate",
+   "voteTotal": 104,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": [
+    {
+     "name": "JOHN C SCHOON",
+     "party": null,
+     "voteCount": 104,
+     "groups": {
+      "Election Day": 86,
+      "Early Voting": 18
+     }
+    }
+   ]
+  },
+  {
+   "contest": "REP STATE CONVENTION DELEGATE DISTRICT 3",
+   "voteFor": "Vote for 13",
+   "contestType": "Candidate",
+   "voteTotal": 19334,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": [
+    {
+     "name": "NICOLE BAKER",
+     "party": null,
+     "voteCount": 1151,
+     "groups": {
+      "Election Day": 736,
+      "Early Voting": 415
+     }
+    },
+    {
+     "name": "ANDREW L. BENNETT",
+     "party": null,
+     "voteCount": 1660,
+     "groups": {
+      "Election Day": 1098,
+      "Early Voting": 562
+     }
+    },
+    {
+     "name": "JAMES COLTER JC",
+     "party": null,
+     "voteCount": 915,
+     "groups": {
+      "Election Day": 613,
+      "Early Voting": 302
+     }
+    },
+    {
+     "name": "JERRY EGEL",
+     "party": null,
+     "voteCount": 851,
+     "groups": {
+      "Election Day": 565,
+      "Early Voting": 286
+     }
+    },
+    {
+     "name": "RORY ELINKOWSKI",
+     "party": null,
+     "voteCount": 778,
+     "groups": {
+      "Election Day": 529,
+      "Early Voting": 249
+     }
+    },
+    {
+     "name": "CHUCK HARRIS",
+     "party": null,
+     "voteCount": 1608,
+     "groups": {
+      "Election Day": 1063,
+      "Early Voting": 545
+     }
+    },
+    {
+     "name": "MICHELLE HARRIS",
+     "party": null,
+     "voteCount": 1334,
+     "groups": {
+      "Election Day": 885,
+      "Early Voting": 449
+     }
+    },
+    {
+     "name": "JESSICA L JEPSEN",
+     "party": null,
+     "voteCount": 871,
+     "groups": {
+      "Election Day": 581,
+      "Early Voting": 290
+     }
+    },
+    {
+     "name": "DAWN MILLER",
+     "party": null,
+     "voteCount": 1304,
+     "groups": {
+      "Election Day": 862,
+      "Early Voting": 442
+     }
+    },
+    {
+     "name": "RALPH NEFF",
+     "party": null,
+     "voteCount": 1235,
+     "groups": {
+      "Election Day": 813,
+      "Early Voting": 422
+     }
+    },
+    {
+     "name": "SUE NEFF",
+     "party": null,
+     "voteCount": 1479,
+     "groups": {
+      "Election Day": 977,
+      "Early Voting": 502
+     }
+    },
+    {
+     "name": "HARRY PETERSON",
+     "party": null,
+     "voteCount": 1287,
+     "groups": {
+      "Election Day": 849,
+      "Early Voting": 438
+     }
+    },
+    {
+     "name": "BARB REGNITZ",
+     "party": null,
+     "voteCount": 1499,
+     "groups": {
+      "Election Day": 987,
+      "Early Voting": 512
+     }
+    },
+    {
+     "name": "JERAME SIMPSON",
+     "party": null,
+     "voteCount": 1091,
+     "groups": {
+      "Election Day": 712,
+      "Early Voting": 379
+     }
+    },
+    {
+     "name": "MIKE SIMPSON",
+     "party": null,
+     "voteCount": 1326,
+     "groups": {
+      "Election Day": 872,
+      "Early Voting": 454
+     }
+    },
+    {
+     "name": "KENARD TAYLOR",
+     "party": null,
+     "voteCount": 945,
+     "groups": {
+      "Election Day": 603,
+      "Early Voting": 342
+     }
+    }
+   ]
+  },
+  {
+   "contest": "DEM US REPRESENTATIVE DISTRICT 1",
+   "voteFor": "Vote for 1",
+   "contestType": "Candidate",
+   "voteTotal": 10428,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": [
+    {
+     "name": "FRANK J. MRVAN",
+     "party": null,
+     "voteCount": 8559,
+     "groups": {
+      "Election Day": 5290,
+      "Early Voting": 3269
+     }
+    },
+    {
+     "name": "LAVETTA SPARKS-WADE",
+     "party": null,
+     "voteCount": 1869,
+     "groups": {
+      "Election Day": 1363,
+      "Early Voting": 506
+     }
+    }
+   ]
+  },
+  {
+   "contest": "DEM STATE SENATOR DISTRICT 4",
+   "voteFor": "Vote for 1",
+   "contestType": "Candidate",
+   "voteTotal": 5164,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": [
+    {
+     "name": "RODNEY POL",
+     "party": null,
+     "voteCount": 5164,
+     "groups": {
+      "Election Day": 3331,
+      "Early Voting": 1833
+     }
+    }
+   ]
+  },
+  {
+   "contest": "DEM STATE REPRESENTATIVE DISTRICT 4",
+   "voteFor": "Vote for 1",
+   "contestType": "Candidate",
+   "voteTotal": 4042,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": [
+    {
+     "name": "RYAN KOMINAKIS",
+     "party": null,
+     "voteCount": 4042,
+     "groups": {
+      "Election Day": 2542,
+      "Early Voting": 1500
+     }
+    }
+   ]
+  },
+  {
+   "contest": "DEM STATE REPRESENTATIVE DISTRICT 9",
+   "voteFor": "Vote for 1",
+   "contestType": "Candidate",
+   "voteTotal": 1561,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": [
+    {
+     "name": "RANDY NOVAK",
+     "party": null,
+     "voteCount": 1561,
+     "groups": {
+      "Election Day": 982,
+      "Early Voting": 579
+     }
+    }
+   ]
+  },
+  {
+   "contest": "DEM STATE REPRESENTATIVE DISTRICT 10",
+   "voteFor": "Vote for 1",
+   "contestType": "Candidate",
+   "voteTotal": 3578,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": [
+    {
+     "name": "CHARLES (CHUCK) MOSELEY",
+     "party": null,
+     "voteCount": 3578,
+     "groups": {
+      "Election Day": 2346,
+      "Early Voting": 1232
+     }
+    }
+   ]
+  },
+  {
+   "contest": "DEM STATE REPRESENTATIVE DISTRICT 11",
+   "voteFor": "Vote for 1",
+   "contestType": "Candidate",
+   "voteTotal": 179,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": [
+    {
+     "name": "TYLER THOMAS BRIDGES",
+     "party": null,
+     "voteCount": 179,
+     "groups": {
+      "Election Day": 97,
+      "Early Voting": 82
+     }
+    }
+   ]
+  },
+  {
+   "contest": "DEM STATE REPRESENTATIVE DISTRICT 19",
+   "voteFor": "Vote for 1",
+   "contestType": "Candidate",
+   "voteTotal": 526,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": [
+    {
+     "name": "NICK NEAL",
+     "party": null,
+     "voteCount": 526,
+     "groups": {
+      "Election Day": 349,
+      "Early Voting": 177
+     }
+    }
+   ]
+  },
+  {
+   "contest": "DEM JUDGE OF THE CIRCUIT COURT 67TH DISTRICT",
+   "voteFor": "Vote for 1",
+   "contestType": "Candidate",
+   "voteTotal": 0,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": []
+  },
+  {
+   "contest": "DEM JUDGE OF THE SUPERIOR COURT I",
+   "voteFor": "Vote for 1",
+   "contestType": "Candidate",
+   "voteTotal": 0,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": []
+  },
+  {
+   "contest": "DEM JUDGE OF THE SUPERIOR COURT IV",
+   "voteFor": "Vote for 1",
+   "contestType": "Candidate",
+   "voteTotal": 9719,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": [
+    {
+     "name": "HEATHER A. MCCARTHY",
+     "party": null,
+     "voteCount": 9719,
+     "groups": {
+      "Election Day": 6216,
+      "Early Voting": 3503
+     }
+    }
+   ]
+  },
+  {
+   "contest": "DEM PROSECUTING ATTORNEY",
+   "voteFor": "Vote for 1",
+   "contestType": "Candidate",
+   "voteTotal": 9700,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": [
+    {
+     "name": "GARY S. GERMANN",
+     "party": null,
+     "voteCount": 9700,
+     "groups": {
+      "Election Day": 6186,
+      "Early Voting": 3514
+     }
+    }
+   ]
+  },
+  {
+   "contest": "DEM CLERK OF THE CIRCUIT COURT",
+   "voteFor": "Vote for 1",
+   "contestType": "Candidate",
+   "voteTotal": 9722,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": [
+    {
+     "name": "BARBARA DOMER",
+     "party": null,
+     "voteCount": 9722,
+     "groups": {
+      "Election Day": 6211,
+      "Early Voting": 3511
+     }
+    }
+   ]
+  },
+  {
+   "contest": "DEM COUNTY AUDITOR COUNTY",
+   "voteFor": "Vote for 1",
+   "contestType": "Candidate",
+   "voteTotal": 0,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": []
+  },
+  {
+   "contest": "DEM COUNTY RECORDER COUNTY",
+   "voteFor": "Vote for 1",
+   "contestType": "Candidate",
+   "voteTotal": 9606,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": [
+    {
+     "name": "LESLIE NUSS BAMESBERGER",
+     "party": null,
+     "voteCount": 9606,
+     "groups": {
+      "Election Day": 6127,
+      "Early Voting": 3479
+     }
+    }
+   ]
+  },
+  {
+   "contest": "DEM COUNTY SHERIFF",
+   "voteFor": "Vote for 1",
+   "contestType": "Candidate",
+   "voteTotal": 0,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": []
+  },
+  {
+   "contest": "DEM COUNTY CORONER",
+   "voteFor": "Vote for 1",
+   "contestType": "Candidate",
+   "voteTotal": 9670,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": [
+    {
+     "name": "JULIE WIENCKEN-SMITH",
+     "party": null,
+     "voteCount": 9670,
+     "groups": {
+      "Election Day": 6176,
+      "Early Voting": 3494
+     }
+    }
+   ]
+  },
+  {
+   "contest": "DEM COUNTY ASSESSOR",
+   "voteFor": "Vote for 1",
+   "contestType": "Candidate",
+   "voteTotal": 9588,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": [
+    {
+     "name": "SCOTT J KINGAN",
+     "party": null,
+     "voteCount": 9588,
+     "groups": {
+      "Election Day": 6129,
+      "Early Voting": 3459
+     }
+    }
+   ]
+  },
+  {
+   "contest": "DEM COUNTY COMMISSIONER DISTRICT 2 - CENTER",
+   "voteFor": "Vote for 1",
+   "contestType": "Candidate",
+   "voteTotal": 9645,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": [
+    {
+     "name": "JAMES KOCAL",
+     "party": null,
+     "voteCount": 4054,
+     "groups": {
+      "Election Day": 2571,
+      "Early Voting": 1483
+     }
+    },
+    {
+     "name": "KYLE S NELSON",
+     "party": null,
+     "voteCount": 5591,
+     "groups": {
+      "Election Day": 3597,
+      "Early Voting": 1994
+     }
+    }
+   ]
+  },
+  {
+   "contest": "DEM COUNTY COUNCIL MEMBER DISTRICT 1",
+   "voteFor": "Vote for 1",
+   "contestType": "Candidate",
+   "voteTotal": 0,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": []
+  },
+  {
+   "contest": "DEM COUNTY COUNCIL MEMBER DISTRICT 2",
+   "voteFor": "Vote for 1",
+   "contestType": "Candidate",
+   "voteTotal": 1932,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": [
+    {
+     "name": "BRIAN M GULLEY",
+     "party": null,
+     "voteCount": 1932,
+     "groups": {
+      "Election Day": 1333,
+      "Early Voting": 599
+     }
+    }
+   ]
+  },
+  {
+   "contest": "DEM COUNTY COUNCIL MEMBER DISTRICT 3",
+   "voteFor": "Vote for 1",
+   "contestType": "Candidate",
+   "voteTotal": 3080,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": [
+    {
+     "name": "GREG SIMMS",
+     "party": null,
+     "voteCount": 1444,
+     "groups": {
+      "Election Day": 844,
+      "Early Voting": 600
+     }
+    },
+    {
+     "name": "JACK TIPOLD",
+     "party": null,
+     "voteCount": 1636,
+     "groups": {
+      "Election Day": 1086,
+      "Early Voting": 550
+     }
+    }
+   ]
+  },
+  {
+   "contest": "DEM COUNTY COUNCIL MEMBER DISTRICT 4",
+   "voteFor": "Vote for 1",
+   "contestType": "Candidate",
+   "voteTotal": 1597,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": [
+    {
+     "name": "JULIA KOCAL",
+     "party": null,
+     "voteCount": 1597,
+     "groups": {
+      "Election Day": 1021,
+      "Early Voting": 576
+     }
+    }
+   ]
+  },
+  {
+   "contest": "DEM ASSESSOR PORTAGE TOWNSHIP",
+   "voteFor": "Vote for 1",
+   "contestType": "Candidate",
+   "voteTotal": 2283,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": [
+    {
+     "name": "CRYSTAL MILLSAP",
+     "party": null,
+     "voteCount": 2283,
+     "groups": {
+      "Election Day": 1523,
+      "Early Voting": 760
+     }
+    }
+   ]
+  },
+  {
+   "contest": "DEM TRUSTEE BOONE TOWNSHIP",
+   "voteFor": "Vote for 1",
+   "contestType": "Candidate",
+   "voteTotal": 208,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": [
+    {
+     "name": "DAVID RAMSEY",
+     "party": null,
+     "voteCount": 208,
+     "groups": {
+      "Election Day": 111,
+      "Early Voting": 97
+     }
+    }
+   ]
+  },
+  {
+   "contest": "DEM TRUSTEE CENTER TOWNSHIP",
+   "voteFor": "Vote for 1",
+   "contestType": "Candidate",
+   "voteTotal": 3203,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": [
+    {
+     "name": "KEVIN HAGEN",
+     "party": null,
+     "voteCount": 3203,
+     "groups": {
+      "Election Day": 2011,
+      "Early Voting": 1192
+     }
+    }
+   ]
+  },
+  {
+   "contest": "DEM TRUSTEE JACKSON TOWNSHIP",
+   "voteFor": "Vote for 1",
+   "contestType": "Candidate",
+   "voteTotal": 348,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": [
+    {
+     "name": "MARY WILLIS",
+     "party": null,
+     "voteCount": 348,
+     "groups": {
+      "Election Day": 237,
+      "Early Voting": 111
+     }
+    }
+   ]
+  },
+  {
+   "contest": "DEM TRUSTEE LIBERTY TOWNSHIP",
+   "voteFor": "Vote for 1",
+   "contestType": "Candidate",
+   "voteTotal": 0,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": []
+  },
+  {
+   "contest": "DEM TRUSTEE MORGAN TOWNSHIP",
+   "voteFor": "Vote for 1",
+   "contestType": "Candidate",
+   "voteTotal": 0,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": []
+  },
+  {
+   "contest": "DEM TRUSTEE PINE TOWNSHIP",
+   "voteFor": "Vote for 1",
+   "contestType": "Candidate",
+   "voteTotal": 225,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": [
+    {
+     "name": "MATTHEW E SMITH",
+     "party": null,
+     "voteCount": 225,
+     "groups": {
+      "Election Day": 158,
+      "Early Voting": 67
+     }
+    }
+   ]
+  },
+  {
+   "contest": "DEM TRUSTEE PLEASANT TOWNSHIP",
+   "voteFor": "Vote for 1",
+   "contestType": "Candidate",
+   "voteTotal": 0,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": []
+  },
+  {
+   "contest": "DEM TRUSTEE PORTAGE TOWNSHIP",
+   "voteFor": "Vote for 1",
+   "contestType": "Candidate",
+   "voteTotal": 2293,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": [
+    {
+     "name": "BRENDAN CLANCY",
+     "party": null,
+     "voteCount": 2293,
+     "groups": {
+      "Election Day": 1532,
+      "Early Voting": 761
+     }
+    }
+   ]
+  },
+  {
+   "contest": "DEM TRUSTEE PORTER TOWNSHIP",
+   "voteFor": "Vote for 1",
+   "contestType": "Candidate",
+   "voteTotal": 0,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": []
+  },
+  {
+   "contest": "DEM TRUSTEE UNION TOWNSHIP",
+   "voteFor": "Vote for 1",
+   "contestType": "Candidate",
+   "voteTotal": 438,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": [
+    {
+     "name": "ANGELA NICOLE FORYSTEK (ANGIE)",
+     "party": null,
+     "voteCount": 438,
+     "groups": {
+      "Election Day": 275,
+      "Early Voting": 163
+     }
+    }
+   ]
+  },
+  {
+   "contest": "DEM TRUSTEE WASHINGTON TOWNSHIP",
+   "voteFor": "Vote for 1",
+   "contestType": "Candidate",
+   "voteTotal": 0,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": []
+  },
+  {
+   "contest": "DEM TRUSTEE WESTCHESTER TOWNSHIP",
+   "voteFor": "Vote for 1",
+   "contestType": "Candidate",
+   "voteTotal": 1575,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": [
+    {
+     "name": "SUZANNE PHILBRICK",
+     "party": null,
+     "voteCount": 1575,
+     "groups": {
+      "Election Day": 933,
+      "Early Voting": 642
+     }
+    }
+   ]
+  },
+  {
+   "contest": "DEM BOARD MEMBER BOONE TOWNSHIP",
+   "voteFor": "Vote for 3",
+   "contestType": "Candidate",
+   "voteTotal": 199,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": [
+    {
+     "name": "JEFF GROGAN",
+     "party": null,
+     "voteCount": 199,
+     "groups": {
+      "Election Day": 107,
+      "Early Voting": 92
+     }
+    }
+   ]
+  },
+  {
+   "contest": "DEM BOARD MEMBER CENTER TOWNSHIP",
+   "voteFor": "Vote for 3",
+   "contestType": "Candidate",
+   "voteTotal": 8778,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": [
+    {
+     "name": "JUSTINE ANDERSON",
+     "party": null,
+     "voteCount": 2087,
+     "groups": {
+      "Election Day": 1311,
+      "Early Voting": 776
+     }
+    },
+    {
+     "name": "KENDRA DAVISON",
+     "party": null,
+     "voteCount": 2350,
+     "groups": {
+      "Election Day": 1494,
+      "Early Voting": 856
+     }
+    },
+    {
+     "name": "DONALD J. EVANS",
+     "party": null,
+     "voteCount": 1295,
+     "groups": {
+      "Election Day": 751,
+      "Early Voting": 544
+     }
+    },
+    {
+     "name": "MARY JO NULAND",
+     "party": null,
+     "voteCount": 2016,
+     "groups": {
+      "Election Day": 1289,
+      "Early Voting": 727
+     }
+    },
+    {
+     "name": "BENJAMIN ADAM LEE ROSENBERGER",
+     "party": null,
+     "voteCount": 1030,
+     "groups": {
+      "Election Day": 625,
+      "Early Voting": 405
+     }
+    }
+   ]
+  },
+  {
+   "contest": "DEM BOARD MEMBER JACKSON TOWNSHIP",
+   "voteFor": "Vote for 3",
+   "contestType": "Candidate",
+   "voteTotal": 832,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": [
+    {
+     "name": "DIANE BATES",
+     "party": null,
+     "voteCount": 315,
+     "groups": {
+      "Election Day": 212,
+      "Early Voting": 103
+     }
+    },
+    {
+     "name": "ANTHONY J RAIMONDI",
+     "party": null,
+     "voteCount": 251,
+     "groups": {
+      "Election Day": 176,
+      "Early Voting": 75
+     }
+    },
+    {
+     "name": "MITCHELL WILLIS",
+     "party": null,
+     "voteCount": 266,
+     "groups": {
+      "Election Day": 185,
+      "Early Voting": 81
+     }
+    }
+   ]
+  },
+  {
+   "contest": "DEM BOARD MEMBER LIBERTY TOWNSHIP",
+   "voteFor": "Vote for 3",
+   "contestType": "Candidate",
+   "voteTotal": 967,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": [
+    {
+     "name": "TONI DOWNING",
+     "party": null,
+     "voteCount": 462,
+     "groups": {
+      "Election Day": 312,
+      "Early Voting": 150
+     }
+    },
+    {
+     "name": "DEBORAH LYNN HARRISON",
+     "party": null,
+     "voteCount": 505,
+     "groups": {
+      "Election Day": 326,
+      "Early Voting": 179
+     }
+    }
+   ]
+  },
+  {
+   "contest": "DEM BOARD MEMBER MORGAN TOWNSHIP",
+   "voteFor": "Vote for 3",
+   "contestType": "Candidate",
+   "voteTotal": 153,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": [
+    {
+     "name": "MATTHEW P WELLSAND",
+     "party": null,
+     "voteCount": 153,
+     "groups": {
+      "Election Day": 92,
+      "Early Voting": 61
+     }
+    }
+   ]
+  },
+  {
+   "contest": "DEM BOARD MEMBER PINE TOWNSHIP",
+   "voteFor": "Vote for 3",
+   "contestType": "Candidate",
+   "voteTotal": 0,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": []
+  },
+  {
+   "contest": "DEM BOARD MEMBER PLEASANT TOWNSHIP",
+   "voteFor": "Vote for 3",
+   "contestType": "Candidate",
+   "voteTotal": 0,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": []
+  },
+  {
+   "contest": "DEM BOARD MEMBER PORTAGE TOWNSHIP",
+   "voteFor": "Vote for 3",
+   "contestType": "Candidate",
+   "voteTotal": 5424,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": [
+    {
+     "name": "TIFFANY GULLEY",
+     "party": null,
+     "voteCount": 1853,
+     "groups": {
+      "Election Day": 1217,
+      "Early Voting": 636
+     }
+    },
+    {
+     "name": "HALEY MACK",
+     "party": null,
+     "voteCount": 1744,
+     "groups": {
+      "Election Day": 1125,
+      "Early Voting": 619
+     }
+    },
+    {
+     "name": "NIKITA A. MOMOLA",
+     "party": null,
+     "voteCount": 1827,
+     "groups": {
+      "Election Day": 1208,
+      "Early Voting": 619
+     }
+    }
+   ]
+  },
+  {
+   "contest": "DEM BOARD MEMBER PORTER TOWNSHIP",
+   "voteFor": "Vote for 3",
+   "contestType": "Candidate",
+   "voteTotal": 393,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": [
+    {
+     "name": "VERNON BECK",
+     "party": null,
+     "voteCount": 393,
+     "groups": {
+      "Election Day": 271,
+      "Early Voting": 122
+     }
+    }
+   ]
+  },
+  {
+   "contest": "DEM BOARD MEMBER UNION TOWNSHIP",
+   "voteFor": "Vote for 3",
+   "contestType": "Candidate",
+   "voteTotal": 442,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": [
+    {
+     "name": "JULIE GIORGI",
+     "party": null,
+     "voteCount": 442,
+     "groups": {
+      "Election Day": 277,
+      "Early Voting": 165
+     }
+    }
+   ]
+  },
+  {
+   "contest": "DEM BOARD MEMBER WASHINGTON TOWNSHIP",
+   "voteFor": "Vote for 3",
+   "contestType": "Candidate",
+   "voteTotal": 221,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": [
+    {
+     "name": "ERIC SKALKA",
+     "party": null,
+     "voteCount": 221,
+     "groups": {
+      "Election Day": 154,
+      "Early Voting": 67
+     }
+    }
+   ]
+  },
+  {
+   "contest": "DEM BOARD MEMBER WESTCHESTER TOWNSHIP",
+   "voteFor": "Vote for 3",
+   "contestType": "Candidate",
+   "voteTotal": 2330,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": [
+    {
+     "name": "CALVIN CHUBB",
+     "party": null,
+     "voteCount": 1168,
+     "groups": {
+      "Election Day": 690,
+      "Early Voting": 478
+     }
+    },
+    {
+     "name": "PATRICK CHURILLA",
+     "party": null,
+     "voteCount": 1162,
+     "groups": {
+      "Election Day": 670,
+      "Early Voting": 492
+     }
+    }
+   ]
+  },
+  {
+   "contest": "DEM OGDEN DUNES CLERK TOWN",
+   "voteFor": "Vote for 1",
+   "contestType": "Candidate",
+   "voteTotal": 141,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": [
+    {
+     "name": "AMY E. PARRY",
+     "party": null,
+     "voteCount": 141,
+     "groups": {
+      "Election Day": 41,
+      "Early Voting": 100
+     }
+    }
+   ]
+  },
+  {
+   "contest": "DEM OGDEN DUNES COUNCIL MEMBER AT-LARGE",
+   "voteFor": "Vote for 1",
+   "contestType": "Candidate",
+   "voteTotal": 139,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": [
+    {
+     "name": "JORDAN BAILEY",
+     "party": null,
+     "voteCount": 139,
+     "groups": {
+      "Election Day": 39,
+      "Early Voting": 100
+     }
+    }
+   ]
+  },
+  {
+   "contest": "DEM TOWN OF KOUTS COUNCIL MEMBER DISTRICT 2",
+   "voteFor": "Vote for 1",
+   "contestType": "Candidate",
+   "voteTotal": 0,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": []
+  },
+  {
+   "contest": "DEM TOWN OF KOUTS COUNCIL MEMBER DISTRICT 4",
+   "voteFor": "Vote for 1",
+   "contestType": "Candidate",
+   "voteTotal": 0,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": []
+  },
+  {
+   "contest": "DEM PRECINCT COMMITTEEMEN CENTER 1",
+   "voteFor": "Vote for 1",
+   "contestType": "Candidate",
+   "voteTotal": 97,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": [
+    {
+     "name": "LAUREN MARIE ANDERSON",
+     "party": null,
+     "voteCount": 86,
+     "groups": {
+      "Election Day": 53,
+      "Early Voting": 33
+     }
+    },
+    {
+     "name": "PRESTON AVERY ANDERSON",
+     "party": null,
+     "voteCount": 11,
+     "groups": {
+      "Election Day": 9,
+      "Early Voting": 2
+     }
+    }
+   ]
+  },
+  {
+   "contest": "DEM PRECINCT COMMITTEEMEN CENTER 6",
+   "voteFor": "Vote for 1",
+   "contestType": "Candidate",
+   "voteTotal": 194,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": [
+    {
+     "name": "DONNA J DERUNTZ",
+     "party": null,
+     "voteCount": 108,
+     "groups": {
+      "Election Day": 68,
+      "Early Voting": 40
+     }
+    },
+    {
+     "name": "REBECCA TOMERLIN",
+     "party": null,
+     "voteCount": 86,
+     "groups": {
+      "Election Day": 43,
+      "Early Voting": 43
+     }
+    }
+   ]
+  },
+  {
+   "contest": "DEM PRECINCT COMMITTEEMEN CENTER 16",
+   "voteFor": "Vote for 1",
+   "contestType": "Candidate",
+   "voteTotal": 84,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": [
+    {
+     "name": "JUSTINE ANDERSON",
+     "party": null,
+     "voteCount": 31,
+     "groups": {
+      "Election Day": 13,
+      "Early Voting": 18
+     }
+    },
+    {
+     "name": "LESLIE NUSS BAMESBERGER",
+     "party": null,
+     "voteCount": 53,
+     "groups": {
+      "Election Day": 22,
+      "Early Voting": 31
+     }
+    }
+   ]
+  },
+  {
+   "contest": "DEM PRECINCT COMMITTEEMEN CENTER 25",
+   "voteFor": "Vote for 1",
+   "contestType": "Candidate",
+   "voteTotal": 132,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": [
+    {
+     "name": "TERRI COLLINS",
+     "party": null,
+     "voteCount": 50,
+     "groups": {
+      "Election Day": 28,
+      "Early Voting": 22
+     }
+    },
+    {
+     "name": "DEBORA DEB PORTER",
+     "party": null,
+     "voteCount": 82,
+     "groups": {
+      "Election Day": 51,
+      "Early Voting": 31
+     }
+    }
+   ]
+  },
+  {
+   "contest": "DEM PRECINCT COMMITTEEMEN WESTCHESTER 7",
+   "voteFor": "Vote for 1",
+   "contestType": "Candidate",
+   "voteTotal": 145,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": [
+    {
+     "name": "TRACEY I DIBBLE",
+     "party": null,
+     "voteCount": 30,
+     "groups": {
+      "Election Day": 18,
+      "Early Voting": 12
+     }
+    },
+    {
+     "name": "BECKY MATEJA LOMBARDINI",
+     "party": null,
+     "voteCount": 30,
+     "groups": {
+      "Election Day": 19,
+      "Early Voting": 11
+     }
+    },
+    {
+     "name": "TAMARA POL",
+     "party": null,
+     "voteCount": 85,
+     "groups": {
+      "Election Day": 48,
+      "Early Voting": 37
+     }
+    }
+   ]
+  },
+  {
+   "contest": "DEM STATE CONVENTION DELEGATE DISTRICT 2",
+   "voteFor": "Vote for 3",
+   "contestType": "Candidate",
+   "voteTotal": 1082,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": [
+    {
+     "name": "LAUREN MARIE ANDERSON",
+     "party": null,
+     "voteCount": 289,
+     "groups": {
+      "Election Day": 200,
+      "Early Voting": 89
+     }
+    },
+    {
+     "name": "PRESTON AVERY ANDERSON",
+     "party": null,
+     "voteCount": 124,
+     "groups": {
+      "Election Day": 78,
+      "Early Voting": 46
+     }
+    },
+    {
+     "name": "ROBERT COTTON",
+     "party": null,
+     "voteCount": 275,
+     "groups": {
+      "Election Day": 175,
+      "Early Voting": 100
+     }
+    },
+    {
+     "name": "DIANA REED",
+     "party": null,
+     "voteCount": 278,
+     "groups": {
+      "Election Day": 181,
+      "Early Voting": 97
+     }
+    },
+    {
+     "name": "PAUL W. REED",
+     "party": null,
+     "voteCount": 116,
+     "groups": {
+      "Election Day": 76,
+      "Early Voting": 40
+     }
+    }
+   ]
+  },
+  {
+   "contest": "DEM STATE CONVENTION DELEGATE DISTRICT 6",
+   "voteFor": "Vote for 3",
+   "contestType": "Candidate",
+   "voteTotal": 917,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": [
+    {
+     "name": "ROBERT DRURY",
+     "party": null,
+     "voteCount": 108,
+     "groups": {
+      "Election Day": 57,
+      "Early Voting": 51
+     }
+    },
+    {
+     "name": "MELISSA NOEL EVANS",
+     "party": null,
+     "voteCount": 238,
+     "groups": {
+      "Election Day": 140,
+      "Early Voting": 98
+     }
+    },
+    {
+     "name": "JESSE HARPER",
+     "party": null,
+     "voteCount": 253,
+     "groups": {
+      "Election Day": 147,
+      "Early Voting": 106
+     }
+    },
+    {
+     "name": "KENNETH W. HARTER",
+     "party": null,
+     "voteCount": 79,
+     "groups": {
+      "Election Day": 49,
+      "Early Voting": 30
+     }
+    },
+    {
+     "name": "TRICIA REID",
+     "party": null,
+     "voteCount": 239,
+     "groups": {
+      "Election Day": 146,
+      "Early Voting": 93
+     }
+    }
+   ]
+  },
+  {
+   "contest": "DEM STATE CONVENTION DELEGATE DISTRICT 9",
+   "voteFor": "Vote for 3",
+   "contestType": "Candidate",
+   "voteTotal": 602,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": [
+    {
+     "name": "DANIEL JOHN DUNEVANT",
+     "party": null,
+     "voteCount": 99,
+     "groups": {
+      "Election Day": 53,
+      "Early Voting": 46
+     }
+    },
+    {
+     "name": "RYAN KOMINAKIS",
+     "party": null,
+     "voteCount": 157,
+     "groups": {
+      "Election Day": 90,
+      "Early Voting": 67
+     }
+    },
+    {
+     "name": "MARY JO NULAND",
+     "party": null,
+     "voteCount": 167,
+     "groups": {
+      "Election Day": 96,
+      "Early Voting": 71
+     }
+    },
+    {
+     "name": "CAROLYN R. RODEA",
+     "party": null,
+     "voteCount": 179,
+     "groups": {
+      "Election Day": 102,
+      "Early Voting": 77
+     }
+    }
+   ]
+  },
+  {
+   "contest": "DEM STATE CONVENTION DELEGATE DISTRICT 10",
+   "voteFor": "Vote for 3",
+   "contestType": "Candidate",
+   "voteTotal": 982,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": [
+    {
+     "name": "JEROME DAVISON",
+     "party": null,
+     "voteCount": 107,
+     "groups": {
+      "Election Day": 63,
+      "Early Voting": 44
+     }
+    },
+    {
+     "name": "KENDRA DAVISON",
+     "party": null,
+     "voteCount": 242,
+     "groups": {
+      "Election Day": 155,
+      "Early Voting": 87
+     }
+    },
+    {
+     "name": "MICHAEL HIGGINS",
+     "party": null,
+     "voteCount": 116,
+     "groups": {
+      "Election Day": 67,
+      "Early Voting": 49
+     }
+    },
+    {
+     "name": "JENNIFER J. HORA",
+     "party": null,
+     "voteCount": 230,
+     "groups": {
+      "Election Day": 147,
+      "Early Voting": 83
+     }
+    },
+    {
+     "name": "ERIKA ROBINSON WATKINS",
+     "party": null,
+     "voteCount": 287,
+     "groups": {
+      "Election Day": 184,
+      "Early Voting": 103
+     }
+    }
+   ]
+  },
+  {
+   "contest": "DEM STATE CONVENTION DELEGATE DISTRICT 11",
+   "voteFor": "Vote for 3",
+   "contestType": "Candidate",
+   "voteTotal": 1544,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": [
+    {
+     "name": "MICHAEL D. CAMPBELL",
+     "party": null,
+     "voteCount": 219,
+     "groups": {
+      "Election Day": 141,
+      "Early Voting": 78
+     }
+    },
+    {
+     "name": "FRANCES KRAS",
+     "party": null,
+     "voteCount": 229,
+     "groups": {
+      "Election Day": 166,
+      "Early Voting": 63
+     }
+    },
+    {
+     "name": "CONSUELO MARIE (CONNIE) MACKLEY",
+     "party": null,
+     "voteCount": 306,
+     "groups": {
+      "Election Day": 220,
+      "Early Voting": 86
+     }
+    },
+    {
+     "name": "DAVID PHELPS",
+     "party": null,
+     "voteCount": 239,
+     "groups": {
+      "Election Day": 170,
+      "Early Voting": 69
+     }
+    },
+    {
+     "name": "EUGENE S. REINEKE",
+     "party": null,
+     "voteCount": 100,
+     "groups": {
+      "Election Day": 67,
+      "Early Voting": 33
+     }
+    },
+    {
+     "name": "MARY WILLIS",
+     "party": null,
+     "voteCount": 451,
+     "groups": {
+      "Election Day": 311,
+      "Early Voting": 140
+     }
+    }
+   ]
+  },
+  {
+   "contest": "DEM STATE CONVENTION DELEGATE DISTRICT 13",
+   "voteFor": "Vote for 3",
+   "contestType": "Candidate",
+   "voteTotal": 1273,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": [
+    {
+     "name": "JULIE ELIZABETH EDWARDS",
+     "party": null,
+     "voteCount": 391,
+     "groups": {
+      "Election Day": 252,
+      "Early Voting": 139
+     }
+    },
+    {
+     "name": "ANTHONY EDWARD LEWIS",
+     "party": null,
+     "voteCount": 178,
+     "groups": {
+      "Election Day": 129,
+      "Early Voting": 49
+     }
+    },
+    {
+     "name": "VICKI L LUBECK",
+     "party": null,
+     "voteCount": 375,
+     "groups": {
+      "Election Day": 237,
+      "Early Voting": 138
+     }
+    },
+    {
+     "name": "DENISE STANKO",
+     "party": null,
+     "voteCount": 329,
+     "groups": {
+      "Election Day": 209,
+      "Early Voting": 120
+     }
+    }
+   ]
+  },
+  {
+   "contest": "DEM STATE CONVENTION DELEGATE DISTRICT 15",
+   "voteFor": "Vote for 3",
+   "contestType": "Candidate",
+   "voteTotal": 1130,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": [
+    {
+     "name": "LIBRE BOOKER",
+     "party": null,
+     "voteCount": 279,
+     "groups": {
+      "Election Day": 191,
+      "Early Voting": 88
+     }
+    },
+    {
+     "name": "ARVELLA J. GREENLAW",
+     "party": null,
+     "voteCount": 234,
+     "groups": {
+      "Election Day": 153,
+      "Early Voting": 81
+     }
+    },
+    {
+     "name": "DION W. GREENLAW",
+     "party": null,
+     "voteCount": 152,
+     "groups": {
+      "Election Day": 111,
+      "Early Voting": 41
+     }
+    },
+    {
+     "name": "ELIZABETH M MODESTO",
+     "party": null,
+     "voteCount": 299,
+     "groups": {
+      "Election Day": 194,
+      "Early Voting": 105
+     }
+    },
+    {
+     "name": "THOMAS C MODESTO",
+     "party": null,
+     "voteCount": 166,
+     "groups": {
+      "Election Day": 115,
+      "Early Voting": 51
+     }
+    }
+   ]
+  },
+  {
+   "contest": "DEM STATE CONVENTION DELEGATE DISTRICT 17",
+   "voteFor": "Vote for 3",
+   "contestType": "Candidate",
+   "voteTotal": 1087,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": [
+    {
+     "name": "KRISTIN BARNEY",
+     "party": null,
+     "voteCount": 303,
+     "groups": {
+      "Election Day": 211,
+      "Early Voting": 92
+     }
+    },
+    {
+     "name": "COLLIN W. CZILLI",
+     "party": null,
+     "voteCount": 231,
+     "groups": {
+      "Election Day": 165,
+      "Early Voting": 66
+     }
+    },
+    {
+     "name": "CHRISTINA MORENO",
+     "party": null,
+     "voteCount": 336,
+     "groups": {
+      "Election Day": 235,
+      "Early Voting": 101
+     }
+    },
+    {
+     "name": "CONNOR ALLEN PHILLIPS",
+     "party": null,
+     "voteCount": 217,
+     "groups": {
+      "Election Day": 151,
+      "Early Voting": 66
+     }
+    }
+   ]
+  },
+  {
+   "contest": "DEM STATE CONVENTION DELEGATE DISTRICT 19",
+   "voteFor": "Vote for 3",
+   "contestType": "Candidate",
+   "voteTotal": 948,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": [
+    {
+     "name": "JEFFREY L CHIDESTER",
+     "party": null,
+     "voteCount": 196,
+     "groups": {
+      "Election Day": 123,
+      "Early Voting": 73
+     }
+    },
+    {
+     "name": "TED CRAIG",
+     "party": null,
+     "voteCount": 155,
+     "groups": {
+      "Election Day": 103,
+      "Early Voting": 52
+     }
+    },
+    {
+     "name": "BRIAN M GULLEY",
+     "party": null,
+     "voteCount": 183,
+     "groups": {
+      "Election Day": 116,
+      "Early Voting": 67
+     }
+    },
+    {
+     "name": "TIFFANY GULLEY",
+     "party": null,
+     "voteCount": 254,
+     "groups": {
+      "Election Day": 176,
+      "Early Voting": 78
+     }
+    },
+    {
+     "name": "SANTOS HEDGEPATH",
+     "party": null,
+     "voteCount": 160,
+     "groups": {
+      "Election Day": 107,
+      "Early Voting": 53
+     }
+    }
+   ]
+  },
+  {
+   "contest": "DEM STATE CONVENTION DELEGATE DISTRICT 21",
+   "voteFor": "Vote for 3",
+   "contestType": "Candidate",
+   "voteTotal": 1132,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": [
+    {
+     "name": "JOY CULVER",
+     "party": null,
+     "voteCount": 306,
+     "groups": {
+      "Election Day": 185,
+      "Early Voting": 121
+     }
+    },
+    {
+     "name": "SHERDES JANE KUBIAK",
+     "party": null,
+     "voteCount": 225,
+     "groups": {
+      "Election Day": 133,
+      "Early Voting": 92
+     }
+    },
+    {
+     "name": "PAMELA M ROGALSKI",
+     "party": null,
+     "voteCount": 305,
+     "groups": {
+      "Election Day": 182,
+      "Early Voting": 123
+     }
+    },
+    {
+     "name": "SUSIE TALEVSKI",
+     "party": null,
+     "voteCount": 296,
+     "groups": {
+      "Election Day": 184,
+      "Early Voting": 112
+     }
+    }
+   ]
+  },
+  {
+   "contest": "DEM STATE CONVENTION DELEGATE DISTRICT 22",
+   "voteFor": "Vote for 3",
+   "contestType": "Candidate",
+   "voteTotal": 1692,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": [
+    {
+     "name": "TERI BAILEY",
+     "party": null,
+     "voteCount": 372,
+     "groups": {
+      "Election Day": 222,
+      "Early Voting": 150
+     }
+    },
+    {
+     "name": "THOMAS COLLINS",
+     "party": null,
+     "voteCount": 259,
+     "groups": {
+      "Election Day": 158,
+      "Early Voting": 101
+     }
+    },
+    {
+     "name": "JULIA DZIUBLA",
+     "party": null,
+     "voteCount": 400,
+     "groups": {
+      "Election Day": 238,
+      "Early Voting": 162
+     }
+    },
+    {
+     "name": "TRAVIS NAY",
+     "party": null,
+     "voteCount": 170,
+     "groups": {
+      "Election Day": 109,
+      "Early Voting": 61
+     }
+    },
+    {
+     "name": "ABBE E. TRENT",
+     "party": null,
+     "voteCount": 320,
+     "groups": {
+      "Election Day": 191,
+      "Early Voting": 129
+     }
+    },
+    {
+     "name": "JESSE C TRENT",
+     "party": null,
+     "voteCount": 171,
+     "groups": {
+      "Election Day": 105,
+      "Early Voting": 66
+     }
+    }
+   ]
+  },
+  {
+   "contest": "DEM STATE CONVENTION DELEGATE DISTRICT 23",
+   "voteFor": "Vote for 3",
+   "contestType": "Candidate",
+   "voteTotal": 1517,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": [
+    {
+     "name": "PATRICK CHURILLA",
+     "party": null,
+     "voteCount": 293,
+     "groups": {
+      "Election Day": 163,
+      "Early Voting": 130
+     }
+    },
+    {
+     "name": "KIM I. ELDRIDGE",
+     "party": null,
+     "voteCount": 453,
+     "groups": {
+      "Election Day": 259,
+      "Early Voting": 194
+     }
+    },
+    {
+     "name": "DEAN HULTMAN",
+     "party": null,
+     "voteCount": 298,
+     "groups": {
+      "Election Day": 162,
+      "Early Voting": 136
+     }
+    },
+    {
+     "name": "SARA MCKINLEY",
+     "party": null,
+     "voteCount": 473,
+     "groups": {
+      "Election Day": 280,
+      "Early Voting": 193
+     }
+    }
+   ]
+  },
+  {
+   "contest": "DEM STATE CONVENTION DELEGATE DISTRICT 24",
+   "voteFor": "Vote for 3",
+   "contestType": "Candidate",
+   "voteTotal": 1044,
+   "underVoteCount": null,
+   "overVoteCount": null,
+   "options": [
+    {
+     "name": "EUGENE CHEMMA",
+     "party": null,
+     "voteCount": 143,
+     "groups": {
+      "Election Day": 73,
+      "Early Voting": 70
+     }
+    },
+    {
+     "name": "JUDITH M. CHEMMA",
+     "party": null,
+     "voteCount": 204,
+     "groups": {
+      "Election Day": 118,
+      "Early Voting": 86
+     }
+    },
+    {
+     "name": "TRACEY I. DIBBLE",
+     "party": null,
+     "voteCount": 209,
+     "groups": {
+      "Election Day": 120,
+      "Early Voting": 89
+     }
+    },
+    {
+     "name": "BECKY MATEJA LOMBARDINI",
+     "party": null,
+     "voteCount": 181,
+     "groups": {
+      "Election Day": 99,
+      "Early Voting": 82
+     }
+    },
+    {
+     "name": "TAMARA POL",
+     "party": null,
+     "voteCount": 307,
+     "groups": {
+      "Election Day": 178,
+      "Early Voting": 129
+     }
+    }
+   ]
+  }
+ ]
+}

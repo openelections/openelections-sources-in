@@ -1,0 +1,110 @@
+Election,JurisdictionName,ReportingCountyName,DataEntryJurisdictionName,DataEntryLevelName,Office,OfficeCategory,BallotOrder,NameonBallot,PoliticalParty,Winner,NumberofOfficeSeats,TotalVotes
+2026 Primary Election,8,Owen,Owen,Locality,"United States Representative, Eighth District",US Representative,100,Christopher Rector,Democratic,No,1,80
+2026 Primary Election,8,Owen,Owen,Locality,"United States Representative, Eighth District",US Representative,100,Mario Foradori,Democratic,No,1,34
+2026 Primary Election,8,Owen,Owen,Locality,"United States Representative, Eighth District",US Representative,100,Mark Messmer,Republican,Yes,1,1953
+2026 Primary Election,8,Owen,Owen,Locality,"United States Representative, Eighth District",US Representative,100,Mary Allen,Democratic,Yes,1,296
+2026 Primary Election,8,Owen,Owen,Locality,"United States Representative, Eighth District",US Representative,100,Tabitha Zeigler,Democratic,No,1,128
+2026 Primary Election,39,Owen,Owen,Locality,"State Senator, District 39",State Senator,110,Jeff Ellington,Republican,Yes,1,651
+2026 Primary Election,39,Owen,Owen,Locality,"State Senator, District 39",State Senator,110,Joseph Baughman,Democratic,Yes,1,220
+2026 Primary Election,39,Owen,Owen,Locality,"State Senator, District 39",State Senator,110,Kristi Risk,Republican,No,1,396
+2026 Primary Election,39,Owen,Owen,Locality,"State Senator, District 39",State Senator,110,Tanner Bouchie,Republican,No,1,133
+2026 Primary Election,46,Owen,Owen,Locality,"State Representative, District 046",State Representative,120,Bob Heaton,Republican,Yes,1,1498
+2026 Primary Election,46,Owen,Owen,Locality,"State Representative, District 046",State Representative,120,"James H. Pittsford (Jimmy), III",Democratic,Yes,1,528
+2026 Primary Election,46,Owen,Owen,Locality,"State Representative, District 046",State Representative,120,Thomas L. (Tom) Arthur,Republican,No,1,951
+2026 Primary Election,Owen,Owen,Owen,Locality,"Judge Of The Owen Circuit Court, 78th Judicial Circuit, No. 2","Judge, Circuit Court",130,Kelsey B. Hanlon,Republican,Yes,1,2233
+2026 Primary Election,Owen,Owen,Owen,Locality,"Prosecuting Attorney Of Owen County, 78th Judicial Circuit",Prosecuting Attorney,170,Ashley M. Fleetwood,Republican,Yes,1,1521
+2026 Primary Election,Owen,Owen,Owen,Locality,"Prosecuting Attorney Of Owen County, 78th Judicial Circuit",Prosecuting Attorney,170,Benjamin C. Kim,Republican,No,1,937
+2026 Primary Election,Owen,Owen,Owen,Locality,"Prosecuting Attorney Of Owen County, 78th Judicial Circuit",Prosecuting Attorney,170,Kristin Szczerbik,Democratic,Yes,1,531
+2026 Primary Election,Owen,Owen,Owen,Locality,Owen County Circuit Court Clerk,Clerk Of The Circuit Court,180,Diane Stutsman,Republican,Yes,1,2046
+2026 Primary Election,Owen,Owen,Owen,Locality,Owen County Circuit Court Clerk,Clerk Of The Circuit Court,180,Nicholas Pecenica,Democratic,Yes,1,506
+2026 Primary Election,Owen,Owen,Owen,Locality,Owen County Recorder,County Recorder,200,Joseph Newman,Democratic,Yes,1,522
+2026 Primary Election,Owen,Owen,Owen,Locality,Owen County Recorder,County Recorder,200,Nicole Vandermoere,Republican,Yes,1,1992
+2026 Primary Election,Owen,Owen,Owen,Locality,Owen County Treasurer,County Treasurer,210,Shelly Townsend,Republican,Yes,1,2023
+2026 Primary Election,Owen,Owen,Owen,Locality,Owen County Sheriff,County Sheriff,220,Ryan T White,Republican,Yes,1,1866
+2026 Primary Election,Owen,Owen,Owen,Locality,Owen County Sheriff,County Sheriff,220,Sam Hobbs,Republican,No,1,712
+2026 Primary Election,Owen,Owen,Owen,Locality,Owen County Coroner,County Coroner,230,Shelby Hershberger,Republican,Yes,1,1306
+2026 Primary Election,Owen,Owen,Owen,Locality,Owen County Coroner,County Coroner,230,Timothy R Wright,Republican,No,1,1075
+2026 Primary Election,Owen,Owen,Owen,Locality,Owen County Surveyor,County Surveyor,240,Amy L Meier,Republican,Yes,1,1344
+2026 Primary Election,Owen,Owen,Owen,Locality,Owen County Surveyor,County Surveyor,240,Pam Rogers,Republican,No,1,886
+2026 Primary Election,Owen,Owen,Owen,Locality,"Owen County Commissioner, District 1",County Commissioner,260,Jeffery Johnson,Republican,No,1,973
+2026 Primary Election,Owen,Owen,Owen,Locality,"Owen County Commissioner, District 1",County Commissioner,260,Norman C Warner,Republican,Yes,1,1288
+2026 Primary Election,1,Owen,Owen,Locality,"Owen County Council, District 1",County Council Member,270,Loretta Foster,Republican,Yes,1,314
+2026 Primary Election,1,Owen,Owen,Locality,"Owen County Council, District 1",County Council Member,270,Lori L Warner,Republican,No,1,259
+2026 Primary Election,1,Owen,Owen,Locality,"Owen County Council, District 1",County Council Member,270,Sandra K Calvert,Democratic,Yes,1,138
+2026 Primary Election,2,Owen,Owen,Locality,"Owen County Council, District 2",County Council Member,270,Anton Karl Neff,Democratic,Yes,1,155
+2026 Primary Election,3,Owen,Owen,Locality,"Owen County Council, District 3",County Council Member,270,Don Bingham,Republican,No,1,170
+2026 Primary Election,3,Owen,Owen,Locality,"Owen County Council, District 3",County Council Member,270,Lynda Sands,Republican,Yes,1,175
+2026 Primary Election,3,Owen,Owen,Locality,"Owen County Council, District 3",County Council Member,270,Mark Anthony Searcy,Republican,No,1,131
+2026 Primary Election,3,Owen,Owen,Locality,"Owen County Council, District 3",County Council Member,270,Mark Snapp,Democratic,Yes,1,95
+2026 Primary Election,4,Owen,Owen,Locality,"Owen County Council, District 4",County Council Member,270,Andy Wood,Republican,Yes,1,624
+2026 Primary Election,Clay,Owen,Owen,Locality,"Clay Township Trustee, Owen County",Township Trustee,290,Debbie Keith,Republican,Yes,1,180
+2026 Primary Election,Clay,Owen,Owen,Locality,"Clay Township Trustee, Owen County",Township Trustee,290,Marjorie Ann Clouse,Republican,No,1,147
+2026 Primary Election,Franklin,Owen,Owen,Locality,"Franklin Township Trustee, Owen County",Township Trustee,290,Leroy Gentry,Republican,Yes,1,170
+2026 Primary Election,Jackson,Owen,Owen,Locality,"Jackson Township Trustee, Owen County",Township Trustee,290,Bradley Salsbury,Republican,Yes,1,91
+2026 Primary Election,Jefferson,Owen,Owen,Locality,"Jefferson Township Trustee, Owen County",Township Trustee,290,Daryl Kasper,Republican,Yes,1,122
+2026 Primary Election,Jennings,Owen,Owen,Locality,"Jennings Township Trustee, Owen County",Township Trustee,290,Susan M Huftel,Republican,Yes,1,61
+2026 Primary Election,Lafayette,Owen,Owen,Locality,"Lafayette Township Trustee, Owen County",Township Trustee,290,Doris Scully,Republican,Yes,1,135
+2026 Primary Election,Marion,Owen,Owen,Locality,"Marion Township Trustee, Owen County",Township Trustee,290,"James Elliott, III",Democratic,Yes,1,17
+2026 Primary Election,Montgomery,Owen,Owen,Locality,"Montgomery Township Trustee, Owen County",Township Trustee,290,Amanda L Huntington,Republican,No,1,46
+2026 Primary Election,Montgomery,Owen,Owen,Locality,"Montgomery Township Trustee, Owen County",Township Trustee,290,M Sue Carpenter,Republican,Yes,1,72
+2026 Primary Election,Morgan,Owen,Owen,Locality,"Morgan Township Trustee, Owen County",Township Trustee,290,Collin Rotella,Democratic,Yes,1,26
+2026 Primary Election,Morgan,Owen,Owen,Locality,"Morgan Township Trustee, Owen County",Township Trustee,290,Dave G Davies,Republican,Yes,1,128
+2026 Primary Election,Washington,Owen,Owen,Locality,"Washington Township Trustee, Owen County",Township Trustee,290,Patty Edwards,Republican,Yes,1,656
+2026 Primary Election,Washington,Owen,Owen,Locality,"Washington Township Trustee, Owen County",Township Trustee,290,Phillip O'neil,Democratic,Yes,1,203
+2026 Primary Election,Wayne,Owen,Owen,Locality,"Wayne Township Trustee, Owen County",Township Trustee,290,Linda Ann Studer,Republican,Yes,1,143
+2026 Primary Election,Clay,Owen,Owen,Locality,"Clay Township Board Member, Owen County",Township Board Member,300,Jacob Balash,Democratic,Yes,3,77
+2026 Primary Election,Franklin,Owen,Owen,Locality,"Franklin Township Board, Owen County",Township Board Member,300,Bruce Mccallister,Democratic,Yes,3,22
+2026 Primary Election,Franklin,Owen,Owen,Locality,"Franklin Township Board, Owen County",Township Board Member,300,Denise Line,Republican,Yes,3,109
+2026 Primary Election,Franklin,Owen,Owen,Locality,"Franklin Township Board, Owen County",Township Board Member,300,Kim Voelker,Republican,Yes,3,105
+2026 Primary Election,Franklin,Owen,Owen,Locality,"Franklin Township Board, Owen County",Township Board Member,300,Shea B Finnegan,Democratic,Yes,3,27
+2026 Primary Election,Harrison,Owen,Owen,Locality,"Harrison Township Board Member, Owen County",Township Board Member,300,Catherine Richardson,Republican,Yes,3,27
+2026 Primary Election,Harrison,Owen,Owen,Locality,"Harrison Township Board Member, Owen County",Township Board Member,300,Clarence Walls,Republican,Yes,3,21
+2026 Primary Election,Jefferson,Owen,Owen,Locality,"Jefferson Township Board Member, Owen County",Township Board Member,300,Athena Goulet,Democratic,Yes,3,19
+2026 Primary Election,Jefferson,Owen,Owen,Locality,"Jefferson Township Board Member, Owen County",Township Board Member,300,Richard L Hofmann,Republican,Yes,3,117
+2026 Primary Election,Jennings,Owen,Owen,Locality,"Jennings Township Board Member, Owen County",Township Board Member,300,Ernest Dufault,Republican,Yes,3,64
+2026 Primary Election,Lafayette,Owen,Owen,Locality,"Lafayette Township Board Member, Owen County",Township Board Member,300,Brenda Miller,Republican,Yes,3,82
+2026 Primary Election,Lafayette,Owen,Owen,Locality,"Lafayette Township Board Member, Owen County",Township Board Member,300,Kenneth Sebastian,Republican,Yes,3,95
+2026 Primary Election,Lafayette,Owen,Owen,Locality,"Lafayette Township Board Member, Owen County",Township Board Member,300,Randy Hendershot,Republican,Yes,3,94
+2026 Primary Election,Marion,Owen,Owen,Locality,"Marion Township Board Member, Owen County",Township Board Member,300,Ethan L Wood,Republican,Yes,3,89
+2026 Primary Election,Marion,Owen,Owen,Locality,"Marion Township Board Member, Owen County",Township Board Member,300,Paul Culler,Republican,Yes,3,83
+2026 Primary Election,Marion,Owen,Owen,Locality,"Marion Township Board Member, Owen County",Township Board Member,300,Roberta L Harden,Republican,Yes,3,77
+2026 Primary Election,Montgomery,Owen,Owen,Locality,"Montgomery Township Board Member, Owen County",Township Board Member,300,Douglas Carpenter,Republican,Yes,3,82
+2026 Primary Election,Montgomery,Owen,Owen,Locality,"Montgomery Township Board Member, Owen County",Township Board Member,300,Ermond V Poore,Republican,Yes,3,74
+2026 Primary Election,Montgomery,Owen,Owen,Locality,"Montgomery Township Board Member, Owen County",Township Board Member,300,Janet Long,Republican,Yes,3,71
+2026 Primary Election,Morgan,Owen,Owen,Locality,"Morgan Township Board, Owen County",Township Board Member,300,Rita Shunk,Republican,Yes,3,58
+2026 Primary Election,Morgan,Owen,Owen,Locality,"Morgan Township Board, Owen County",Township Board Member,300,Ronald A Jackson,Republican,Yes,3,107
+2026 Primary Election,Morgan,Owen,Owen,Locality,"Morgan Township Board, Owen County",Township Board Member,300,Sharon Close,Republican,Yes,3,99
+2026 Primary Election,Morgan,Owen,Owen,Locality,"Morgan Township Board, Owen County",Township Board Member,300,Stephanie Barlow,Democratic,Yes,3,26
+2026 Primary Election,Washington,Owen,Owen,Locality,"Washington Township Board Member, Owen County",Township Board Member,300,Daniel L Melton,Republican,Yes,3,380
+2026 Primary Election,Washington,Owen,Owen,Locality,"Washington Township Board Member, Owen County",Township Board Member,300,Julie Coffin,Democratic,Yes,3,188
+2026 Primary Election,Washington,Owen,Owen,Locality,"Washington Township Board Member, Owen County",Township Board Member,300,Ruth A Jones,Democratic,Yes,3,163
+2026 Primary Election,Washington,Owen,Owen,Locality,"Washington Township Board Member, Owen County",Township Board Member,300,Susan A Ciresi,Democratic,Yes,3,158
+2026 Primary Election,Washington,Owen,Owen,Locality,"Washington Township Board Member, Owen County",Township Board Member,300,Suzanne R Simmerman,Republican,Yes,3,447
+2026 Primary Election,Wayne,Owen,Owen,Locality,"Wayne Township Board, Owen County",Township Board Member,300,Debra Wampler,Republican,Yes,3,148
+2026 Primary Election,Owen,Owen,Owen,Locality,Owen County Democratic Convention Delegate,Convention Delegate,550,Aliyah Keuthan,Democratic,No,5,113
+2026 Primary Election,Owen,Owen,Owen,Locality,Owen County Democratic Convention Delegate,Convention Delegate,550,Collin Rotella,Democratic,No,5,131
+2026 Primary Election,Owen,Owen,Owen,Locality,Owen County Democratic Convention Delegate,Convention Delegate,550,Frank Coffin,Democratic,No,5,269
+2026 Primary Election,Owen,Owen,Owen,Locality,Owen County Democratic Convention Delegate,Convention Delegate,550,Jacob Balash,Democratic,Yes,5,316
+2026 Primary Election,Owen,Owen,Owen,Locality,Owen County Democratic Convention Delegate,Convention Delegate,550,Jane Rubeck,Democratic,Yes,5,315
+2026 Primary Election,Owen,Owen,Owen,Locality,Owen County Democratic Convention Delegate,Convention Delegate,550,Jo Ann L Neal,Democratic,No,5,276
+2026 Primary Election,Owen,Owen,Owen,Locality,Owen County Democratic Convention Delegate,Convention Delegate,550,Julie Coffin,Democratic,Yes,5,339
+2026 Primary Election,Owen,Owen,Owen,Locality,Owen County Democratic Convention Delegate,Convention Delegate,550,Kristin Szczerbik,Democratic,Yes,5,349
+2026 Primary Election,Owen,Owen,Owen,Locality,Owen County Democratic Convention Delegate,Convention Delegate,550,Mark Quigley,Democratic,No,5,139
+2026 Primary Election,Owen,Owen,Owen,Locality,Owen County Democratic Convention Delegate,Convention Delegate,550,Stephanie Barlow,Democratic,Yes,5,280
+2026 Primary Election,Owen,Owen,Owen,Locality,Owen County Republican Convention Delegate,Convention Delegate,550,Andrew Horning,Republican,Yes,7,1616
+2026 Primary Election,Owen,Owen,Owen,Locality,Owen County Republican Convention Delegate,Convention Delegate,550,Denise Line,Republican,Yes,7,1613
+2026 Primary Election,Owen,Owen,Owen,Locality,Owen County Republican Convention Delegate,Convention Delegate,550,Kelsie Risk Reyes,Republican,Yes,7,1508
+2026 Primary Election,Owen,Owen,Owen,Locality,Owen County Republican Convention Delegate,Convention Delegate,550,Kristi Risk,Republican,Yes,7,1546
+2026 Primary Election,Owen,Owen,Owen,Locality,Owen County Republican Convention Delegate,Convention Delegate,550,Lori L. Warner,Republican,Yes,7,1681
+2026 Primary Election,Owen,Owen,Owen,Locality,Owen County Republican Convention Delegate,Convention Delegate,550,Norman Warner III,Republican,Yes,7,1786
+2026 Primary Election,Owen,Owen,Owen,Locality,Owen County Republican Convention Delegate,Convention Delegate,550,Verl Keith,Republican,Yes,7,1844
+2026 Primary Election,Clay 02,Owen,Owen,Locality,"Clay 2 Democratic Precinct Committeeman, Owen County",Precinct Committeeman,560,Jacob Balash,Democratic,Yes,1,28
+2026 Primary Election,Franklin,Owen,Owen,Locality,"Franklin Democratic Precinct Committeeman, Owen County",Precinct Committeeman,560,Bruce Mccallister,Democratic,No,1,16
+2026 Primary Election,Franklin,Owen,Owen,Locality,"Franklin Democratic Precinct Committeeman, Owen County",Precinct Committeeman,560,Shea B Finnegan,Democratic,Yes,1,20
+2026 Primary Election,Jackson,Owen,Owen,Locality,"Jackson Democratic Precinct Committeeman, Owen County",Precinct Committeeman,560,Kristin Szczerbik,Democratic,Yes,1,27
+2026 Primary Election,Lafayette,Owen,Owen,Locality,"Lafayette Democratic Precinct Committeeman, Owen County",Precinct Committeeman,560,Mark Quigley,Democratic,Yes,1,35
+2026 Primary Election,Montgomery,Owen,Owen,Locality,"Montgomery Democratic Precinct Committeeman, Owen County",Precinct Committeeman,560,Sandra K Calvert,Democratic,Yes,1,38
+2026 Primary Election,Morgan,Owen,Owen,Locality,"Morgan Democratic Precinct Committeeman, Owen County",Precinct Committeeman,560,David Henk,Democratic,Yes,1,28
+2026 Primary Election,Washington 1,Owen,Owen,Locality,"Washington 1 Democratic Precinct Committeeman, Owen County",Precinct Committeeman,560,Anton Karl Neff,Democratic,Yes,1,102
+2026 Primary Election,Washington 1,Owen,Owen,Locality,"Washington 1 Democratic Precinct Committeeman, Owen County",Precinct Committeeman,560,Jane Rubeck,Democratic,No,1,15
+2026 Primary Election,Washington 2,Owen,Owen,Locality,"Washington 2 Democratic Precinct Committeeman, Owen County",Precinct Committeeman,560,Joann L Neal,Democratic,Yes,1,67
